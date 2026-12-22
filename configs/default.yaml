@@ -1,0 +1,66 @@
+# Full-size run on the synthetic data from `linkage synth --out data/synthetic/full`.
+# Relative paths are resolved against this file's folder.
+run_name: synthetic_full
+output_dir: ../outputs/full
+seed: 42
+
+sources:
+  - name: health_visits
+    path: ../data/synthetic/full/health_visits.csv
+    id_column: record_id
+    columns:
+      first_name: given_name
+      last_name: surname
+      dob: birth_date
+      sex: gender
+      postal_code: postal_code
+      community: community
+    dob_format: "%Y-%m-%d"
+
+  - name: social_services
+    path: ../data/synthetic/full/social_services.csv
+    id_column: record_id
+    columns:
+      first_name: first_name
+      last_name: last_name
+      dob: dob
+      sex: sex
+      postal_code: postal
+      community: city
+      notes: notes
+    dob_format: "%d/%m/%Y"
+
+  - name: housing_supports
+    path: ../data/synthetic/full/housing_supports.csv
+    id_column: record_id
+    columns:
+      first_name: fname
+      last_name: lname
+      dob: date_of_birth
+      sex: sex_code
+      postal_code: postcode
+      community: municipality
+    dob_format: "%Y%m%d"
+    sex_values: {"1": M, "2": F}
+
+# Only for synthetic data, where the true person is known.
+truth:
+  path: ../data/synthetic/full/ground_truth.csv
+  source_column: source
+  id_column: record_id
+  entity_column: person_id
+  flags_column: error_flags
+
+methods: [deterministic, probabilistic, probabilistic_extraction, probabilistic_hmac]
+primary_method: probabilistic_extraction
+
+probabilistic:
+  threshold: 0.9
+
+extraction:
+  backend: rules
+
+privacy:
+  hmac_key_env: LINKAGE_HMAC_KEY
+  # Synthetic data only. Never set this for real data.
+  allow_demo_key: true
