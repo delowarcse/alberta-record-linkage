@@ -1,0 +1,31 @@
+community,fsas,weight,aliases
+Calgary,T2A|T2B|T2E|T2J|T2P|T2T|T2W|T3A|T3E|T3H,30,cgy|calgary ab
+Edmonton,T5A|T5H|T5K|T5T|T6E|T6H|T6L|T6W,24,edm|edmonton ab
+Red Deer,T4N|T4P|T4R,3,reddeer
+Lethbridge,T1H|T1J|T1K,2.5,
+Medicine Hat,T1A|T1B|T1C,1.6,med hat
+Grande Prairie,T8V|T8W|T8X,1.6,gp|grand prairie
+Fort McMurray,T9H|T9J|T9K,1.8,ft mcmurray|ft. mcmurray|fort mcmurry
+St. Albert,T8N,1.6,st albert|saint albert
+Airdrie,T4A|T4B,1.8,
+Spruce Grove,T7X,1,
+Sherwood Park,T8A|T8H,2,
+Okotoks,T1S,0.7,
+Cochrane,T4C,0.8,
+Leduc,T9E,0.8,
+Camrose,T4V,0.5,
+Brooks,T1R,0.4,
+Lloydminster,T9V,0.5,
+Wetaskiwin,T9A,0.3,
+Canmore,T1W,0.4,
+Cold Lake,T9M,0.4,
+High River,T1V,0.4,
+Strathmore,T1P,0.4,
+Hinton,T7V,0.3,
+Whitecourt,T7S,0.3,
+Slave Lake,T0G,0.2,
+Peace River,T8S,0.2,
+Lac La Biche,T0A,0.2,
+Drumheller,T0J,0.2,
+Taber,T1G,0.3,
+Athabasca,T9S,0.2,
