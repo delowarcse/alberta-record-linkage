@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "alberta-record-linkage: privacy-by-design record linkage for cross-sector administrative data"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/delowarcse/alberta-record-linkage"
+url: "https://delowarcse.github.io/alberta-record-linkage/"
+abstract: >-
+  An open-source Python tool for linking records about the same people across
+  administrative data sources that share no common identifier. It implements
+  deterministic rule tiers and Fellegi-Sunter probabilistic linkage with Splink
+  and DuckDB, extraction of aliases from free-text notes, a keyed-hash variant,
+  the separation of identifiers from content, and linkage quality assessment
+  against ground truth, demonstrated on seeded synthetic data.
+keywords:
+  - record linkage
+  - entity resolution
+  - Fellegi-Sunter
+  - Splink
+  - privacy by design
+  - public sector
+  - Alberta
+authors:
+  - family-names: Hossain
+    given-names: Delowar

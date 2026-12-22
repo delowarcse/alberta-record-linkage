@@ -1,0 +1,14 @@
+.git
+.venv
+venv
+outputs
+reports
+site
+data/synthetic
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.coverage
+CLAUDE.md
+PROJECT_BRIEF.md
+.claude

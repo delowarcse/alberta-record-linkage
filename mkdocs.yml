@@ -1,0 +1,47 @@
+site_name: alberta-record-linkage
+site_description: Privacy-by-design record linkage for cross-sector administrative data
+site_url: https://delowarcse.github.io/alberta-record-linkage/
+repo_url: https://github.com/delowarcse/alberta-record-linkage
+repo_name: delowarcse/alberta-record-linkage
+copyright: Copyright 2026 Delowar Hossain. MIT licence.
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Link your own data: tutorial-own-data.md
+  - Configuration: configuration.md
+  - Linkage methods: linkage-methods.md
+  - Results: results.md
+  - Privacy by design: privacy.md
+  - Data dictionary: data-dictionary.md
+  - Performance: performance.md
+  - FAQ: faq.md
+  - Adoption plan: adoption.md

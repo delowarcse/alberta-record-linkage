@@ -288,7 +288,17 @@ def evaluate_run(cfg: Config, log=print) -> dict:
     out = Path(cfg.output_dir)
     run_log = read_run_log(out)
     truth = evaluate.load_truth(cfg.truth)
-    metrics: dict = {"methods": {}}
+    # Score only records that took part in this run: a truth file covering more
+    # sources would otherwise inflate the number of true pairs and understate recall.
+    first = next(iter(run_log["methods"]))
+    run_ids = pd.read_csv(out / f"clusters_{first}.csv", dtype=str, usecols=["unique_id"])
+    truth = truth[truth["unique_id"].isin(run_ids["unique_id"])]
+    if truth.empty:
+        raise ValueError(
+            "No record in the ground truth file matches a record in this run. Check that "
+            "truth.source_column holds the source names used in the config."
+        )
+    metrics: dict = {"methods": {}, "records_with_truth": int(len(truth))}
     subgroup_frames = []
     for method in run_log["methods"]:
         clusters = pd.read_csv(out / f"clusters_{method}.csv", dtype=str)

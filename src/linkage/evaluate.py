@@ -238,11 +238,8 @@ def clerical_sample(
         return pd.DataFrame()
     cand["stratum"] = pd.cut(cand["match_probability"], bins=5, labels=False)
     per = max(1, size // 5)
-    sample = (
-        cand.groupby("stratum", group_keys=False)
-        .apply(lambda g: g.sample(min(len(g), per), random_state=seed))
-        .head(size)
-    )
+    # A seeded shuffle, then the first `per` pairs of each stratum.
+    sample = cand.sample(frac=1.0, random_state=seed).groupby("stratum").head(per).head(size)
     rec = records.set_index("unique_id")[fields]
     left = rec.reindex(sample["unique_id_l"]).add_suffix("_l").reset_index(drop=True)
     right = rec.reindex(sample["unique_id_r"]).add_suffix("_r").reset_index(drop=True)
