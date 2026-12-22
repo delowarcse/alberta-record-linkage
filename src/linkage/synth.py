@@ -63,6 +63,7 @@ class ErrorRates:
     missing_dob: float = 0.01
     swapped_names: float = 0.02
     missing_sex: float = 0.01
+    sex_miscoded: float = 0.005
     hyphen_part_only: float = 0.35  # only applies to hyphenated surnames
 
 
@@ -74,6 +75,7 @@ class PopulationRates:
     surname_change: float = 0.08
     hyphenated_surname: float = 0.04
     moved: float = 0.25
+    move_within_community: float = 0.5
     canonical_first_name: float = 0.5  # share drawn from the nickname table
 
 
@@ -218,8 +220,13 @@ def build_population(cfg: SynthConfig, rng: random.Random, fake: Faker) -> list[
         community, postal = _place(rng)
         prev_comm = prev_postal = move_year = None
         if rng.random() < t.moved:
-            prev_comm, prev_postal = _place(rng)
-            if prev_comm == community:
+            if rng.random() < t.move_within_community:
+                # Most moves are across town: new postal code, same community.
+                place = next(p for p in refdata.places() if p.community == community)
+                prev_comm, prev_postal = community, _postal(rng, rng.choice(place.fsas))
+            else:
+                prev_comm, prev_postal = _place(rng)
+            if prev_postal == postal:
                 prev_comm = prev_postal = None
             else:
                 move_year = rng.randint(2015, 2025)
@@ -404,7 +411,8 @@ def _note(
                     )
                 ).format(f=first_used, x=person.former_surname)
             )
-    if person.prev_community and not used_old_address and rng.random() < 0.6:
+    moved_town = person.prev_community and person.prev_community != person.community
+    if moved_town and not used_old_address and rng.random() < 0.6:
         prev_comm = person.prev_community
         sentences.append(
             rng.choice(
@@ -517,9 +525,13 @@ def _make_record(
         flags.append("missing_postal")
 
     sex_out = spec.sex_codes[person.sex]
-    if rng.random() < e.missing_sex:
+    r = rng.random()
+    if r < e.missing_sex:
         sex_out = ""
         flags.append("missing_sex")
+    elif r < e.missing_sex + e.sex_miscoded:
+        sex_out = spec.sex_codes["F" if person.sex == "M" else "M"]
+        flags.append("sex_miscoded")
 
     record_id = f"{spec.prefix}{rec_no:07d}"
     c = spec.columns
