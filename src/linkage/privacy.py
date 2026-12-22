@@ -10,7 +10,6 @@ master person index that holds no identifiers.
 
 from __future__ import annotations
 
-import hashlib
 import hmac
 import os
 
@@ -91,7 +90,9 @@ def hmac_hash(value: str | None, key: bytes, domain: str) -> str | None:
         return None
     msg = f"{domain}:{value}".encode()
     # 128 bits of the digest are plenty to make accidental collisions negligible.
-    return hmac.new(key, msg, hashlib.sha256).hexdigest()[:32]
+    # hmac.digest is the one-shot C implementation: same output as hmac.new,
+    # several times faster.
+    return hmac.digest(key, msg, "sha256").hex()[:32]
 
 
 def hash_records(records: pd.DataFrame, key: bytes) -> pd.DataFrame:
@@ -110,9 +111,15 @@ def hash_records(records: pd.DataFrame, key: bytes) -> pd.DataFrame:
     src["dob_day"] = dob.map(lambda d: d[8:10] if isinstance(d, str) else None)
     for col, domain in HASH_DOMAINS.items():
         if col in src.columns:
-            out[col] = pd.Series(
-                [hmac_hash(v if isinstance(v, str) else None, key, domain) for v in src[col]],
-                index=src.index,
-                dtype=object,
-            )
+            # Names, years and communities repeat, so hash each distinct value once.
+            seen: dict[str, str | None] = {}
+            hashed = []
+            for v in src[col]:
+                if not isinstance(v, str):
+                    hashed.append(None)
+                    continue
+                if v not in seen:
+                    seen[v] = hmac_hash(v, key, domain)
+                hashed.append(seen[v])
+            out[col] = pd.Series(hashed, index=src.index, dtype=object)
     return out

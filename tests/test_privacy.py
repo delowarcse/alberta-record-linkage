@@ -1,3 +1,6 @@
+import hashlib
+import hmac
+
 import pandas as pd
 import pytest
 
@@ -13,6 +16,33 @@ def test_hmac_is_keyed_and_domain_separated():
     assert a != privacy.hmac_hash("smith", b"other-key", "name")
     assert a != privacy.hmac_hash("smith", KEY, "community")
     assert len(a) == 32 and privacy.hmac_hash(None, KEY, "name") is None
+
+
+def test_hmac_format_is_stable():
+    # The format is part of the contract: two custodians hashing separately
+    # must produce the same value, so it may never change between versions.
+    expected = hmac.new(KEY, b"name:smith", hashlib.sha256).hexdigest()[:32]
+    assert privacy.hmac_hash("smith", KEY, "name") == expected
+
+
+def test_hash_records_hashes_repeated_values_consistently():
+    recs = pd.DataFrame(
+        {
+            "unique_id": ["a|1", "a|2", "b|1"],
+            "source_dataset": ["a", "a", "b"],
+            "record_id": ["1", "2", "1"],
+            "last_name": ["smith", "smith", None],
+            "dob": ["1980-03-05", None, "1980-03-05"],
+        }
+    )
+    out = privacy.hash_records(recs, KEY)
+    assert (
+        out.loc[0, "last_name"]
+        == out.loc[1, "last_name"]
+        == privacy.hmac_hash("smith", KEY, "name")
+    )
+    assert out.loc[2, "last_name"] is None and out.loc[1, "dob"] is None
+    assert out.loc[0, "dob"] == out.loc[2, "dob"]
 
 
 def test_hash_records_removes_plaintext_and_keeps_comparability():
