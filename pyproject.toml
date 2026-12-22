@@ -36,7 +36,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-anthropic = ["anthropic>=0.40"]
+anthropic = ["anthropic>=2.20"]
 app = ["streamlit>=1.32"]
 docs = ["mkdocs-material>=9.5"]
 dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5"]

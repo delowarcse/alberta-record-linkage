@@ -178,7 +178,7 @@ class ProbabilisticConfig(_Strict):
 
 class ExtractionConfig(_Strict):
     backend: Literal["rules", "anthropic"] = "rules"
-    model: str = "claude-haiku-5-5"
+    model: str = "claude-opus-5-5"
     max_notes: int | None = None
 
 
