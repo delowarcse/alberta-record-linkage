@@ -83,7 +83,7 @@ _LAST_PATTERNS = [
     rf"(?i:married name) {_NAME}",
     rf"(?i:surname changed to) {_NAME}",
     rf"(?i:has used the surname) {_NAME}",
-    rf"(?i:nee|née) {_NAME}",
+    rf"(?i:nee|n\u00e9e) {_NAME}",
     rf"(?i:maiden name) {_NAME}",
     rf"(?i:formerly) {_NAME} {_NAME}",
     rf"(?i:previously known as) {_NAME} {_NAME}",

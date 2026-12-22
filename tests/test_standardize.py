@@ -9,7 +9,7 @@ from linkage.config import SourceConfig
     "raw, expected",
     [
         ("  JOSE ", "jose"),
-        ("José", "jose"),
+        ("Jos\u00e9", "jose"),
         ("O'Brien", "obrien"),
         ("Smith-Jones", "smith jones"),
         ("Dr. Mary  Ann", "mary ann"),
