@@ -1,0 +1,201 @@
+record_id,fname,lname,date_of_birth,sex_code,postcode,municipality,start_date,support_type
+HS0000001,Nicholas,Edwards,19500807,1,T4A1T1,Airdrie,2023-10-27,rent_supplement
+HS0000002,Megan,Evans,19450809,2,T3E4E4,Calgary,2024-03-11,transitional
+HS0000003,Matt,Smith,20030503,1,T5T7J5,Edmonton,2023-05-25,rent_supplement
+HS0000004,Guy,Molina,19651106,1,T1S2H3,OKOTOKS,2022-05-15,rent_supplement
+HS0000005,Sarah,Parsons,19420713,2,T3A2B4,Calgary,2023-09-15,transitional
+HS0000006,Taylor,Heath,20010412,1,T1G6W5,TABER,2024-11-05,supportive_housing
+HS0000007,Theresa,Kelley,19670805,2,T2J0N5,Calgary,2022-05-29,transitional
+HS0000008,Olivia,Alvarado,19670407,2,T5H7N3,Edmonton,2022-10-15,supportive_housing
+HS0000009,Allen,Rosales,20000724,1,T9J1B5,Fort McMurray,2022-08-07,rent_supplement
+HS0000010,Emily,Charles,19851129,2,T3H3Y1,CALGARY,2024-01-12,transitional
+HS0000011,Angel,Perez,19570521,1,T3E6Z2,Calgary,2023-05-18,emergency_shelter
+HS0000012,Timothy,Wnog,19940723,1,T3A9C7,Calgary,2025-12-24,transitional
+HS0000013,Joshua,Sanders,19630606,1,T4R6L7,Red Deer,2023-01-21,emergency_shelter
+HS0000014,Sherri,Edwards,20040630,2,T6L9L5,Edmonton,2022-01-11,emergency_shelter
+HS0000015,Richard,Abbott,19701224,1,T2A6L7,Calgary,2023-02-10,transitional
+HS0000016,Allison,Hunter,20020530,2,T9A4R1,WETASKIWIN,2023-08-19,emergency_shelter
+HS0000017,Samantha,Sanchez,19640107,2,,Edmonton,2023-01-01,supportive_housing
+HS0000018,Chuck,Suarez,19380105,1,T5A3B6,Edmonton,2023-11-25,emergency_shelter
+HS0000019,Michael,Carrillo,19550215,1,T8W4X9,Grande Prairie,2025-03-16,emergency_shelter
+HS0000020,Jessica,Lewis,20050515,2,T5T5Y7,Edmonton,2023-02-19,rent_supplement
+HS0000021,Whitney,Jones,19361214,2,T9H8B1,Fort McMurray,2023-05-28,transitional
+HS0000022,Ray,Jefferson,19671025,1,T2A0W2,Calgary,2023-04-15,rent_supplement
+HS0000023,Madeline,Fernandez,19391029,2,T3A3P9,Calgary,2024-06-23,transitional
+HS0000024,Matthew,Green,20000111,1,T8A9W2,Sherwood Park,2025-01-27,emergency_shelter
+HS0000025,Mark,Lee,19690329,1,T5K2J5,Edmonton,2024-06-08,transitional
+HS0000026,Matt,Green,20001101,1,T8A9W2,Sherwood Park,2022-01-18,emergency_shelter
+HS0000027,Donald,Allen,19570403,1,T2P5M9,Calgary,2023-02-11,transitional
+HS0000028,Barbara,Johnson,19681005,2,T2W5P7,Calgary,2024-10-12,transitional
+HS0000029,Barbara,Johnson,19681005,2,T2W5P7,calgary ab,2023-07-13,rent_supplement
+HS0000030,Pamela,Miller,19590731,2,T6L1A3,Edmonton,2024-12-12,supportive_housing
+HS0000031,Eric,Ortiz,19681222,1,T3A9K2,Calgary,2023-01-03,emergency_shelter
+HS0000032,Jessica,Lopez,19860323,2,T2B4N0,Calgary,2022-04-07,transitional
+HS0000033,Ronald,Cortez,19840327,1,T1H0R9,LETHBRIDGE,2024-11-03,supportive_housing
+HS0000034,Martinez,Kelly,19480717,2,T6E4Y0,Edmonton,2022-07-03,supportive_housing
+HS0000035,Dorothy,Day,19711112,2,T3H2G8,Calgary,2023-12-24,supportive_housing
+HS0000036,Daniel,Baker,20000605,1,T6L5R7,EDMONTON,2023-04-22,rent_supplement
+HS0000037,Raymond,Hoffman,19401111,1,T2A2G9,Calgary,2022-09-06,rent_supplement
+HS0000038,Logan,Archer,19850615,1,T5K6K4,Edmonton,2023-09-22,rent_supplement
+HS0000039,Jamie,Arnold,19680225,2,T6E9W0,Edmonton,2024-12-01,emergency_shelter
+HS0000040,Kimberly,Cooke,19470522,2,T5T7H1,edmonton ab,2024-02-20,transitional
+HS0000041,Klely,Campbell-Garcia,19790409,2,T6W7S7,edm,2025-12-04,emergency_shelter
+HS0000042,Olivia,Allvarado,19670407,2,T5H7N3,Edmonton,2025-10-22,emergency_shelter
+HS0000043,Sarah,Martin,19630903,2,T4R8M4,Red Deer,2025-10-11,emergency_shelter
+HS0000044,Thomas,Marshall,19431228,1,T5H4X5,edmonton ab,2024-12-28,supportive_housing
+HS0000045,Kimberly,Gibson,19430520,2,T3H2H9,Calgary,2025-04-10,rent_supplement
+HS0000046,Dave,Caldwell,19491107,1,T2T3T9,cgy,2023-04-29,rent_supplement
+HS0000047,Sarah,Martin,19630903,2,T4R8M4,Red Deer,2024-12-08,rent_supplement
+HS0000048,Jonathan,Mckay,19390216,1,T2T5S2,Calgary,2022-07-02,rent_supplement
+HS0000049,Jonathan,Clark,19881112,1,T8X0P8,Grande Prairie,2024-09-19,emergency_shelter
+HS0000050,Raymond,Kennedy,19680531,1,T3A1K2,cgy,2025-11-24,rent_supplement
+HS0000051,Dustin,Jordan,19721225,1,T2E9L5,Calgary,2023-04-04,rent_supplement
+HS0000052,Judith,Jacobs,19600920,2,T9H1E8,Fort McMurray,2023-07-25,transitional
+HS0000053,Sherri,Edwards,20040630,2,T6L9L5,Edmonton,2024-08-12,transitional
+HS0000054,Kenny,Kennedy,19460309,1,T1B7W2,Medicine Hat,2022-12-10,rent_supplement
+HS0000055,Jason,Silva,19860705,1,T1H2S2,Lethbridge,2022-12-07,rent_supplement
+HS0000056,David,Johnson,19540722,1,T2T2Z9,Calgary,2022-07-27,emergency_shelter
+HS0000057,Steven,Lin,19790706,1,T3A9H5,Calgary,2024-01-13,supportive_housing
+HS0000058,Jessica,Oliver,,2,T2B7E3,Calgary,2022-08-26,emergency_shelter
+HS0000059,Megan,Walker,19700818,2,T2T8Z9,Calgary,2023-12-08,supportive_housing
+HS0000060,Brian,Waller,19971116,1,T3H0S2,Calgary,2025-03-07,transitional
+HS0000061,Marshall,Tm,19431228,1,T5H4X5,Edmonton,2024-07-29,rent_supplement
+HS0000062,Mark,Baker,19420602,1,T6H9E8,Edmonton,2023-08-04,transitional
+HS0000063,Derek,Bowers,19620414,1,T2J5W4,Calgary,2023-10-08,transitional
+HS0000064,Thomas,Zavala,20040424,1,,Medicine Hat,2024-12-26,supportive_housing
+HS0000065,Deborah,Wright,20020715,2,,Edmonton,2024-05-03,transitional
+HS0000066,Steven,Lin,19790706,1,T3A9H5,Calgary,2025-11-18,rent_supplement
+HS0000067,Dusty,Tran,19480719,2,T5A9Z7,Edmonton,2024-01-02,transitional
+HS0000068,Kenneth,Kennedy,19640309,1,T1B7W2,Medicine Hat,2025-03-22,emergency_shelter
+HS0000069,Theresa,Valencia,19561112,2,T2J9W2,CALGARY,2024-04-15,rent_supplement
+HS0000070,Alexis,Ferguson,19380320,2,,Calgary,2025-05-30,transitional
+HS0000071,David,Caldwell,19491107,1,T2T3T9,Calgary,2024-10-28,rent_supplement
+HS0000072,Jonathan,Mckay,19390216,1,,Calgary,2025-07-06,emergency_shelter
+HS0000073,Eric,Nolan,19810417,1,T3E6T3,Calgary,2022-12-06,supportive_housing
+HS0000074,Taylor,Heath,20010412,1,T1G5V3,Taber,2025-03-29,rent_supplement
+HS0000075,Timothy,Koch,20040621,1,T3H0L2,Calgary,2023-01-20,emergency_shelter
+HS0000076,Jomathan,Clark,19881112,1,T8X0P8,GRANDE PRAIRIE,2024-11-22,transitional
+HS0000077,Allison,Hunter,20020503,2,T9A4R1,WETASKIWIN,2025-03-18,rent_supplement
+HS0000078,George,Cardenas,19950119,1,T5A0V2,Edmonton,2024-07-14,transitional
+HS0000079,Raymond,Kennedy,19680531,1,T3A1K2,Calgary,2025-09-18,emergency_shelter
+HS0000080,Margaret,Rocha,19750916,2,T2B3N1,Calgary,2025-05-08,transitional
+HS0000081,Joshua,Robinson,19580818,1,,Medicine Hat,2022-05-08,emergency_shelter
+HS0000082,Tori,Smith,19350326,2,T3H9V2,Calgary,2024-03-27,emergency_shelter
+HS0000083,Allen,Rosales,20000724,1,T9J1B5,Fort McMurray,2023-11-25,rent_supplement
+HS0000084,Billy,Mitchell,19870415,1,T6L8M6,edmonton ab,2024-03-31,transitional
+HS0000085,Dorothy,Yu,19870616,2,T8V0Y7,Grande Prairie,2024-12-29,rent_supplement
+HS0000086,George,Cardenas,19951019,1,T5A0V2,Edmonton,2023-07-17,transitional
+HS0000087,Brian,Ramirez,19760418,1,T9H3A3,ft. mcmurray,2022-05-02,emergency_shelter
+HS0000088,Smith,Angela,20050426,2,T5K5X8,Edmonton,2025-11-25,supportive_housing
+HS0000089,George,Cardenas,19951019,1,T5A0V2,Edmonton,2024-05-26,transitional
+HS0000090,Steven,Lin,19790706,1,T3A9H5,Calgary,2022-06-24,transitional
+HS0000091,Chad,Murray,19600606,1,T3H7V2,Calgary,2022-04-06,supportive_housing
+HS0000092,Sammy,Sanchez,19640107,2,T5T6X4,Edmonton,2025-07-11,transitional
+HS0000093,Jamie,Arnold,19680225,2,T6E9W0,Edmonton,2024-04-30,transitional
+HS0000094,Madeline,Fernandez,19391029,2,T3A3P9,Calgary,2025-11-03,emergency_shelter
+HS0000095,Valerie,Daniel,19360622,2,T5K4S0,Edmonton,2024-02-25,transitional
+HS0000096,Niccholas,Haynes,19860904,1,T6L5P3,Edmonton,2022-11-11,supportive_housing
+HS0000097,James,Benson-Mccarthy,19761101,1,T2E5Z0,Calgary,2024-06-08,supportive_housing
+HS0000098,Daniel,Baker,20000605,1,T6L5R7,Edmonton,2024-04-13,rent_supplement
+HS0000099,Tony,Smih,19810514,1,T5K1T2,Edmonton,2022-08-21,transitional
+HS0000100,William,Patton,19861211,1,T2J8Z4,CALGARY,2022-09-13,emergency_shelter
+HS0000101,Alexis,Fergusno,19830320,2,T2T6C6,Calgary,2023-05-25,supportive_housing
+HS0000102,Gabrielle,Hawkins,19691210,2,T5A9R7,Edmonton,2025-08-20,rent_supplement
+HS0000103,Mean,Evvans,19450809,2,T3E4E4,Calgary,2024-03-19,transitional
+HS0000104,Richard,Abbott,19701224,1,T2A6L7,Calgary,2023-11-18,rent_supplement
+HS0000105,Ashley,Burton,19870707,2,T9H7P6,Fort McMurray,2022-06-30,transitional
+HS0000106,Ace,Washington,19500501,1,T5K2G2,Edmonton,2024-11-22,supportive_housing
+HS0000107,Josephine,Adkins,20030713,2,T5A6B9,Edmonton,2022-11-16,emergency_shelter
+HS0000108,Cheryl,Wilson,19640224,2,T8H6B9,Sherwood Park,2025-01-18,supportive_housing
+HS0000109,Kevin,Kennedy,19960514,1,T4B8G6,Airdrie,2024-06-24,supportive_housing
+HS0000110,Nicholsa,Obrien,,1,T4A1T1,Airdrie,2024-01-30,transitional
+HS0000111,David,Caldwell,19491107,1,T2T3T9,Calgary,2022-05-22,supportive_housing
+HS0000112,Judiith,Robbins,19600920,2,T9H1E8,Fort McMurray,2025-10-28,rent_supplement
+HS0000113,Ace,Washington,19500501,1,T5K2G2,Edmonton,2024-03-03,emergency_shelter
+HS0000114,Emily,Charles,19851129,2,T3H3Y1,Calgary,2023-11-24,rent_supplement
+HS0000115,Jessica,Lewis,20050515,2,T5T5Y7,Edmonton,2025-06-10,rent_supplement
+HS0000116,Deborah,Torres,19621021,2,T1P8N6,Strathmore,2022-03-28,supportive_housing
+HS0000117,Timothy,Cobb,19890705,1,T1R4J8,Brooks,2023-12-06,rent_supplement
+HS0000118,Deborah,Torres,19621021,2,T1P8N6,Strathmore,2022-07-24,emergency_shelter
+HS0000119,Katherine,Doyle,19900628,2,T2J1B3,Calgary,2024-03-08,rent_supplement
+HS0000120,Joshua,Dudley,19581030,1,T6E7N1,Edmonton,2023-10-08,transitional
+HS0000121,Allison,Medina,19691111,2,T6E0P3,Edmonton,2023-12-11,supportive_housing
+HS0000122,Emily,Charles,19851129,2,,CALGARY,2024-05-26,emergency_shelter
+HS0000123,Patricia,Travis,19891105,2,T6W1S7,Edmonton,2022-03-31,supportive_housing
+HS0000124,Gabrielle,Murillo,19781108,2,T5A7G8,Edmonton,2024-05-18,rent_supplement
+HS0000125,Nathaniel,Baker,20051209,1,T6L7T4,Edmonton,2023-12-20,transitional
+HS0000126,Lauren,Daniels,19540420,2,T2P7Z7,Calgary,2024-11-11,rent_supplement
+HS0000127,Gerald,Oneill,19571028,1,T3E8N0,Calgary,2025-06-07,emergency_shelter
+HS0000128,Charles,Lynch,19550329,1,T4P8P1,Red Deer,2023-04-24,rent_supplement
+HS0000129,Connor,Davis,20051230,1,T2A4V2,Calgary,2025-01-28,emergency_shelter
+HS0000130,Joshua,Robinson,19580818,1,T1C1M8,Medicine Hat,2022-02-03,transitional
+HS0000131,Joshua,Moran,19851209,1,T3H6S8,Calgary,2023-09-08,supportive_housing
+HS0000132,Sherry,Arroyo,19741017,2,T2E1G4,Calgary,2023-01-31,emergency_shelter
+HS0000133,Margaret,Roca,19750916,2,T2B3N1,CALGARY,2025-06-22,rent_supplement
+HS0000134,Russell,Novak-House,19510910,1,T4P3E2,Red Deer,2022-01-05,transitional
+HS0000135,Lindsey,Walker,19670309,2,T5H2Z1,edmonton ab,2025-03-04,emergency_shelter
+HS0000136,Gabrielle,Murillo,19781108,2,T5A7G8,Edmonton,2022-12-05,transitional
+HS0000137,Timothy,Wong,19940723,1,T2J4K3,Calgary,2024-06-17,rent_supplement
+HS0000138,Penelope,Dominguez,19630707,2,T3E1M4,Calgary,2022-04-24,emergency_shelter
+HS0000139,Patricia,Baaker,19440726,2,T6E4A6,Edmonton,2022-03-12,transitional
+HS0000140,Sarah,Parsons,,2,T3A2B4,Calgary,2023-10-21,transitional
+HS0000141,William,Patton,19681211,1,T2J8Z4,cgy,2023-06-20,emergency_shelter
+HS0000142,Stephen,Russell,20040422,1,T1C8E9,med hat,2024-12-24,emergency_shelter
+HS0000143,Samantha,Adams,19890605,2,T6W3W7,Edmonton,2022-04-10,emergency_shelter
+HS0000144,Sherry,Arroyo,19741017,2,T2E1G4,Calgary,2024-04-20,rent_supplement
+HS0000145,Patrick,Rios,19760909,1,T6H0V5,edmonton ab,2022-04-04,transitional
+HS0000146,Nicholas,Haynes,19860904,1,T6L5P3,edmonton ab,2025-12-22,rent_supplement
+HS0000147,Raymond,Kennedy,19680531,1,T3A1K2,Calgary,2025-10-21,emergency_shelter
+HS0000148,Logan,Arcger,19850615,1,T4C1X3,Cochrane,2022-04-18,supportive_housing
+HS0000149,Emily,Charles,19851129,2,T3H3Y1,Calgary,2025-12-21,rent_supplement
+HS0000150,Gerald,Oneill,19571028,1,T3E8N0,Calgary,2024-01-04,supportive_housing
+HS0000151,Thomas,Zavala,20040424,1,,Medicine Hat,2022-02-19,rent_supplement
+HS0000152,Connor,Davis,20051230,1,T2A4V2,Calgary,2023-03-22,emergency_shelter
+HS0000153,Katherine,Freeman,19970627,2,,Calgary,2023-09-28,transitional
+HS0000154,Taylor,Heath,,1,T1G6W5,Taber,2022-10-07,rent_supplement
+HS0000155,Judith,Gonzalez,19591103,2,T4R4J2,Red Deer,2025-04-09,transitional
+HS0000156,Billy,Mitchell,19780415,1,T6L8M6,Edmonton,2022-07-30,emergency_shelter
+HS0000157,Sammy,Cohen,19691120,2,T6L2T2,Edmonton,2025-04-04,supportive_housing
+HS0000158,Megan,Evans,19450809,2,T3E4E4,CALGARY,2024-09-23,emergency_shelter
+HS0000159,Raymond,Jefferson,19671025,1,T2A0W2,Calgary,2025-02-06,emergency_shelter
+HS0000160,Kelly,Donovan,20020313,2,T9M0A4,Cold Lake,2024-09-30,rent_supplement
+HS0000161,Nick,Anderson,19990909,1,T6H1Y8,Edmonton,2023-10-16,supportive_housing
+HS0000162,Angel,Perez,19570521,1,T3E6Z2,Calgary,2023-08-05,emergency_shelter
+HS0000163,Lori,Hill,19801216,2,T4P8J3,Red Deer,2025-10-16,rent_supplement
+HS0000164,Jennifer,Nelson,19480719,2,T5A9Z7,Edmonton,2023-08-18,rent_supplement
+HS0000165,Russell,Novak-House,19510910,1,T5H4L7,Edmonton,2023-11-28,transitional
+HS0000166,Lindsey,Walker,19670309,2,T5H2Z1,edm,2025-09-12,rent_supplement
+HS0000167,Stephen,Russell,20040422,1,,Medicine Hat,2025-11-25,supportive_housing
+HS0000168,Nicholas,Edwards,19500807,1,T4A1T1,Airdrie,2025-11-09,rent_supplement
+HS0000169,Jessica,Lewis,20050515,2,,Edmonton,2023-08-10,emergency_shelter
+HS0000170,Juan,Terry,20000601,1,T6W2Z3,Edmonton,2023-08-07,transitional
+HS0000171,Nathaniel,Baker,20051209,1,T6L7T4,Edmonton,2022-05-05,supportive_housing
+HS0000172,Kelly,Donovan,20020313,2,T9M0A4,Cold Lake,2024-11-26,transitional
+HS0000173,Dorothy,Yu,19870616,2,T8V0Y7,Grande Prairie,2024-10-25,supportive_housing
+HS0000174,John,Wood,20000817,1,T6H3M2,Edmonton,2025-09-20,rent_supplement
+HS0000175,Jane,Ferrell,19840409,2,T3A1A9,Calgary,2024-04-17,supportive_housing
+HS0000176,Lori,Hill,19801216,2,,Red Deer,2022-07-26,transitional
+HS0000177,Patrick,Rios,19760909,1,T6H0V5,Edmonton,2024-10-12,transitional
+HS0000178,Jessica,Lewis,20050515,2,T5T5Y7,EDMONTON,2025-08-29,transitional
+HS0000179,Patricia,Contreras,19891105,2,,Edmonton,2023-06-25,transitional
+HS0000180,Dusty,Lynh,19550329,1,T4P8P1,Red Deer,2022-07-04,emergency_shelter
+HS0000181,Kendra,Maddox,19430513,2,T8N7E2,St. Albert,2022-10-05,emergency_shelter
+HS0000182,Tom,Zavala,20040424,1,T1A8P0,Medicine Hat,2024-04-14,supportive_housing
+HS0000183,Kerry,Nguyen,19600205,2,T3A3P1,Calgary,2023-09-03,emergency_shelter
+HS0000184,Nichollas,Edwards,19500807,1,T4A1T1,Airdrie,2024-04-01,rent_supplement
+HS0000185,Megan,Rubio,19420113,2,T2E2N6,Calgary,2022-07-17,emergency_shelter
+HS0000186,Peter,Martinez,19450713,1,T3H6S0,Calgary,2025-02-04,rent_supplement
+HS0000187,Katherine,Doyle,19900628,2,T2J1B3,Calgary,2022-12-12,transitional
+HS0000188,Ryan,Bryant,19351113,1,T5K5P7,Edmonton,2025-07-20,transitional
+HS0000189,Gabrielle,Hawkins,19691210,2,T6L6X8,Edmonton,2022-01-06,transitional
+HS0000190,Danny,Baker,20000605,1,T6L5R7,Edmonton,2025-03-20,emergency_shelter
+HS0000191,Kelly,Martinez,19480717,,T6E4Y0,Edmonton,2022-02-05,emergency_shelter
+HS0000192,Nicholas,Haynes,19860904,1,T6L5P3,Edmonton,2023-04-09,supportive_housing
+HS0000193,Mark,Perez,19931109,1,T5H4X6,Edmonton,2023-12-21,rent_supplement
+HS0000194,Penelope,Dominguez,19360707,2,T2A9C9,Calgary,2024-11-12,supportive_housing
+HS0000195,Katherine,Freeman,19790627,2,T2A1R4,Calgary,2025-01-22,supportive_housing
+HS0000196,Dustin,Jordan,19721225,1,T2E9L5,Calgary,2024-04-25,transitional
+HS0000197,Valerie,Daniel,19360622,2,T5K4S0,EDMONTON,2023-10-21,emergency_shelter
+HS0000198,Tori,Smith,19350326,2,T3H9V2,Calgary,2024-04-06,transitional
+HS0000199,Lindsey,Walker,19670309,2,T5H2Z1,Edmonton,2023-08-13,transitional
+HS0000200,Judith,Jacobs,19600920,2,,Fort McMurray,2025-07-03,rent_supplement

@@ -1,0 +1,401 @@
+record_id,first_name,last_name,dob,sex,postal,city,notes,case_open_date,program
+SS0000001,Judith,Cherry,28/08/1968,Female,t5h6w4,Edmonton,,2023-05-02,disability_support
+SS0000002,George,Cardenas,19/10/1995,Male,,Edmonton,,2024-06-13,child_care
+SS0000003,Jessica,Lopez,23/03/1986,Female,t2b4n0,cgy,Prefers French language services. Missed appointment on 2024-10-28.,2022-06-28,employment_training
+SS0000004,Maureen,Elliott,10/07/1985,Female,t2t7t9,Calgary,,2023-09-22,disability_support
+SS0000005,Allison,Blair,31/03/1976,Female,t4b9r6,Airdrie,Missed appointment on 2023-02-02.,2022-09-24,disability_support
+SS0000006,Alyssa,Roegrs,16/04/1938,Female,t6w2p6,Edmonton,Moved from Lethbridge in 2023.,2025-05-29,disability_support
+SS0000007,Raymond,Ellis,23/11/1987,Male,t6e1j4,Edmonton,,2024-08-18,disability_support
+SS0000008,Matthew,Kim,22/11/1950,Male,t6w9y7,edm,Prefers Cree interpreter.,2025-11-29,child_care
+SS0000009,David,Johnson,22/07/1954,Male,t2t2z9,calgary ab,Prefers French language services.,2025-08-04,disability_support
+SS0000010,Allison,Hill-Walker,28/04/1949,Female,t2e3n1,Calgary,,2022-06-14,employment_training
+SS0000011,Nicholas,Edwards,07/08/1950,Male,t4a1t1,Airdrie,"Phone number disconnected, use email. Prefers French language services.",2023-09-07,disability_support
+SS0000012,Mark,Diaz,20/07/1992,Male,t6h0e4,Edmonton,Prefers Cree interpreter.,2022-12-11,disability_support
+SS0000013,Linda,Leonard,05/09/1999,Female,t9j9v3,Fort McMurray,,2023-06-02,child_care
+SS0000014,Nathaniel,Baker,12/09/2005,Male,t6l7t4,Edmonton,,2025-04-25,income_support
+SS0000015,Curtis,Smith,26/02/1941,Male,t6h5l3,Edmonton,Prefers French language services. Follow up in March.,2024-03-03,income_support
+SS0000016,Lauren,Hurst,25/05/2001,Female,t2j3l1,Calgary,Prefers Cree interpreter.,2023-06-27,employment_training
+SS0000017,Joshua,Solis,15/12/1970,Male,t2e1s9,calgary ab,Prefers Cree interpreter.,2025-06-26,child_care
+SS0000018,Catherine,Joyce,09/05/1967,,t5a6v0,EDMONTON,Prefers Cree interpreter. Requested bus tickets for medical travel. Now uses married name Nunez.,2023-02-02,disability_support
+SS0000019,Lisa,Ball,20/09/1979,Female,t3a0e6,Calgary,Prefers Cree interpreter. Requested bus tickets for medical travel.,2024-10-15,income_support
+SS0000020,Amanda,Rodriguez,19/03/2006,Female,t9a6e3,Wetaskiwin,,2022-04-28,child_care
+SS0000021,Peter,Martinez,31/07/1945,Male,t3h6s0,Calgary,,2022-10-03,employment_training
+SS0000022,Matthew,Kim,22/11/1950,Male,,Edmonton,Missed appointment on 2025-09-02.,2025-03-17,income_support
+SS0000023,Nicholas,Sheppard,13/08/1967,Male,t2b8r3,Calgary,,2024-05-25,income_support
+SS0000024,Donald,Smith,17/05/1966,Male,t0a9g7,Lac La Biche,Moved from Calgary in 2015. Lives with sister Shane.,2025-12-06,child_care
+SS0000025,Sarah,Marrin,03/09/1963,Female,t4r8m4,reddeer,,2025-10-02,child_care
+SS0000026,Samuel,Fowler,28/10/1967,Male,t4c4v4,Cochrane,,2024-05-26,income_support
+SS0000027,Raymond,Jefferson,25/10/1967,Male,t2a0w2,Calgary,Lives with sister Cynthia.,2024-08-28,employment_training
+SS0000028,Joshua,Sanders,06/06/1963,Male,t4r6l7,Red Deer,Lives with sister Michelle.,2024-09-01,employment_training
+SS0000029,Edward,Bush,15/02/1968,Male,t2e0m5,Calgary,,2023-05-07,child_care
+SS0000030,Ashley,Burton,07/07/1987,Female,t9h7p6,Fort McMurray,Lives with sister Scott.,2023-12-30,child_care
+SS0000031,Gloria,Atkinson,10/12/1945,Female,,Red Deer,Lives with sister Crystal.,2025-05-22,income_support
+SS0000032,William,Jonse,30/09/1993,Male,,edmonton ab,Has two children in care of grandmother. Referred by outreach worker William.,2023-04-28,employment_training
+SS0000033,Allen,Robinson,29/05/1999,Male,,Edmonton,,2023-12-19,disability_support
+SS0000034,Peter,Stewart,05/05/1989,Male,t4p8j3,Red Deer,Has two children in care of grandmother.,2023-07-27,employment_training
+SS0000035,Scott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,Prefers French language services.,2025-09-04,income_support
+SS0000036,Monica,Martin,02/06/1988,Female,t1j9w6,LETHBRIDGE,"Phone number disconnected, use email. Prefers Cree interpreter.",2024-06-20,disability_support
+SS0000037,Brandon,Henderson,31/05/2000,Male,t2a3b5,Calgary,,2024-05-11,income_support
+SS0000038,Jon,Johnson,24/03/1939,Male,t2e6z1,Calgary,,2025-05-15,income_support
+SS0000039,Theresa,Valencia,12/11/1956,Female,,Calgary,,2025-02-21,disability_support
+SS0000040,Peter,Martinez,31/07/1945,Male,t3h6s0,Calgary,,2025-10-23,employment_training
+SS0000041,Nick,Haynes,09/04/1986,Male,t6l5p3,Edmonton,Missed appointment on 2023-03-05.,2025-06-12,employment_training
+SS0000042,Barbara,Johnson,05/10/1968,Female,t2w5p7,Calgary,,2024-06-07,employment_training
+SS0000043,Kimberly,Adams,15/03/1969,Female,t5k7b2,Edmonton,Requested bus tickets for medical travel. Prefers French language services.,2022-08-23,child_care
+SS0000044,Timothy,Davenport,16/12/1970,Male,t9e8b5,LEDUC,Lives with sister Shannon.,2025-06-13,income_support
+SS0000045,Amanda,Moore,30/01/1988,Female,t1s8v0,OKOTOKS,,2025-10-28,income_support
+SS0000046,Scott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,,2025-07-24,income_support
+SS0000047,Kevin,Pacheco,31/07/1982,Male,t6w0e5,edmonton ab,,2023-06-18,employment_training
+SS0000048,Pamela,Bentley-Byrd,11/11/1942,Female,t6w3e0,Edmonton,,2025-01-14,employment_training
+SS0000049,Cindy,Smith,12/02/1989,Female,t2t2r5,CALGARY,,2022-05-12,disability_support
+SS0000050,Jessica,Oliver,22/11/1937,Female,t2b7e3,Calgary,,2024-02-23,child_care
+SS0000051,Henry,Dixon,09/12/1970,Male,,Edmonton,"Phone number disconnected, use email.",2023-01-20,disability_support
+SS0000052,Victoria,Fletcher,06/04/1959,Female,,Calgary,,2025-01-04,child_care
+SS0000053,Dusy,Lewis,12/02/2004,Female,t3h0r0,Calgary,Prefers French language services. Legal first name is Catherine.,2024-03-25,disability_support
+SS0000054,Mark,Perez,09/11/1993,Male,t5h4x6,edmonton ab,,2024-03-23,child_care
+SS0000055,Kristopher,Harvey,26/03/1992,Male,t2t7e2,Calgary,,2024-08-05,income_support
+SS0000056,Joshua,Baker,07/11/2003,Male,t9k8a9,Fort McMurray,,2022-09-04,child_care
+SS0000057,Lindsey,Walker,09/03/1967,Female,,Edmonton,"Phone number disconnected, use email.",2023-03-16,income_support
+SS0000058,Pamela,Bentley-Byrd,11/11/1942,Female,t6w3e0,Edmonton,,2023-08-25,employment_training
+SS0000059,Timothy,Shaffer,01/01/1954,Male,t1k3m6,Lethbridge,,2023-09-28,child_care
+SS0000060,Jessica,Chavez,16/03/1942,Female,t4b5v8,Airdrie,Lives with sister Erika.,2022-03-23,disability_support
+SS0000061,Misty,Bray,27/11/1960,Female,t2e3a9,Calgary,Client says friends call them Sasha.,2025-05-11,income_support
+SS0000062,Charles,Suarez,05/10/1938,Male,,EDMONTON,,2024-09-07,income_support
+SS0000063,Tink,Daniels,20/04/1954,Female,t2p7z7,Calgary,,2024-10-02,employment_training
+SS0000064,Jonathan,Mckay,16/02/1939,Male,t2e2h1,Calgary,,2023-06-04,income_support
+SS0000065,Amanda,Moore,30/01/1988,Female,t1s8v0,OKOTOKS,,2022-04-13,income_support
+SS0000066,Gloria,Atkinson,10/12/1945,Female,t4p7k0,Red Deer,Relocated from Calgary after job loss. Follow up in June.,2024-11-19,employment_training
+SS0000067,Joshua,Solis,15/12/1970,Male,t2e1s9,Calgary,,2023-08-24,disability_support
+SS0000068,Sandra,Warner,08/05/1972,Female,t2e8v3,CALGARY,,2023-03-18,income_support
+SS0000069,Bo,Henderson-Owens,07/05/1954,Male,t6l1m3,Edmonton,Name on health card: Jeffrey Henderson-Owens.,2023-01-27,income_support
+SS0000070,Amnada,Moore,30/01/1988,,t1s8v0,OKOTOKS,,2025-01-29,disability_support
+SS0000071,Jonathan,Johnson,,Male,t2e6z1,Calgary,Lives with sister Tamara. Has two children in care of grandmother.,2023-06-02,disability_support
+SS0000072,Thomas,Marshall,28/12/1943,Male,t5h4x5,Edmonton,,2022-05-07,disability_support
+SS0000073,Nathaniel,Holmes,15/07/1938,Male,t1s5k0,Okotoks,,2024-06-24,child_care
+SS0000074,William,Jones,30/09/1993,Male,t5t3m7,Edmonton,Requested bus tickets for medical travel.,2023-06-28,disability_support
+SS0000075,Miller,Dylan,28/12/1971,Male,t8w3l2,Grande Prairie,,2023-04-27,disability_support
+SS0000076,Dave,Caldwell,07/11/1949,Male,,Calgary,,2024-10-16,income_support
+SS0000077,Dusty,Tran,19/07/1948,Female,t5a9z7,Edmonton,Previously known as Dusty Nelson.,2024-12-21,income_support
+SS0000078,Annette,Powell,22/01/1941,Female,t1k1y5,Lethbridge,Has two children in care of grandmother. Lives with sister Philip.,2022-05-12,income_support
+SS0000079,Logan,Archer,15/06/1985,Male,t5k6k4,Edmonton,Has two children in care of grandmother. Prefers French language services.,2025-06-17,employment_training
+SS0000080,Theresa,Valencia,12/11/1956,Female,t2j9w2,Calgary,Referred by outreach worker Elizabeth.,2025-07-11,income_support
+SS0000081,Barbara,Freeman,26/02/1960,Female,t5a2n0,Edmonton,Requested bus tickets for medical travel.,2022-05-26,income_support
+SS0000082,Joshua,Robinson,18/08/1958,Male,t1c1m8,Medicine Hat,,2024-09-30,disability_support
+SS0000083,Judith,Smith,16/12/1945,Female,t8n9j1,St. Albert,"Follow up in June. Phone number disconnected, use email.",2023-04-25,employment_training
+SS0000084,Dainel,Baker,05/06/2000,Male,t6l5r7,Edmonton,Prefers Cree interpreter.,2023-06-15,child_care
+SS0000085,Rita,Keith,23/03/1935,Female,t4a7p1,Airdrie,,2025-04-05,income_support
+SS0000086,Patrick,Cruz,02/04/1943,Male,t6l7a6,Edmonton,Requested bus tickets for medical travel. Prefers French language services.,2023-04-05,disability_support
+SS0000087,Ally,Medina,11/11/1969,Female,t6e0p3,Edmonton,Has two children in care of grandmother. Prefers Cree interpreter.,2025-10-04,employment_training
+SS0000088,Jessie,Chavez,16/03/1942,Female,t4b5v8,Airdrie,Prefers Cree interpreter.,2023-06-08,child_care
+SS0000089,Tyler,Davis,30/10/1943,Male,t9h3j3,Fort McMurray,Referred by outreach worker David. Surname changed to Rogers in 2011.,2023-08-09,child_care
+SS0000090,Henry,King-Martinez,04/08/2003,Male,t1v6k3,HIGH RIVER,,2022-08-28,income_support
+SS0000091,Barbara,Reed,24/12/1960,Female,t6w4z7,Edmonton,,2022-09-10,employment_training
+SS0000092,Kristen,Patterson,06/08/1944,Female,t2w5z6,Calgary,,2022-10-08,employment_training
+SS0000093,Judith,Smith,16/12/1945,Female,,St. Albert,,2025-07-15,child_care
+SS0000094,Kristopher,Harvey,26/03/1992,Male,t9e7v3,Leduc,Missed appointment on 2023-09-15. Lives with sister Kellie.,2022-03-09,income_support
+SS0000095,Jonathan,Mckay,16/02/1939,Male,t2t5s2,Calgary,"Lives with sister Michael. Phone number disconnected, use email.",2024-08-06,employment_training
+SS0000096,Jose,Schultz,18/06/1984,Male,t2p1m0,Calgary,Has two children in care of grandmother. Has two children in care of grandmother.,2023-01-07,income_support
+SS0000097,Scott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,Requested bus tickets for medical travel.,2025-05-03,employment_training
+SS0000098,Richard,Pearson,11/06/1992,Male,t3e4j0,CALGARY,,2023-12-30,child_care
+SS0000099,Scott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,,2025-11-05,employment_training
+SS0000100,Sarah,Martin,03/09/1963,Female,t4r8m4,Red Deer,,2025-07-21,disability_support
+SS0000101,Matthew,Smith,03/05/2003,Male,t5t7j5,Edmonton,,2022-10-29,income_support
+SS0000102,Edward,Bush,15/02/1968,Male,t2e0m5,Calgary,,2023-07-26,child_care
+SS0000103,Gabrielle,Murillo,08/11/1978,Female,t5a7g8,Edmonton,Follow up in September. Prefers French language services.,2023-03-14,employment_training
+SS0000104,Brandon,Henderson,26/10/1939,Male,t2b5z9,Calgary,,2025-04-23,employment_training
+SS0000105,Tink,Daniels,20/04/1954,Female,t2p7z7,Calgary,,2023-08-17,income_support
+SS0000106,Raymond,Ellis,23/11/1987,Male,t6e1j4,Edmonton,,2024-02-21,employment_training
+SS0000107,Monique,Christian,07/04/1962,Female,t9m1k8,Cold Lake,Has two children in care of grandmother. Referred by outreach worker Robert.,2025-05-29,employment_training
+SS0000108,Jessica,Oliver,22/11/1937,Female,t2b7e3,Calgary,Requested bus tickets for medical travel. Previously lived in Red Deer. Missed appointment on 2024-01-24.,2024-01-17,child_care
+SS0000109,Frederick,Keith,11/04/1980,Male,t3h7p5,Calgary,Lives with sister Angela.,2022-06-09,child_care
+SS0000110,Joan,Henderson,05/10/1951,Female,,Edmonton,"Follow up in January. Phone number disconnected, use email.",2022-09-07,disability_support
+SS0000111,Raymond,Shields,05/04/1988,Female,t5a0n1,Edmonton,,2023-02-28,disability_support
+SS0000112,Ronald,Montgomery,10/05/1945,Male,t1h4m9,Lethbridge,,2023-11-29,income_support
+SS0000113,Timothy,Shaffer,10/01/1954,Male,t1k3m6,Lethbridge,,2025-11-07,disability_support
+SS0000114,Jamws,Brown,30/09/1962,Male,t4p8s6,RED DEER,Referred by outreach worker Dylan.,2023-11-11,employment_training
+SS0000115,Maureen,Elliott,10/07/1985,Female,t2t7t9,Calgary,Referred by outreach worker Lisa. Prefers French language services.,2025-10-06,disability_support
+SS0000116,Brandon,Henderson,31/05/2000,Male,t2a3b5,Calgary,Missed appointment on 2024-06-27.,2023-10-07,income_support
+SS0000117,Jeffrey,Wood,20/11/1955,Male,t2j5s4,cgy,Has two children in care of grandmother. Prefers French language services.,2022-05-07,child_care
+SS0000118,Stuart,Gardner,15/09/1971,Male,t2p3l2,Calgary,,2023-08-06,income_support
+SS0000119,Judith,Hill,03/06/1975,Female,t2w6h9,Calgary,,2022-12-15,disability_support
+SS0000120,Annette,Powell,22/01/1941,Female,t1j2t7,Lethbridge,Referred by outreach worker Lucas.,2022-06-03,child_care
+SS0000121,Steve,Pena,04/04/1964,Male,t5a9y8,Edmonton,Follow up in June.,2022-08-15,income_support
+SS0000122,Ronald,Mntgomery,10/05/1945,Male,t1k4w7,LETHBRIDGE,,2022-08-02,income_support
+SS0000123,Mark,Perez,09/11/1993,Male,t5h4x6,Edmonton,,2022-03-01,child_care
+SS0000124,Jeff,Henderson-Owens,07/05/1954,Male,t6l1m3,Edmonton,Requested bus tickets for medical travel. Has two children in care of grandmother. Client says friends call them Bo.,2022-08-04,employment_training
+SS0000125,Jacob,Davis,06/10/1941,Male,t4a0x0,Airdrie,,2025-03-24,income_support
+SS0000126,Cory,Perez-White,28/11/1937,Male,,St. Albert,"Moved from Calgary in 2023. Phone number disconnected, use email. Requested bus tickets for medical travel.",2022-01-30,disability_support
+SS0000127,Michael,Mcclain,05/09/1957,,t2t5j4,cgy,,2023-02-02,employment_training
+SS0000128,Kevin,Pacheco,31/07/1982,Male,t6w0e5,EDMONTON,,2022-12-02,income_support
+SS0000129,Henry,King,04/08/2003,Male,t1v6k3,High River,Requested bus tickets for medical travel. Prefers French language services.,2022-06-22,disability_support
+SS0000130,Mark,Baker,20/06/1942,Male,t6h9e8,Edmonton,,2025-04-20,child_care
+SS0000131,Judith,Gonzalez,03/11/1959,Female,,Red Deer,,2023-03-24,disability_support
+SS0000132,Andrew,Decker,02/02/1967,Male,t2t0h4,Calgary,Missed appointment on 2023-03-16. Missed appointment on 2024-01-05. Relocated from Edmonton after job loss.,2024-09-19,disability_support
+SS0000133,Gabrielle,Murillo,08/11/1978,Female,t5a7g8,edmonton ab,Has two children in care of grandmother. Prefers Cree interpreter.,2024-02-16,disability_support
+SS0000134,Nicholas,Hensey,15/12/1938,Male,t6e2t8,Edmonton,Prefers French language services. Maiden name Ray. Prefers Cree interpreter.,2023-01-11,disability_support
+SS0000135,Kathy,Munoz,31/03/1940,Female,t6h0b9,EDMONTON,,2025-01-21,child_care
+SS0000136,Allen,Robinson,29/05/1999,Male,,Edmonton,,2022-08-12,disability_support
+SS0000137,Baker,Joshua,07/11/2003,Male,t9k8a9,Fort McMurray,Prefers Cree interpreter. Referred by outreach worker Michael.,2024-06-05,disability_support
+SS0000138,Dusy,Lynch,29/03/1955,Male,t4p8p1,Red Deer,"ID shows first name Charles. Missed appointment on 2025-11-04. Phone number disconnected, use email.",2023-07-15,employment_training
+SS0000139,Minique,Christian,07/04/1962,Female,t9m1k8,Cold Lake,,2022-04-16,employment_training
+SS0000140,Jeffrey,Wood,20/11/1955,Male,t2j5s4,Calgary,,2024-03-28,child_care
+SS0000141,Stephen,Walssh,10/08/1971,Male,t3e1z9,Calgary,,2024-04-25,income_support
+SS0000142,Joshua,Moran,09/12/1985,Male,t3h6s8,Calgary,,2024-02-28,disability_support
+SS0000143,Paul,Payne,19/05/1963,Male,t2t3k6,Calgary,Referred by outreach worker Angela.,2023-08-30,income_support
+SS0000144,Richard,Pearson,11/06/1992,Male,t3e4j0,Calgary,,2025-09-18,disability_support
+SS0000145,Deborah,Wright,15/07/2020,Female,t5a9m7,edm,Follow up in March. Referred by outreach worker Tina.,2023-01-30,disability_support
+SS0000146,Matthew,Grewn,11/01/2000,Male,,Sherwood Park,Missed appointment on 2023-04-15. Missed appointment on 2023-01-26.,2025-02-12,child_care
+SS0000147,Lee,Jackson,08/11/1970,Male,t5a1s3,Edmonton,"Has two children in care of grandmother. Phone number disconnected, use email.",2023-06-01,child_care
+SS0000148,Christine,Green,02/06/1975,Female,t5k7a8,Edmonton,Prefers French language services.,2024-04-28,disability_support
+SS0000149,Eleanor,Ray,05/01/1975,Female,t3h9k4,Calgary,Missed appointment on 2023-09-29. Missed appointment on 2024-06-09.,2024-11-29,employment_training
+SS0000150,Timothy,Davenport,16/12/1970,Male,t9e8b5,Leduc,Referred by outreach worker Tina. Referred by outreach worker Crystal.,2025-06-14,child_care
+SS0000151,Stephen,Walsh,10/08/1971,Male,t3e1z9,Calgary,,2022-07-29,disability_support
+SS0000152,Lisa,Ball,20/09/1979,Female,t3a0e6,CALGARY,,2022-04-09,disability_support
+SS0000153,Xander,Sanchez,30/10/1988,Male,,Calgary,,2025-01-17,child_care
+SS0000154,Linda,Leonard,05/09/1999,Female,,Fort McMurray,Missed appointment on 2024-12-11. Prefers French language services.,2022-11-06,income_support
+SS0000155,Washington,Matthew,01/05/1950,Male,t5k2g2,edmonton ab,Prefers Cree interpreter. Client says friends call him Ace.,2023-04-27,disability_support
+SS0000156,Kimberly,Young,29/03/1998,Female,t4p7p8,Red Deer,Has two children in care of grandmother. Follow up in January.,2022-02-26,income_support
+SS0000157,Alexis,Ferguson,20/03/1938,Female,t2t6c6,Calgary,Referred by outreach worker James. Follow up in January.,2022-03-16,disability_support
+SS0000158,James,Benson-Mccarthy,01/11/1976,Male,t2e5z0,cgy,Lives with sister Martin.,2022-07-13,child_care
+SS0000159,Christine,Green,02/06/1975,Female,t5k7a8,Edmonton,,2025-05-26,disability_support
+SS0000160,Monica,Martin,02/06/1988,Female,,Lethbridge,,2023-07-26,employment_training
+SS0000161,Paul,Herring,10/04/1967,Male,t2e1l6,Calgary,,2023-11-10,child_care
+SS0000162,Allison,Medina,11/11/1969,Female,t6e0p3,Edmonton,Lives with sister Julia. Prefers Cree interpreter.,2022-10-18,income_support
+SS0000163,Samantha,Cohen,20/11/1969,Female,,Edmonton,,2024-02-10,employment_training
+SS0000164,Alexandra,Moore,14/06/1995,Female,t6e0z7,Edmonton,,2024-12-11,employment_training
+SS0000165,Paul,Herring,01/04/1967,Male,t2e1l6,Calgary,,2024-02-12,income_support
+SS0000166,Jonathan,Mckay,16/02/1939,Male,t2e2h1,Calgary,Referred by outreach worker Sandra.,2024-03-17,income_support
+SS0000167,Mark,Baker,02/06/1942,Male,t6h9e8,Edmonton,,2023-02-19,income_support
+SS0000168,Meghan,Powell,01/02/1990,Female,t1h7h2,Lethbridge,,2025-05-29,disability_support
+SS0000169,Joselh,Evans,17/12/1942,Male,t6h7a4,Edmonton,Moved from Calgary in 2022.,2022-05-09,disability_support
+SS0000170,David,Johnson,22/07/1954,Male,t2t2z9,Calgary,Prefers Cree interpreter.,2024-07-24,disability_support
+SS0000171,Peter,Stewart,05/05/1989,Male,t4p8j3,Red Deer,,2025-07-01,child_care
+SS0000172,Pat,Cruz,02/04/1943,Male,t8n1b7,St. Albert,,2022-10-08,employment_training
+SS0000173,Matt,Kim,22/11/1950,,t6w9y7,EDMONTON,Has two children in care of grandmother.,2022-06-09,employment_training
+SS0000174,Patrick,Hlal,,Male,,Calgary,,2022-05-05,child_care
+SS0000175,Nicmy,Johnson,29/05/1956,Male,t5k1a2,Edmonton,Has two children in care of grandmother. Lives with sister Donna. Now uses married name Perez.,2025-01-19,child_care
+SS0000176,Anna,Walker,23/08/1937,Male,t9v2n6,Lloydminster,Requested bus tickets for medical travel.,2023-11-21,income_support
+SS0000177,Barbara,Johnson,05/10/1968,Female,t2w5p7,Calgary,,2023-07-01,income_support
+SS0000178,Angela,Waer,27/03/1964,Female,t3e0t3,Calgary,Prefers French language services.,2025-09-13,income_support
+SS0000179,Pamela,Boyd,20/08/1989,Female,t1b6n4,Medicine Hat,,2025-11-17,child_care
+SS0000180,Joan,Henderson,,Female,t6e1s1,Edmonton,,2023-07-02,employment_training
+SS0000181,Dorothy,Yu,16/06/1987,Female,t8v0y7,Grande Prairie,"Phone number disconnected, use email.",2023-03-03,disability_support
+SS0000182,Paddy,Lopez,01/12/1979,Male,t1c8g6,Medicine Hat,Prefers French language services.,2022-03-31,child_care
+SS0000183,Timothy,Shaffer,01/01/1954,Male,t1k3m6,Lethbridge,,2022-04-27,employment_training
+SS0000184,Megan,Walker,18/08/1970,Female,t2t8z9,Calgary,Missed appointment on 2025-11-08.,2023-07-19,child_care
+SS0000185,James,Walton,10/11/1955,Male,t3h8s4,Calgary,,2024-03-08,child_care
+SS0000186,Lindsey,Walker,09/03/1967,Female,t5h2z1,Edmonton,Prefers Cree interpreter.,2022-02-18,disability_support
+SS0000187,Stuart,Gardner,15/09/1971,Male,t2p3l2,Calgary,,2022-08-10,child_care
+SS0000188,Gabrielle,Hwakins,10/12/1969,Female,t6l6x8,Edmonton,Requested bus tickets for medical travel. Requested bus tickets for medical travel.,2022-04-15,income_support
+SS0000189,Judith,Robins,20/09/1960,Female,t9k4p4,Fort McMurray,Now uses married name Jacobs. Referred by outreach worker Kimberly.,2023-07-24,disability_support
+SS0000190,Robert,Evans,07/11/1945,Male,t1h9j6,LETHBRIDGE,Lives with sister Patrick.,2024-05-31,child_care
+SS0000191,Deborah,Wright,15/07/2002,Female,t5a9m7,Edmonton,Missed appointment on 2023-02-20.,2024-11-20,child_care
+SS0000192,Brian,Waller,16/11/1997,Male,,Edmonton,Relocated from Calgary after job loss.,2023-11-30,disability_support
+SS0000193,Tommy,Marshall,28/12/1943,Male,,Edmonton,,2023-07-31,child_care
+SS0000194,April,Frost,27/04/1949,Female,t6e8b3,Edmonton,,2023-08-01,employment_training
+SS0000195,Ronald,Montgomery,10/05/1945,Male,t1h4m9,Lethbridge,Prefers French language services.,2024-06-10,disability_support
+SS0000196,Joseph,Lopez,18/01/1972,Male,t6w0g8,Edmonton,,2022-08-02,disability_support
+SS0000197,Joseph,Coleman,06/03/1949,Male,t5h2n2,Edmonton,Prefers French language services.,2023-05-04,disability_support
+SS0000198,Nicky,Sheppard,31/08/1967,Male,t2b8r3,Calgary,,2024-10-06,income_support
+SS0000199,Raymod,Kennedy,31/05/1968,Male,t3a1k2,Calgary,Missed appointment on 2024-03-08.,2022-06-26,employment_training
+SS0000200,Kimberly,Adams,15/03/1969,Female,t5k7b2,edm,,2022-02-10,income_support
+SS0000201,David,Johnson,22/07/1954,Male,,Calgary,Requested bus tickets for medical travel.,2023-08-25,employment_training
+SS0000202,Cheryl,Wilson,24/02/1964,Female,t8h6b9,Sherwood Park,,2025-11-20,income_support
+SS0000203,Ann,Williams,20/03/1942,Female,t8h9l0,Sherwood Park,,2024-05-22,employment_training
+SS0000204,Jess,Harris,06/04/1955,Female,t8n0c6,St. Albert,Lives with sister Jane. Prefers French language services.,2022-11-30,employment_training
+SS0000205,Anthony,Smith,14/05/1981,Male,t5k1t2,Edmonton,,2024-08-08,employment_training
+SS0000206,Eleanor,Ray,05/01/1975,Female,t3h9k4,calgary ab,,2023-03-20,child_care
+SS0000207,Matthew,Washington,05/01/1950,Male,,EDMONTON,,2024-12-14,disability_support
+SS0000208,Nicholas,Sheppard,31/08/1967,Male,t2b8r3,Calgary,"Phone number disconnected, use email.",2022-07-30,disability_support
+SS0000209,Robert,Blair,03/09/1951,Male,,Edmonton,Now uses married name Roman.,2025-08-17,disability_support
+SS0000210,George,Cardenas,19/10/1995,Male,,Edmonton,,2022-04-26,employment_training
+SS0000211,Jeffrey,Fowler,09/07/1947,Male,t5a8j8,Edmonton,,2023-12-04,income_support
+SS0000212,Sasha,Bray,27/11/1960,Female,t2e3a9,Calgary,,2022-09-26,child_care
+SS0000213,Barbara,Johnson,05/10/1968,Female,t2w5p7,CALGARY,Follow up in March.,2025-06-13,income_support
+SS0000214,Ace,Washington,01/05/1950,Male,t5k2g2,Edmonton,Prefers French language services. ID shows first name Matthew.,2023-05-12,child_care
+SS0000215,James,Brown,30/09/1962,Male,,Red Deer,,2024-11-03,child_care
+SS0000216,Andrew,Decker,20/02/1967,Male,t2t0h4,cgy,Has two children in care of grandmother.,2024-05-04,employment_training
+SS0000217,Sue,Mathis,05/08/1985,Female,t8n8n6,St. Albert,,2024-04-22,disability_support
+SS0000218,Sue,Mathis,05/08/1985,Female,t8n8n6,St. Albert,Referred by outreach worker Jennifer. Missed appointment on 2024-03-27.,2025-12-11,income_support
+SS0000219,Patricia,Wilson,25/05/1970,Female,t9a4b4,WETASKIWIN,,2024-12-23,employment_training
+SS0000220,James,Brown,30/09/1962,Male,t4p8s6,Red Deer,,2024-09-17,child_care
+SS0000221,Judith,Gonzalez,03/11/1959,Female,t4r4j2,Red Deer,"Phone number disconnected, use email. Has two children in care of grandmother.",2022-11-09,employment_training
+SS0000222,Cory,Perez-White,28/11/1937,Male,t8n5c0,St. Albert,,2025-05-15,employment_training
+SS0000223,Charles,Suarez,05/01/1938,Male,,Edmonton,,2022-08-04,employment_training
+SS0000224,Tink,Daniels,20/04/1954,Female,t2p7z7,Calgary,ID shows first name Lauren.,2023-01-03,employment_training
+SS0000225,Barbara,Reed,24/12/1960,Female,t5a8a2,Edmonton,,2025-05-12,child_care
+SS0000226,Kelly,Donovan,13/03/2002,Female,t9m0a4,Cold Lake,,2024-02-07,employment_training
+SS0000227,Jessica,Chavez,16/03/1924,Female,,Airdrie,,2022-02-10,disability_support
+SS0000228,Joan,Henderson,05/10/1951,Female,t6e1s1,edm,,2023-07-15,disability_support
+SS0000229,William,Jones,30/09/1993,Male,t5t3m7,Edmonton,Missed appointment on 2025-05-10.,2023-12-28,employment_training
+SS0000230,Gonzalez,Judith,03/11/1959,Female,t4r4j2,Red Deer,Missed appointment on 2025-05-06.,2025-10-05,income_support
+SS0000231,William,Lambert,15/09/1964,Male,t2t0a2,Calgary,,2022-05-14,child_care
+SS0000232,Samuel,Fowler,28/10/1967,Male,t4c4v4,Cochrane,Follow up in January.,2025-01-18,child_care
+SS0000233,Logan,Archer,15/06/1985,Male,,Edmonton,Previously lived in Cochrane.,2025-01-21,child_care
+SS0000234,Nate,Baker,09/12/2005,Male,t6l7t4,Edmonton,,2024-01-14,child_care
+SS0000235,George,Cardenas,19/10/1995,Male,t5a0v2,Edmonton,,2024-03-27,child_care
+SS0000236,Robert,Romman,03/09/1951,Male,t6l9y8,Edmonton,Nee Blair.,2023-10-01,child_care
+SS0000237,James,Benon,01/11/1976,Male,t2e5z0,Calgary,Referred by outreach worker Madeline.,2022-04-25,employment_training
+SS0000238,Catherine,Nnuez,09/05/1967,Female,t5a6v0,Edmonton,Previously known as Catherine Joyce.,2022-07-14,child_care
+SS0000239,Joseph,Poole,29/09/2005,Male,t6h7j0,Edmonton,,2023-05-08,employment_training
+SS0000240,Henry,Martinez,04/08/2003,Male,t1v6k3,High River,,2024-09-24,employment_training
+SS0000241,Anthony,Gray,07/09/1975,Male,,Calgary,,2022-04-26,disability_support
+SS0000242,George,Cardenas,19/10/1995,Male,,Edmonton,,2023-12-01,employment_training
+SS0000243,Angel,Perez,21/05/1957,Male,t3e6z2,Calgary,"Phone number disconnected, use email.",2023-06-20,disability_support
+SS0000244,Timmy,Potter,28/05/1962,Male,t4p6r5,RED DEER,,2022-07-19,disability_support
+SS0000245,Andrew,Hernandez,03/07/1961,Male,t9m2p4,COLD LAKE,"Phone number disconnected, use email. Has two children in care of grandmother.",2022-07-20,income_support
+SS0000246,Barbara,Johnson,05/10/1968,Female,t2w5p7,Calgary,,2023-11-04,child_care
+SS0000247,Andrrew,Decker,20/02/1967,Male,,Calgary,Prefers French language services.,2022-03-28,child_care
+SS0000248,Josh,Moran,09/12/1985,Male,t3h6s8,Calgary,,2025-07-15,child_care
+SS0000249,James,Walton,10/11/1955,Male,t3h8s4,Calgary,Has two children in care of grandmother. Moved from Grande Prairie in 2015.,2023-04-18,child_care
+SS0000250,Rick,Reid,02/07/1990,Male,t1v0p2,HIGH RIVER,,2022-09-13,disability_support
+SS0000251,Allison,Smith,02/02/1961,Female,t6h6g5,edmonton ab,Prefers Cree interpreter. Follow up in September.,2024-03-17,income_support
+SS0000252,Moore,Alexandra,14/06/1995,Female,t6e0z7,Edmonton,Prefers Cree interpreter. Referred by outreach worker Meghan.,2024-05-05,child_care
+SS0000253,Kimberly,Young,,Female,t4p7p8,Red Deer,,2023-03-03,employment_training
+SS0000254,Lauren,Hurst,25/05/2001,Female,,Calgary,,2022-07-14,disability_support
+SS0000255,Connor,Davis,,Male,t2a4v2,CALGARY,Missed appointment on 2025-08-28. Referred by outreach worker Clarence.,2024-09-22,income_support
+SS0000256,Joshua,Moran,09/12/1985,Male,t3h6s8,Calgary,,2022-09-19,child_care
+SS0000257,Tyler,Rogers,30/10/1943,Male,t9h3j3,Fort McMurray,Referred by outreach worker George. Missed appointment on 2025-07-08. Previously known as Tyler Davis.,2024-08-28,income_support
+SS0000258,Donald,Smith,17/05/1966,Male,t0a9g7,Lac La Biche,Moved from Calgary in 2015.,2025-01-24,disability_support
+SS0000259,Mark,Diaz,20/07/1992,Male,t6h0e4,Edmonton,Relocated from Calgary after job loss. Missed appointment on 2025-07-29.,2025-12-06,child_care
+SS0000260,Valerie,Haris,15/01/1947,Female,t5t1n2,edm,,2024-05-25,disability_support
+SS0000261,Daniel,Rubio,22/03/1959,Male,t4p1w9,Red Deer,Requested bus tickets for medical travel.,2022-02-14,disability_support
+SS0000262,Tyler,Rogers,30/10/1943,Male,t9h3j3,Fort McMurray,"Phone number disconnected, use email. Formerly Tyler Davis. Has two children in care of grandmother.",2023-02-16,disability_support
+SS0000263,Todd,Taylor-Wilson,21/08/1984,Male,,Edmonton,Lives with sister Jason.,2024-06-07,employment_training
+SS0000264,Richard,Pearson,11/06/1992,Male,t3e4j0,Calgary,"Referred by outreach worker Tyler. Phone number disconnected, use email.",2024-09-01,employment_training
+SS0000265,Jason,Silva,05/07/1986,Male,t1h2s2,LETHBRIDGE,Known as Sky in the community.,2024-04-27,child_care
+SS0000266,Lindsey,Walker,09/03/1967,Female,t5h2z1,Edmonton,,2023-03-26,employment_training
+SS0000267,Andrew,Decker,20/02/1967,Male,t5h7t5,Edmonton,,2024-09-24,employment_training
+SS0000268,Allison,Douglas,20/07/2000,Female,t2a5w3,Calgary,Prefers French language services.,2025-06-04,employment_training
+SS0000269,Jessica,Lewis,15/05/2005,Female,t5t5y7,Edmonton,,2025-06-08,income_support
+SS0000270,Archer,Logan,,Male,t4c1x3,Cochrane,Missed appointment on 2025-11-30.,2023-12-06,employment_training
+SS0000271,Jonathan,White,04/09/1960,Male,t2t3j9,CALGARY,Missed appointment on 2023-09-03. Requested bus tickets for medical travel.,2024-01-23,income_support
+SS0000272,Cynthia,Smith,12/02/1989,Female,t2t2r5,Calgary,,2023-12-23,employment_training
+SS0000273,Joan,Henderson,05/10/1951,Female,t6e1s1,edmonton ab,,2022-11-13,child_care
+SS0000274,Patrick,Lopez,01/12/1979,Male,t1c8g6,Medicine Hat,,2023-06-13,income_support
+SS0000275,Herrera,Allison,08/07/1975,Female,t7x8x6,SPRUCE GROVE,Known as Mimi in the community. Requested bus tickets for medical travel.,2025-08-31,income_support
+SS0000276,Monique,Christian,07/04/1962,Female,t9m1k8,Cold Lake,Surname changed to Adams in 2003.,2025-01-20,income_support
+SS0000277,Patty,Baker,26/07/1944,Female,t6e4a6,edm,,2023-05-12,disability_support
+SS0000278,Patrick,Cruz,02/04/1943,Male,t8n1b7,St. Albert,Referred by outreach worker Theresa.,2022-07-23,child_care
+SS0000279,Sandra,Lewis,04/05/1945,Female,t2w1m9,cgy,Follow up in June.,2022-06-14,income_support
+SS0000280,Richard,Conner,05/12/1970,Male,t6w1n4,Edmonton,"Phone number disconnected, use email. Lives with sister John.",2023-01-21,employment_training
+SS0000281,Alexis,Ferguson,20/03/1938,Female,,Calgary,Prefers French language services. Has two children in care of grandmother.,2025-09-04,employment_training
+SS0000282,Kelly,Donovan,13/03/2002,Female,t9m0a4,COLD LAKE,Prefers Cree interpreter.,2025-09-06,employment_training
+SS0000283,Tom,Marshall,28/12/1943,Male,t5h4x5,Edmonton,,2025-11-02,disability_support
+SS0000284,Patricia,Wilson,25/05/1970,Female,,Wetaskiwin,,2022-09-06,income_support
+SS0000285,Sky,Silva,05/07/1986,Male,t1h2s2,Lethbridge,Legal first name is Jason.,2025-06-17,child_care
+SS0000286,Judith,Scott,11/08/1972,Female,t8a8a6,Sherwood Park,,2023-05-24,employment_training
+SS0000287,Rita,Keith,23/03/1935,Female,t4a7p1,Airdrie,Prefers Cree interpreter. Requested bus tickets for medical travel.,2024-02-14,income_support
+SS0000288,Cynthia,Smith,12/02/1989,Female,,Calgary,Lives with sister Steven.,2025-09-27,income_support
+SS0000289,Allison,Medina,11/11/1969,Female,t6e0p3,Edmonton,,2023-04-25,child_care
+SS0000290,Travis,Miller,26/03/1936,Male,,Fort McMurray,,2024-02-12,disability_support
+SS0000291,Arpil,Frost,27/04/1949,Female,t6e8b3,Edmonton,,2022-02-06,disability_support
+SS0000292,Charles,Lynch,29/03/1955,Male,t4p8p1,Red Deer,Missed appointment on 2023-05-20. Known as Dusty in the community.,2024-02-25,disability_support
+SS0000293,Blair,Allison,31/03/1976,Female,,AIRDRIE,,2023-12-12,disability_support
+SS0000294,Kevin,Pacheco,,Male,t6w0e5,edm,,2023-01-09,child_care
+SS0000295,Dniel,Bright,28/05/1941,Male,t6e7e7,edm,Prefers French language services. Formerly Daniel Hicks. Prefers Cree interpreter.,2024-02-08,disability_support
+SS0000296,Robeert,Evans,11/07/1945,Male,t1h9j6,Lethbridge,,2024-07-17,disability_support
+SS0000297,Paul,Payne,19/05/1963,Male,,Calgary,,2025-10-02,child_care
+SS0000298,Angela,Ware,27/03/1964,Female,t9j5e9,Fort McMurray,Lives with sister Amanda. Referred by outreach worker Emily.,2025-08-09,income_support
+SS0000299,Mark,Baker,02/06/1942,Male,t6h9e8,Edmonton,,2022-06-16,employment_training
+SS0000300,Todd,Taylor-Wilson,21/08/1984,Male,t6l4g3,Edmonton,Follow up in September.,2023-02-15,income_support
+SS0000301,Jessica,Lewis,15/05/2005,Female,t5t5y7,edmonton ab,,2025-02-04,disability_support
+SS0000302,Thomas,Ramos,28/02/1990,Male,t2a1r5,Calgary,,2023-07-23,income_support
+SS0000303,Logan,Archer,15/06/1985,Male,t5k6k4,edmonton ab,Referred by outreach worker Michael. Moved from Cochrane in 2015.,2023-09-15,disability_support
+SS0000304,Pamela,Byrd,11/11/1942,Female,t7v1m6,Hinton,,2022-03-21,income_support
+SS0000305,Mark,Baker,02/06/1942,Male,t6h9e8,Edmonton,Referred by outreach worker Anna.,2023-07-18,disability_support
+SS0000306,Nicholas,Haynes,04/09/1986,Male,t6l5p3,Edmonton,"Phone number disconnected, use email.",2023-08-24,employment_training
+SS0000307,Nicholas,Obrien,07/08/1950,Male,t4a1t1,Airdrie,Has used the surname Edwards since 2015.,2024-02-23,disability_support
+SS0000308,Matthew,Kim,22/11/1950,Male,t6w9y7,Edmonton,Missed appointment on 2024-11-30. Follow up in June.,2024-08-26,income_support
+SS0000309,Scott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,,2024-11-22,child_care
+SS0000310,Elizabeth,Brown,21/11/1938,Female,t1s7a0,Okotoks,,2024-08-07,employment_training
+SS0000311,Henry,Kiing,,Male,t1v6k3,High River,Referred by outreach worker David.,2022-05-31,disability_support
+SS0000312,Susan,Dean,31/07/1938,Female,t3e4l9,Calgary,,2023-09-04,income_support
+SS0000313,Sarah,Martin,03/09/1963,Female,,Red Deer,"Phone number disconnected, use email. Prefers French language services.",2023-07-22,income_support
+SS0000314,Jimmy,Benson-Mccarthy,01/11/1976,Male,t2e5z0,Calgary,,2025-03-18,child_care
+SS0000315,Logan,Archer,15/06/1985,Male,t5k6k4,Edmonton,Previously lived in Cochrane.,2022-08-13,child_care
+SS0000316,Ally,Walker,28/04/1949,Female,,Calgary,Referred by outreach worker Carrie.,2023-09-16,disability_support
+SS0000317,Allison,Walker,28/04/1949,Female,t2e3n1,Calgary,,2024-02-16,income_support
+SS0000318,Andrew,Decker,20/02/1967,Male,t2t0h4,Calgary,,2022-03-04,employment_training
+SS0000319,Samantha,Adams,05/06/1989,Female,t6w3w7,EDMONTON,,2022-03-12,child_care
+SS0000320,David,Johnson,22/07/1954,Male,,Calgary,Prefers Cree interpreter. Has two children in care of grandmother.,2024-03-17,disability_support
+SS0000321,Stephen,Pena,04/04/1964,Male,t5a9y8,Edmonton,,2023-12-11,disability_support
+SS0000322,Matthew,Smith,03/05/2003,Male,t5t7j5,Edmonton,Lives with sister Catherine.,2024-03-11,income_support
+SS0000323,Sott,Pierce,04/07/1989,Male,t5k1k5,Edmonton,,2022-08-06,employment_training
+SS0000324,Pamela,Boyd,20/08/1989,Female,t1b6n4,Medicine Hat,"Phone number disconnected, use email. Missed appointment on 2024-05-09.",2024-08-15,child_care
+SS0000325,Tony,Gray,07/09/1975,Male,t2w6g1,Calgary,"Relocated from Okotoks after job loss. Phone number disconnected, use email. Follow up in January.",2024-04-06,child_care
+SS0000326,Angela,Smith,26/04/2005,Female,t5k5x8,Edmonton,Lives with sister Thomas. Requested bus tickets for medical travel.,2022-01-26,income_support
+SS0000327,Richard,Abbott,24/12/1970,Male,,Calgary,,2023-07-27,child_care
+SS0000328,Kelly,Campbell-Garcia,09/04/1979,Female,t3e4z8,Calgary,Requested bus tickets for medical travel.,2023-10-10,employment_training
+SS0000329,Knedra,Maddox,13/05/1943,Female,t8n7e2,ST. ALBERT,Prefers French language services.,2025-10-28,child_care
+SS0000330,Raymond,Jones,16/03/1958,Male,t5k5c3,Edmonton,Prefers Cree interpreter.,2024-07-16,disability_support
+SS0000331,Dylan,Hall,28/12/1971,Male,t8w3l2,Grande Prairie,Now uses married name Miller.,2024-01-08,child_care
+SS0000332,Chip,Bernard-Cowan,29/01/1939,Male,t1b3y6,med hat,,2023-02-17,disability_support
+SS0000333,Barb,Freeman,26/02/1906,Female,t5a2n0,Edmonton,,2024-10-15,child_care
+SS0000334,Richard,Reid,02/07/1990,Male,t1v0p2,High River,,2025-05-01,child_care
+SS0000335,Melissa,Peterson,29/03/1957,Female,t2a3c0,Calgary,Prefers Cree interpreter. Lives with sister Becky.,2022-09-22,disability_support
+SS0000336,Elizabeth,Brown,21/11/1938,Female,t1s7a0,OKOTOKS,,2024-03-25,employment_training
+SS0000337,Christina,Anderson,05/07/1997,Female,t2a1a5,Calgary,,2024-09-04,disability_support
+SS0000338,Marge,Lyons,05/01/1951,Female,t3h4h3,CALGARY,"Phone number disconnected, use email. Follow up in June.",2024-11-23,income_support
+SS0000339,Gabrielle,Hawkins,10/12/1969,Female,t5a9r7,Edmonton,Missed appointment on 2024-01-12.,2024-12-24,disability_support
+SS0000340,Andrew,Hernanddez,03/07/1961,Male,t9m2p4,Cold Lake,,2022-06-20,employment_training
+SS0000341,Amanda,Morgan,02/10/1960,Female,t6l7y8,Edmonton,Surname changed to Walker in 1995.,2022-10-24,income_support
+SS0000342,Kristen,Patterson,06/08/1944,Female,t2w5z6,Calgary,"Follow up in March. Phone number disconnected, use email.",2024-12-08,disability_support
+SS0000343,Zachary,Galvan,25/03/1976,Male,,Edmonton,,2022-11-13,income_support
+SS0000344,William,Lambert,15/09/1946,Male,t2t0a2,Calgary,Referred by outreach worker Warren. Requested bus tickets for medical travel.,2025-09-17,income_support
+SS0000345,Amanda,Rodriguez,19/03/2006,Female,,Wetaskiwin,Lives with sister Jared. Prefers Cree interpreter.,2023-05-20,employment_training
+SS0000346,Sandra,Lewis,04/05/1954,Female,t2w1m9,Calgary,"Phone number disconnected, use email.",2023-08-09,employment_training
+SS0000347,Nicholas,Anxerson,09/09/1999,Male,t2b5x5,CALGARY,"Phone number disconnected, use email. Has two children in care of grandmother. Formerly Nicholas Alvarez.",2023-06-16,income_support
+SS0000348,Ashley,Burton,07/07/1987,Female,t9h7p6,Fort McMurray,,2024-04-28,income_support
+SS0000349,Paul,Jones,16/06/1967,Male,t3e8j9,Calgary,,2023-07-05,disability_support
+SS0000350,Richard,Pearson,11/06/1992,Male,t3e4j0,calgary ab,Has two children in care of grandmother.,2025-01-24,child_care
+SS0000351,Nicholas,Haynes,04/09/1986,Male,t6l5p3,Edmonton,Prefers French language services. Lives with sister Joseph.,2024-01-23,employment_training
+SS0000352,Eric,Ortiz,22/12/1968,Male,t3a9k2,CALGARY,Lives with sister Susan.,2023-03-10,employment_training
+SS0000353,Thomas,Liu,15/05/1976,Male,,Edmonton,Lives with sister Kellie. Prefers French language services.,2024-12-31,disability_support
+SS0000354,Zachary,Cook,25/03/1976,Male,t5a6j2,edmonton ab,,2022-11-18,child_care
+SS0000355,Katherine,Munoz,31/03/1940,Female,t6h0b9,Edmonton,Referred by outreach worker Janet.,2023-05-08,child_care
+SS0000356,Kevin,Pacheco,31/07/1982,Male,t6w0e5,Edmonton,,2024-01-16,income_support
+SS0000357,Sasha,Bray,27/11/1960,Female,t2e3a9,Calgary,Requested bus tickets for medical travel.,2025-12-22,disability_support
+SS0000358,Timothy,Mccann,30/05/1998,Male,t6h4w9,Edmonton,Missed appointment on 2025-06-09. Has two children in care of grandmother.,2023-08-13,disability_support
+SS0000359,Eric,Ortiz,22/12/1968,Male,t3a9k2,Calgary,Follow up in January.,2025-04-15,child_care
+SS0000360,William,Jones,30/09/1993,Male,t5t3m7,Edmonton,"Phone number disconnected, use email.",2023-03-23,income_support
+SS0000361,Raymond,Ellis,23/11/1987,Male,t6e1j4,Edmonton,,2025-01-14,income_support
+SS0000362,Judith,Robbins,20/09/1960,Female,t9h1e8,Fort McMurray,Requested bus tickets for medical travel. Now uses married name Jacobs. Referred by outreach worker Michael.,2025-03-06,disability_support
+SS0000363,Gabrielle,Murillo,08/11/1978,Female,t5a7g8,Edmonton,,2024-01-15,child_care
+SS0000364,Stuart,Gardner,15/09/1971,Male,t2p3l2,Calgary,,2022-11-29,income_support
+SS0000365,Susan,Dean,31/07/1938,Female,t3e4l9,Calgary,,2022-11-10,employment_training
+SS0000366,Troy,Barnes,06/09/1964,Male,,EDMONTON,,2025-07-10,employment_training
+SS0000367,Susan,Harris,19/06/1967,Female,t4a6y6,Airdrie,Requested bus tickets for medical travel. Prefers Cree interpreter.,2022-08-02,employment_training
+SS0000368,Barbara,Johnson,05/10/1968,Female,t2w5p7,Calgary,Referred by outreach worker Christina.,2024-06-30,employment_training
+SS0000369,Joshua,Robinson,18/08/1958,Male,t1c1m8,Medicine Hat,,2023-01-07,employment_training
+SS0000370,Robert,Valencia,14/08/1937,Male,t8h9s6,Sherwood Park,,2023-01-12,employment_training
+SS0000371,Nicholas,Haynes,04/09/1986,Male,t6l5p3,Edmonton,,2022-03-20,employment_training
+SS0000372,Alyssa,Rogers,16/04/1938,Female,t6w2p6,Edmonton,,2024-11-06,child_care
+SS0000373,Maureen,Elliott,10/07/1985,Female,,Calgary,Has two children in care of grandmother.,2022-12-28,child_care
+SS0000374,Catherine,Lewis,12/02/2004,Female,t3h0r0,Calgary,Lives with sister Craig. Known as Dusty in the community.,2023-05-29,income_support
+SS0000375,Samantha,Cohen,20/11/1969,Female,t6l2t2,edmonton ab,,2025-01-19,income_support
+SS0000376,Maureen,Elliott,10/07/1985,Female,t2t7t9,cgy,Requested bus tickets for medical travel.,2025-04-12,disability_support
+SS0000377,Walsh,Danielle,09/08/1980,Female,,OKOTOKS,"Follow up in June. Phone number disconnected, use email.",2022-09-03,employment_training
+SS0000378,James,Brown,30/09/1962,Male,,Red Deer,Referred by outreach worker Thomas. Prefers French language services.,2022-11-06,income_support
+SS0000379,Ashley,Burton,07/07/1987,Female,t9h7p6,Fort McMurray,Prefers Cree interpreter.,2024-09-30,disability_support
+SS0000380,Steven,Lin,06/07/1997,Male,,Sherwood Park,,2022-04-02,child_care
+SS0000381,Sandra,Lewis,04/05/1954,Female,t2w1m9,calgary ab,Missed appointment on 2023-05-19. Missed appointment on 2023-12-27.,2025-01-28,child_care
+SS0000382,Samantga,Adams,05/06/1989,Female,t6w3w7,Edmonton,Missed appointment on 2023-02-27.,2022-09-29,income_support
+SS0000383,Dylan,Miller,28/12/1971,Male,t8w3l2,GRANDE PRAIRIE,Requested bus tickets for medical travel. Previously known as Dylan Hall.,2022-10-01,disability_support
+SS0000384,Brandon,Henderson,26/10/1939,Male,t2b5z9,Calgary,Requested bus tickets for medical travel.,2023-09-09,disability_support
+SS0000385,Steven,Lin,06/07/1979,Male,t3a9h5,cgy,,2025-05-09,child_care
+SS0000386,Anthony,Zimmerman,02/04/1974,Male,t6w3y2,Edmonton,,2024-02-09,income_support
+SS0000387,Nicholas,Anderson,09/09/1999,Male,t2b5x5,Calgary,,2022-10-17,employment_training
+SS0000388,Jonathan,Clark,12/11/1988,Male,t8x0p8,Grande Prairie,"Phone number disconnected, use email. Lives with sister Kenneth.",2024-07-25,disability_support
+SS0000389,Tyler,Rogers,30/10/1943,Male,t9h3j3,fort mcmurry,Maiden name Davis.,2022-06-16,disability_support
+SS0000390,Elizabeth,Brown,21/11/1938,Female,t1s7a0,Okotoks,,2025-12-13,child_care
+SS0000391,Pamela,Miller,31/07/1959,Female,t6l1a3,Edmonton,Prefers French language services.,2024-09-23,disability_support
+SS0000392,Linda,Leonard,05/09/1999,Female,t9j9v3,Fort McMurray,,2024-04-23,child_care
+SS0000393,Joseph,Henderson,02/12/1985,,t8a2z0,SHERWOOD PARK,Requested bus tickets for medical travel.,2025-12-29,disability_support
+SS0000394,Dylan,Hall,28/12/1971,Male,t8w3l2,Grande Prairie,Surname changed to Miller in 2011.,2022-07-28,employment_training
+SS0000395,Anna,Walker,23/08/1937,Female,t9v2n6,Lloydminster,Lives with sister Taylor.,2022-10-27,income_support
+SS0000396,Jessica,Oliver,22/11/1937,Female,t4r9s2,Red Deer,,2025-06-10,income_support
+SS0000397,Charles,Suarez,05/01/1938,Male,t5a3b6,Edmonton,"Phone number disconnected, use email. Prefers Cree interpreter.",2025-01-21,employment_training
+SS0000398,Stuart,Gardner,15/09/1971,Male,t2p3l2,Calgary,Prefers Cree interpreter. Lives with sister Alexis.,2024-06-01,disability_support
+SS0000399,Henry,Dixon,09/12/1970,Male,t5h9y4,Edmonton,,2024-11-13,employment_training
+SS0000400,Gloria,Atkinson,10/12/1945,Female,t4p7k0,Red Deer,Follow up in January. Previously lived in Calgary. Prefers French language services.,2025-07-08,income_support

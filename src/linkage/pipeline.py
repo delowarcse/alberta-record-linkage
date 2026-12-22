@@ -29,7 +29,7 @@ import pandas as pd
 
 from linkage import __version__, cluster, deterministic, evaluate, extraction, privacy
 from linkage import probabilistic as prob
-from linkage.config import Config
+from linkage.config import Config, DeterministicConfig, ProbabilisticConfig, SourceConfig
 from linkage.io import read_source
 from linkage.standardize import NicknameMap, quality_summary, standardize
 
@@ -307,3 +307,46 @@ def evaluate_run(cfg: Config, log=print) -> dict:
     write_run_log(out, run_log)
     (out / "metrics.json").write_text(json.dumps(metrics, indent=2, default=str), "utf-8")
     return metrics
+
+
+@dataclass
+class InMemoryResult:
+    records: pd.DataFrame
+    links: pd.DataFrame
+    clusters: pd.DataFrame
+
+
+def link_in_memory(
+    tables: list[tuple[pd.DataFrame, SourceConfig]],
+    method: str = "probabilistic",
+    threshold: float = 0.9,
+    seed: int = 42,
+) -> InMemoryResult:
+    """Link DataFrames already in memory, writing nothing to disk.
+
+    Used by the web demo and handy in notebooks. ``method`` is "deterministic"
+    or "probabilistic". Small inputs can leave the probabilistic model with
+    too few pairs to train; the error says so and suggests the rules instead.
+    """
+    frames = []
+    for df, src in tables:
+        df = df.astype(object).where(df.notna(), None)
+        ids, _ = privacy.split_identifiers(df, src)
+        frames.append(standardize(ids, src))
+    records = pd.concat(frames, ignore_index=True)
+    if method == "deterministic":
+        links = deterministic.link_deterministic(records, DeterministicConfig().rules)
+    elif method == "probabilistic":
+        try:
+            res = prob.run_probabilistic(records, ProbabilisticConfig(threshold=threshold), seed)
+        except Exception as exc:
+            raise ValueError(
+                "The probabilistic model could not be trained on this data, usually because "
+                "there are too few records or too few likely matches. Try the deterministic "
+                f"rules instead. Details: {exc}"
+            ) from exc
+        links = prob.links_at(res.predictions, threshold)
+    else:
+        raise ValueError(f"Unknown method '{method}'; use 'deterministic' or 'probabilistic'.")
+    clusters = cluster.connected_components(records["unique_id"], links)
+    return InMemoryResult(records=records, links=links, clusters=clusters)

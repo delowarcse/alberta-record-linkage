@@ -1,0 +1,1001 @@
+record_id,given_name,surname,birth_date,gender,postal_code,community,visit_date,zone,visit_type
+HV0000001,Raymond,Hoffman,1940-11-11,M,T2A 2G9,Calgary,2022-03-21,Central,primary_care
+HV0000002,George,Cardenas,1995-10-19,M,T5A 0V2,Edmonton,2023-01-28,Calgary,primary_care
+HV0000003,Margaret,Bowman,1983-06-17,F,,Calgary,2025-08-31,North,specialist
+HV0000004,Connor,Davis,2005-12-30,M,T2A 4V2,Calgary,2024-01-13,North,specialist
+HV0000005,Jsesica,Chavez,1942-03-16,F,T4B 5V8,AIRDRIE,2022-06-27,Central,specialist
+HV0000006,Logan,Archer,1985-06-15,M,T4C 1X3,Cochrane,2025-07-01,North,emergency
+HV0000007,Charlie,Suarez,1938-01-05,M,T5A 3B6,Edmonton,2022-04-12,North,specialist
+HV0000008,Lauren,Hurst,2001-05-25,F,T2J 3L1,Calgary,2023-09-15,Central,mental_health
+HV0000009,Stefanie,Sanchez,1954-03-13,F,T6E 2E9,Edmonton,2024-02-03,North,primary_care
+HV0000010,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,DRUMHELLER,2022-04-26,North,specialist
+HV0000011,George,Cardenas,1995-10-19,M,T5A 0V2,edm,2024-06-15,Calgary,emergency
+HV0000012,Susan,Harris,1967-06-19,F,T4A 6Y6,Airdrie,2024-09-04,Calgary,emergency
+HV0000013,Allison,Medina,1969-11-11,F,T6E 0P3,Edmonton,2024-12-02,North,mental_health
+HV0000014,Edward,Bush,1968-02-15,M,T2E 0M5,Calgary,2022-03-25,Calgary,mental_health
+HV0000015,Annette,Pkwell,1941-01-22,F,T1K 1Y5,Lethbridge,2022-08-24,Central,specialist
+HV0000016,Martin,Rodriguez,1982-03-09,M,T2E 6G1,Calgary,2022-08-20,Calgary,primary_care
+HV0000017,Zachary,Galvan,1976-03-25,M,T5A 6J2,Edmonton,2025-06-14,North,primary_care
+HV0000018,Jesica,Oliver,1937-11-22,F,T4R 9S2,Red Deer,2024-05-24,North,emergency
+HV0000019,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2023-04-17,South,specialist
+HV0000020,Kim,Crosby,1944-04-29,F,T7S 7B2,Whitecourt,2022-05-13,South,emergency
+HV0000021,Stephanie,Manning,1944-07-15,F,T6L 1L9,Edmonton,2023-01-21,North,emergency
+HV0000022,Melissa,Peterson,1957-03-29,F,T3H 8K9,Calgary,2022-07-04,North,primary_care
+HV0000023,Whitney,Jones,1936-12-14,F,T9K 3Y1,Fort McMurray,2024-05-16,Edmonton,primary_care
+HV0000024,Anthony,Smith,1981-05-14,M,T5K 1T2,Edmonton,2025-04-02,North,specialist
+HV0000025,Allison,Smith,1961-02-02,F,T6H 6G5,Edmonton,2023-10-09,South,emergency
+HV0000026,Gabrielle,Murillo,1978-11-08,F,T5A 7G8,Edmonton,2024-07-30,Calgary,specialist
+HV0000027,Lee,Jackson,1970-11-08,M,T5A 8K1,Edmonton,2024-07-15,Calgary,emergency
+HV0000028,Victoria,Smith,1935-03-26,F,T3H 9V2,CALGARY,2025-05-13,Edmonton,specialist
+HV0000029,Nicholas,Haynes,1986-09-04,M,T6L 5P3,Edmonton,2024-08-18,Edmonton,emergency
+HV0000030,Jane,Ferrell,1984-04-09,F,T3A 1A9,Calgary,2022-12-17,South,primary_care
+HV0000031,Betty,Brown,1938-11-21,F,T1S 7A0,Okotoks,2025-04-19,Edmonton,mental_health
+HV0000032,Sarah,Parsons,1942-07-13,F,T3A 2B4,cgy,2024-03-22,Calgary,emergency
+HV0000033,Ricky,Conner,1970-12-05,M,,Edmonton,2023-08-14,South,emergency
+HV0000034,Mark,Perez,1993-11-09,M,T5H 4X6,Edmonton,2023-12-01,South,specialist
+HV0000035,James,Hernandez,1992-04-14,M,T2J 7A9,Calgary,2025-11-12,Edmonton,mental_health
+HV0000036,Jeffrey,Fowler,1947-07-09,M,,Edmonton,2023-11-19,Edmonton,specialist
+HV0000037,Henry,Salinas,1995-06-08,M,T6L 2G5,Edmonton,2023-04-07,Central,mental_health
+HV0000038,Eleanor,Ray,1975-01-05,F,T3H 9K4,Calgary,2025-08-29,Calgary,mental_health
+HV0000039,Brittney,Phillips,1970-10-09,F,T3E 1N3,Calgary,2024-07-03,South,primary_care
+HV0000040,Margaret,Rocha,1975-09-16,F,T2B 3N1,Calgary,2023-10-29,Central,primary_care
+HV0000041,Judith,Scott,1972-08-11,F,T8A 8A6,Sherwood Park,2023-04-20,North,primary_care
+HV0000042,Madeline,Fernandez,1939-10-29,F,T3A 3P9,Calgary,2024-06-02,North,mental_health
+HV0000043,Daniel,Jones,1940-11-29,M,T6L 4L9,Edmonton,2024-08-22,South,emergency
+HV0000044,Jessica,Leewis,2005-05-15,F,T5T 5Y7,Edmonton,2022-04-04,Central,emergency
+HV0000045,Timothy,Potter,1962-05-28,M,,Red Deer,2024-08-05,North,emergency
+HV0000046,Nicholas,Hensley,,M,T6E 2T8,edmonton ab,2025-02-23,South,specialist
+HV0000047,Jonathan,White,1960-09-04,M,T2T 3J9,Calgary,2022-06-04,North,mental_health
+HV0000048,Margaret,Lyons,1951-01-05,F,T3H 4H3,Calgary,2025-03-30,Central,emergency
+HV0000049,Ryan,Bryant,1935-11-13,M,T5K 5P7,Edmonton,2022-11-19,Central,emergency
+HV0000050,Shane,Garrison,1946-11-03,M,T8N 5X2,St. Albert,2024-08-29,North,emergency
+HV0000051,Oliver,Jessica,1937-11-22,F,T4R 9S2,Red Deer,2022-11-24,South,specialist
+HV0000052,James,Hernandez,1992-04-14,M,T2J 7A9,Calgary,2023-02-16,Central,emergency
+HV0000053,Pat,Wilson,1970-05-25,F,T9A 4B4,Wetaskiwin,2024-10-22,Calgary,specialist
+HV0000054,Randall,Jackson,1953-03-11,M,T8N 2E1,St. Albert,2022-05-07,Calgary,emergency
+HV0000055,Pamela,Bentley-Byrd,1942-11-11,F,T7V 1M6,Hinton,2022-09-01,North,emergency
+HV0000056,Edward,Rodriguez,1935-11-16,M,T6H 7M4,Edmonton,2023-01-08,Edmonton,specialist
+HV0000057,Ann,Williams,1942-03-20,F,T8H 9L0,Sherwood Park,2022-09-28,Edmonton,mental_health
+HV0000058,Danielle,Garcia,1992-11-20,F,T2E 7M2,Calgary,2024-05-07,Calgary,mental_health
+HV0000059,Brian,Thompson,1936-10-08,M,T6L 1X4,Edmonton,2022-04-27,Edmonton,emergency
+HV0000060,Edward,Rodriguez,1935-11-16,M,T6H 7M4,Edmonton,2022-09-01,Central,specialist
+HV0000061,Nichole,Rivera,2001-11-22,F,T4V 2J1,Camrose,2022-01-05,Central,emergency
+HV0000062,Chad,Murray,1960-06-06,M,,Calgary,2023-09-27,North,mental_health
+HV0000063,Laura,Harrison,1981-09-30,F,T8W 1G4,Grande Prairie,2023-12-01,Central,mental_health
+HV0000064,Matthew,Smith,2003-05-03,M,,Edmonton,2024-12-06,North,emergency
+HV0000065,Jason,Daniiels,1977-08-08,M,T8N 1P7,St. Albert,2024-07-11,Central,emergency
+HV0000066,Raymond,Jefferson,1967-10-25,M,T2A 0W2,Calgary,2023-12-31,South,mental_health
+HV0000067,Joseph,Lopez,1972-01-18,M,T6W 8R5,EDMONTON,2023-03-29,South,primary_care
+HV0000068,Mark,Diaz,1992-07-20,M,T2B 9S5,Calgary,2022-02-20,South,mental_health
+HV0000069,Dylan,Hall,1971-12-28,M,T8W 3L2,Grande Prairie,2022-12-26,Calgary,mental_health
+HV0000070,Thomas,Zavala,2004-04-24,M,T1C 8K2,Medicine Hat,2023-03-24,South,emergency
+HV0000071,Edward,Bush,1968-02-15,M,T2E 0M5,cgy,2025-01-03,Calgary,mental_health
+HV0000072,Katherinne,Clark,1952-03-18,F,T1R 9Y4,Brooks,2023-03-16,South,primary_care
+HV0000073,Gabrielle,Hawkins,1969-12-10,F,T5A 9R7,edmonton ab,2024-12-28,Calgary,primary_care
+HV0000074,Greg,Santos,1977-04-25,M,T6L 6Z8,Edmonton,2025-08-28,South,mental_health
+HV0000075,Farrell,William,1970-04-03,M,T1J 9N8,Lethbridge,2023-12-07,Central,emergency
+HV0000076,Gabrielle,Murillo,1978-11-08,F,T5A 7G8,Edmonton,2022-04-21,South,primary_care
+HV0000077,Samantha,Sanchez,1964-01-07,F,T5T 6X4,edmonton ab,2024-12-03,South,mental_health
+HV0000078,Pamela,Perry,1980-08-22,F,T2J 5W1,Calgary,2022-12-29,Central,specialist
+HV0000079,Robert,Evans,1945-07-11,M,T1H 9J6,LETHBRIDGE,2025-12-06,Central,primary_care
+HV0000080,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2023-02-15,Central,specialist
+HV0000081,Pamela,Pham,1968-05-11,F,,edm,2025-05-08,Edmonton,mental_health
+HV0000082,Joseph,Evans,1942-12-17,M,T6H 7A4,Edmonton,2025-05-14,Central,emergency
+HV0000083,Jess,Chavez,1942-03-16,F,T4B 5V8,Airdrie,2024-08-28,Central,primary_care
+HV0000084,Henry,King,2003-08-04,M,T1V 6K3,HIGH RIVER,2024-07-05,Edmonton,primary_care
+HV0000085,Judith,Brennan,1962-09-20,F,,Strathmore,2024-10-24,South,specialist
+HV0000086,Brittany,Martinez,1971-07-11,F,T6E 5E8,Edmonton,2025-06-02,North,primary_care
+HV0000087,Jessica,Harris,1955-04-06,F,T8N 0C6,St. Albert,2025-12-21,Central,mental_health
+HV0000088,Richard,Moore,1946-11-14,M,T8H 3V6,Sherwood Park,2022-11-04,South,emergency
+HV0000089,Christine,Nolan,1978-11-30,F,T6L 9R9,Edmonton,2023-10-23,Central,emergency
+HV0000090,Barbara,Freeman,1960-02-26,F,T5A 2N0,Edmonton,2022-06-28,North,mental_health
+HV0000091,Ronald,Miller,1985-02-05,M,T5H 9P7,Edmonton,2024-04-25,Calgary,specialist
+HV0000092,Raymond,Jefferson,1967-10-25,M,T2A 0W2,cgy,2022-12-16,Central,primary_care
+HV0000093,Joshua,Rodriguez,1978-11-02,M,T6W 7H5,Edmonton,2024-10-03,South,specialist
+HV0000094,Mandy,Morgan,1960-10-02,M,T6L 7Y8,Edmonton,2022-08-20,Edmonton,mental_health
+HV0000095,Elizabeth,Brown,1938-11-21,F,T1S 7A0,Okotoks,2025-11-12,Central,emergency
+HV0000096,Jessica,Lewis,2005-05-15,F,T5T 5Y7,Edmonton,2023-02-17,South,primary_care
+HV0000097,Barbara,Freeman,1960-02-26,F,T5A 2N0,Edmonton,2025-07-08,South,specialist
+HV0000098,Kmberly,Young,1998-03-29,F,T4P 7P8,Red Deer,2022-08-09,North,mental_health
+HV0000099,Valerie,Figueroa,1950-01-01,F,T6W 1P4,Edmonton,2022-04-21,Calgary,primary_care
+HV0000100,Lauren,Hurst,2001-05-25,F,T2J 3L1,Calgary,2022-04-03,Central,primary_care
+HV0000101,Katherine,Doyle,1990-06-28,F,T2J 1B3,Calgary,2022-09-15,Edmonton,emergency
+HV0000102,Christina,Santos,1936-01-12,F,T3E 4N1,Calgary,2025-05-16,North,primary_care
+HV0000103,Samuel,Fowler,1967-10-28,,T4C 4V4,COCHRANE,2023-04-23,Calgary,mental_health
+HV0000104,Taylor,Heath,2001-04-12,M,T1G 6W5,TABER,2024-07-13,North,specialist
+HV0000105,Angel,Perez,1957-05-21,M,T3E 6Z2,Calgary,2025-03-09,South,mental_health
+HV0000106,Logan,Archer,1985-06-15,M,T5K 6K4,Edmonton,2025-07-04,Central,specialist
+HV0000107,Katherine,Mcguire,1938-07-26,F,T6H 7R2,Edmonton,2024-06-03,Calgary,specialist
+HV0000108,Megan,Rubio,1942-01-13,F,,Calgary,2025-12-02,North,mental_health
+HV0000109,John,Wood,2000-08-17,M,T6H 3M2,Edmonton,2023-03-25,North,mental_health
+HV0000110,Patricia,Orr,1969-03-22,F,T6E 7T4,Edmonton,2023-11-14,South,emergency
+HV0000111,Judith,Smith,1945-12-16,F,T8N 9J1,St. Albert,2022-07-13,Calgary,primary_care
+HV0000112,Nathan,Harmon,1979-02-28,M,T2A 1B3,Calgary,2023-12-30,North,emergency
+HV0000113,Raymond,Ellis,1987-11-23,M,T6E 1J4,edm,2024-12-05,Central,primary_care
+HV0000114,Valerie,Figueroa,1950-01-01,F,T6W 1P4,edm,2023-04-18,Central,specialist
+HV0000115,Charles,Lynch,1955-03-29,M,T4P 8P1,Red Deer,2024-12-22,North,specialist
+HV0000116,Mandy,Rodriguez,2006-03-19,F,T9A 6E3,Wetaskiwin,2023-09-18,Central,mental_health
+HV0000117,Robert,Evans,1945-07-11,M,T1H 9J6,Lethbridge,2023-02-27,North,primary_care
+HV0000118,Anthony,Wright,1957-12-16,M,T6E 4T0,Edmonton,2024-02-17,North,primary_care
+HV0000119,Penelope,Ofonnell,1951-02-20,F,T7V 1L3,HINTON,2024-04-18,North,specialist
+HV0000120,Victoria,Fletcher,1959-04-06,F,T2J 0L0,Calgary,2024-02-07,Edmonton,specialist
+HV0000121,Gerald,Beaard,1970-10-02,M,T1A 2V8,med hat,2023-11-12,Edmonton,mental_health
+HV0000122,Patrick,Cruz,1943-04-02,M,T8N 1B7,St. Albert,2022-05-05,Edmonton,emergency
+HV0000123,Jennifer,Robinson,1955-08-18,F,T6H 8X0,Edmonton,2024-07-18,Edmonton,primary_care
+HV0000124,Margaret,Perry,1987-07-14,F,T4B 0Y9,Airdrie,2022-03-03,Central,mental_health
+HV0000125,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2025-10-13,North,mental_health
+HV0000126,Jay,Bernard-Cowan,1939-01-29,M,T1B 3Y6,Medicine Hat,2023-11-03,North,mental_health
+HV0000127,Greg,Santos,,M,T5H 4K5,Edmonton,2025-02-15,North,mental_health
+HV0000128,Angela,Ware,1964-03-27,F,T9J 5E9,Fort McMurray,2023-05-16,North,primary_care
+HV0000129,Richard,Reid,1990-07-02,M,T1V 0P2,High River,2024-07-26,Calgary,mental_health
+HV0000130,Gloria,Atkinson,1945-12-01,F,,RED DEER,2023-01-24,South,mental_health
+HV0000131,Allison,Herrera,1975-07-08,F,T7X 8X6,Spruce Grove,2022-02-10,North,mental_health
+HV0000132,Eric,Nolan,1981-04-17,M,T3E 6T3,Calgary,2022-05-22,Central,mental_health
+HV0000133,Judith,Hill,1975-06-03,F,T2W 6H9,Calgary,2022-12-22,Edmonton,specialist
+HV0000134,Andrew,Hernandez,1961-07-03,,T9M 2P4,COLD LAKE,2024-11-13,North,mental_health
+HV0000135,Whitney,Jones,1936-12-14,F,T9H 8B1,Fort McMurray,2025-07-22,Edmonton,primary_care
+HV0000136,Stephen,Pena,1964-04-04,M,T5A 9Y8,Edmonton,2025-08-29,Calgary,primary_care
+HV0000137,Paige,Gray,1938-11-24,F,,Edmonton,2024-06-12,Calgary,emergency
+HV0000138,Nate,Hancock,1959-11-18,M,T2E 3G5,Calgary,2024-07-01,Central,mental_health
+HV0000139,Curtis,Smith,1941-02-26,M,T6H 5L3,Edmonton,2022-02-02,Central,mental_health
+HV0000140,Christine,Green,1975-06-02,F,T5K 7A8,Edmonton,2025-04-03,Edmonton,emergency
+HV0000141,Christine,Nolan,1978-11-30,F,T6L 9R9,Edmonton,2024-11-10,North,primary_care
+HV0000142,Alpy,Smith,1961-02-02,F,T6H 6G5,edmonton ab,2025-06-30,North,emergency
+HV0000143,Peter,Martinez,1945-07-31,M,T3H 6S0,Calgary,2023-02-23,Edmonton,mental_health
+HV0000144,Susan,Mathis,1985-08-05,F,T8N 8N6,ST. ALBERT,2024-06-14,South,primary_care
+HV0000145,Taylor,Heath,2001-04-12,M,T1G 5V3,Taber,2022-03-04,Central,mental_health
+HV0000146,Pamela,Miller,1959-07-31,F,T6L 1A3,Edmonton,2025-03-31,North,emergency
+HV0000147,Emily,Carney,2004-11-24,F,T3E 1W8,Calgary,2025-03-20,North,mental_health
+HV0000148,Lisa,Ball,1979-09-20,F,T3A 0E6,Calgary,2022-09-30,Calgary,specialist
+HV0000149,Anna,Walker,1937-08-23,F,T9V 2N6,Lloydminster,2024-01-01,North,mental_health
+HV0000150,Brian,Coleman,1936-10-08,M,T6L 1X4,Edmonton,2024-03-17,South,mental_health
+HV0000151,Cheryl,Wilson,1964-02-24,F,T8H 6B9,Sherwood Park,2024-10-09,Calgary,specialist
+HV0000152,Peter,Hensley,1953-01-31,M,T8H 4W6,Sherwood Park,2023-11-18,Edmonton,primary_care
+HV0000153,Daniel,Rubio,1959-03-22,M,T4P 1W9,Red Deer,2025-11-24,Calgary,mental_health
+HV0000154,Peter,Stewart,1989-05-05,M,T4P 8J3,Red Deer,2023-03-09,Edmonton,mental_health
+HV0000155,Curtis,Smith,1941-02-26,M,T6H 5L3,Edmonton,2022-10-09,Edmonton,primary_care
+HV0000156,Brandon,Henderson,1939-10-26,M,T2B 5Z9,Calgary,2024-06-28,Central,emergency
+HV0000157,James,Mayo,1958-04-03,M,T8N 8V3,saint albert,2023-11-09,Edmonton,emergency
+HV0000158,Ronnie,Cortez,1984-03-27,M,,Lethbridge,2024-09-13,South,primary_care
+HV0000159,Margaret,Rocha,1975-09-16,F,T2B 3N1,Calgary,2025-06-18,Central,mental_health
+HV0000160,Mark,Perez,1993-11-09,M,T5H 4X6,edmonton ab,2024-02-03,Central,emergency
+HV0000161,Emily,Carney,2004-11-24,F,T3E 1W8,cgy,2022-05-22,North,emergency
+HV0000162,Frederick,Keith,1980-04-11,M,T3H 7P5,Calgary,2024-01-01,Calgary,primary_care
+HV0000163,Johnny,Sanchez,2005-06-11,M,T1A 2Z6,Medicine Hat,2023-06-25,Calgary,emergency
+HV0000164,Gerald,Beard,1970-10-02,M,T1C 3X9,Medicine Hat,2023-09-27,South,primary_care
+HV0000165,Jonathan,Rigas,1990-07-16,M,T8A 7N5,Sherwood Park,2023-06-02,Central,primary_care
+HV0000166,James,Hernandez,1992-04-14,M,T2J 7A9,CALGARY,2023-05-14,South,primary_care
+HV0000167,Patricia,Travis,1989-11-05,F,T6W 1S7,Edmonton,2024-11-07,North,primary_care
+HV0000168,Alexander,Sanchez,1988-10-30,M,T2E 0V4,Calgary,2022-06-12,South,primary_care
+HV0000169,Cory,Perez-White,1973-11-28,M,T2P 9Z9,Calgary,2025-08-25,Calgary,specialist
+HV0000170,Gerald,Oneill,1957-10-28,M,,Calgary,2022-09-07,North,emergency
+HV0000171,Matthew,Smith,2003-05-03,M,T5T 7J5,Edmonton,2023-05-28,South,specialist
+HV0000172,Katherine,Doyle,1990-06-28,F,T2J 1B3,Calgary,2023-10-02,South,mental_health
+HV0000173,Judith,Gonzaez,1959-11-03,F,T4R 4J2,Red Deer,2024-12-13,Central,primary_care
+HV0000174,Judith,Cherry,1968-08-28,F,T5H 6W4,Edmonton,2024-02-09,South,primary_care
+HV0000175,Jacob,Davis,1941-10-06,M,T4A 0X0,Airdrie,2023-03-24,Calgary,primary_care
+HV0000176,Judith,Cherry,1968-08-28,F,,Edmonton,2024-10-26,Edmonton,mental_health
+HV0000177,Kendra,Maddox,1943-05-13,M,T8N 7E2,St. Albert,2023-09-15,Calgary,mental_health
+HV0000178,Joseph,Poole,2005-09-29,M,T6H 7J0,Edmonton,2025-06-17,South,emergency
+HV0000179,David,Johnson,1954-07-22,M,T2T 2Z9,Calgary,2025-03-27,South,specialist
+HV0000180,Nicholas,Hensley,1938-12-15,M,T6E 2T8,Edmonton,2024-05-04,Calgary,specialist
+HV0000181,Matthew,Green,2000-01-11,M,T8A 9W2,Sherwood Park,2022-02-27,South,emergency
+HV0000182,Jonathan,White,,M,T2T 3J9,CALGARY,2023-12-08,Central,primary_care
+HV0000183,Billy,Mitcehll,1987-04-15,M,T6L 8M6,Edmonton,2022-05-17,Calgary,primary_care
+HV0000184,Gabrielle,Murillo,1978-11-08,F,T5A 7G8,Edmonton,2023-05-04,North,mental_health
+HV0000185,Jamie,Galloway,1996-01-06,F,T3E 9H2,Calgary,2023-01-28,Calgary,primary_care
+HV0000186,Andrew,Hernandez,1961-07-03,M,T9M 2P4,Cold Lake,2023-05-18,North,mental_health
+HV0000187,Russell,Novak-House,1951-09-10,M,T5H 4L7,Edmonton,2022-06-30,North,primary_care
+HV0000188,Mandy,Rodriguez,2006-03-19,F,T9A 6E3,Wetaskiwin,2025-04-15,Central,primary_care
+HV0000189,Phillip,Ryan,1976-08-26,M,T2W 1G0,Calgary,2023-09-20,Edmonton,primary_care
+HV0000190,Rita,Keith,1935-03-23,F,T4A 7P1,Airdrie,2025-09-05,Calgary,emergency
+HV0000191,Logan,Archer,1985-06-15,M,T4C 1X3,Cochrane,2024-03-10,Calgary,specialist
+HV0000192,Chip,Bernard-Cowan,1939-01-29,,T1B 3Y6,Medicine Hat,2025-07-05,Central,primary_care
+HV0000193,Margaret,Rocha,1975-09-16,F,T2B 3N1,CALGARY,2022-01-02,Calgary,primary_care
+HV0000194,Emily,Charles,1985-11-29,F,T3H 3Y1,Calgary,2024-10-18,North,emergency
+HV0000195,Russell,Novak-House,1951-09-10,M,T5H 4L7,Edmonton,2025-09-12,Calgary,emergency
+HV0000196,Joseph,Henderson,1985-12-02,M,T8A 2Z0,SHERWOOD PARK,2024-04-22,North,specialist
+HV0000197,Andrew,Decker,1967-02-20,M,T2T 0H4,Calgary,2023-12-19,North,mental_health
+HV0000198,Angela,Ware,1964-03-27,F,T3E 0T3,Calgary,2023-10-04,Calgary,primary_care
+HV0000199,Jamie,Galloway,1996-01-06,F,T3E 9H2,Calgary,2022-03-26,North,mental_health
+HV0000200,Judith,Gonzalez,1959-11-03,F,T4R 4J2,Red Deer,2022-10-19,North,specialist
+HV0000201,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2024-03-16,Calgary,primary_care
+HV0000202,Paul,Herring,1967-04-10,M,T2E 1L6,Calgary,2023-07-17,Edmonton,emergency
+HV0000203,Ray,Hoffman,1940-11-11,M,T2A 2G9,CALGARY,2024-08-25,South,specialist
+HV0000204,Gregory,Weiss,1944-01-15,M,T6E 2X4,Edmonton,2025-03-21,South,emergency
+HV0000205,Olivia,Vaughn-Brewer,1993-04-05,F,T7S 5V9,Whitecourt,2024-02-14,Edmonton,mental_health
+HV0000206,Jessica,Lewis,1950-06-13,F,T3H 6B6,Calgary,2024-08-29,Edmonton,primary_care
+HV0000207,Jessica,Lopez,1986-03-23,F,T2B 4N0,Calgary,2023-11-18,Edmonton,emergency
+HV0000208,Steven,Chapman,1963-11-05,M,T5A 7E5,Edmonton,2025-03-26,Calgary,emergency
+HV0000209,Cyristopher,Spears,1986-02-22,F,T3E 2N4,Calgary,2022-03-22,Calgary,specialist
+HV0000210,Steven,Wood,1938-12-25,M,T3E 3P6,Calgary,2022-11-13,South,specialist
+HV0000211,Nathan,Harmon,1979-02-28,M,T2A 1B3,CALGARY,2023-02-19,Edmonton,emergency
+HV0000212,Timothy,Koch,2004-06-21,M,T3H 0L2,Calgary,2024-05-03,Calgary,mental_health
+HV0000213,David,Johnson,1954-07-22,M,T2T 2Z9,Calgary,2022-07-23,Calgary,emergency
+HV0000214,Chad,Murray,1960-06-06,M,T3H 7V2,Calgary,2025-12-12,Central,specialist
+HV0000215,Timothy,Cobb,1989-07-05,M,T1R 4J8,Brooks,2023-03-24,Edmonton,primary_care
+HV0000216,Daniel,Rubio,1959-03-22,M,T4N 7J9,Red Deer,2023-11-12,Calgary,specialist
+HV0000217,Patricia,Perez,1972-10-26,F,T2A 8B5,Calgary,2025-09-30,Edmonton,mental_health
+HV0000218,Christopher,Spears,1986-02-22,M,T3E 2N4,Calgary,2024-12-20,South,primary_care
+HV0000219,Dodson,Linda,1990-06-19,F,T8A 0H8,Sherwood Park,2024-01-23,Calgary,specialist
+HV0000220,Nathan,Harmon,1979-02-28,M,T2A 1B3,Calgary,2022-07-08,North,primary_care
+HV0000221,Dustin,Carpenter,1972-12-25,M,T2E 9L5,Calgary,2022-02-14,North,specialist
+HV0000222,Brandon,Henderson,1939-10-26,M,T2B 5Z9,CALGARY,2024-09-05,Edmonton,emergency
+HV0000223,Stefanie,Sancez,1954-03-13,F,T6E 2E9,Edmonton,2024-08-03,North,mental_health
+HV0000224,Cooke,Kimberly,1947-05-22,F,T6H 8Z0,Edmonton,2025-05-26,Edmonton,emergency
+HV0000225,Richard,Conner,1970-12-05,M,T6W 1N4,Edmonton,2023-01-07,Edmonton,mental_health
+HV0000226,Derek,Bowers,1962-04-14,M,T2J 5W4,Calgary,2025-01-07,Calgary,primary_care
+HV0000227,Daniel,Fisher,1991-06-23,M,T4B 1J8,Airdrie,2022-09-04,North,mental_health
+HV0000228,Joshua,Solis,1970-12-15,M,T2E 1S9,calgary ab,2023-04-28,Edmonton,emergency
+HV0000229,Jane,Ferrell,1984-04-09,F,T3A 1A9,calgary ab,2024-05-05,Calgary,emergency
+HV0000230,Jessica,Lewis,1950-06-13,F,,Calgary,2022-01-22,North,primary_care
+HV0000231,Sherry,Arroyo,1974-10-17,F,T2E 1G4,Calgary,2024-05-07,South,primary_care
+HV0000232,Britntey,Phillips,1970-10-09,F,T3E 1N3,Calgary,2023-09-26,Calgary,primary_care
+HV0000233,Jennifer,Ross,1960-05-13,F,T5T 4Y3,Edmonton,2022-05-25,South,specialist
+HV0000234,Christopher,Anderson,1967-11-03,M,T2P 5K0,Calgary,2022-12-16,South,emergency
+HV0000235,Margaret,Lyons,1951-10-05,F,T3H 4H3,Calgary,2025-07-31,Calgary,mental_health
+HV0000236,Tink,Daniels,1954-04-20,F,T2P 7Z7,Calgary,2025-11-19,North,specialist
+HV0000237,Gabrielle,Hawkins,1969-12-10,F,T5A 9R7,Edmonton,2022-06-26,Central,mental_health
+HV0000238,Randall,Jackson,1953-03-11,M,T8N 2E1,St. Albert,2023-12-18,Calgary,mental_health
+HV0000239,Emily,Carney,2004-11-24,F,T3E 1W8,Calgary,2022-07-02,South,emergency
+HV0000240,Joshua,Sanders,1963-06-06,M,T4R 6L7,Red Deer,2024-10-03,Central,mental_health
+HV0000241,Pamela,Pham,1968-05-11,F,T5A 6M3,Edmonton,2025-07-16,North,primary_care
+HV0000242,Michael,Carrillo,1955-02-15,M,,Grande Prairie,2022-08-28,Edmonton,specialist
+HV0000243,Edward,Bush,1968-02-15,M,T2E 0M5,Calgary,2024-02-14,Edmonton,emergency
+HV0000244,James,Elliott,1949-11-09,M,T9K 3S5,Fort McMurray,2025-12-19,North,primary_care
+HV0000245,James,Elliott,1949-11-09,M,T6E 3G2,Edmonton,2025-01-18,North,mental_health
+HV0000246,Jessica,Osborne,1947-03-04,F,T3E 6Y2,cgy,2023-03-30,Calgary,primary_care
+HV0000247,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2024-03-01,Edmonton,mental_health
+HV0000248,Robert,Blair,,M,T5T 6E9,Edmonton,2024-12-31,South,emergency
+HV0000249,Ally,Doyle,1963-12-19,F,T3H 2Y7,Calgary,2023-03-01,South,emergency
+HV0000250,Guy,Molina,1965-11-06,M,T1S 2H3,Okotoks,2023-10-08,North,mental_health
+HV0000251,Alyssa,Rogers,1938-04-16,F,T6W 2P6,Edmonton,2025-07-20,Edmonton,primary_care
+HV0000252,Kelly,Donovan,2002-03-13,F,T9M 0A4,Cold Lake,2024-01-20,Calgary,emergency
+HV0000253,Kimberly,Crosby,1944-04-29,F,T7S 7B2,Whitecourt,2024-01-04,Calgary,mental_health
+HV0000254,Deborah,Wright,2002-07-15,F,T5A 9M7,EDMONTON,2023-01-14,North,emergency
+HV0000255,Danielle,Walsh,1980-08-09,F,T1S 2E6,Okotoks,2023-12-11,Central,primary_care
+HV0000256,Rebecca,Collins,1995-12-20,F,T3H 8H4,calgary ab,2024-05-06,Calgary,emergency
+HV0000257,Danny,Murphy,2002-07-02,M,T3A 2Z8,Calgary,2022-08-13,South,mental_health
+HV0000258,Eric,Ortiz,1968-12-22,M,T3A 9K2,Calgary,2023-08-19,Edmonton,mental_health
+HV0000259,Guy,Molina,1965-11-06,M,T1S 2H3,Okotoks,2022-10-24,North,specialist
+HV0000260,Gerald,Robinson,1934-02-03,M,T4R 2E1,Red Deer,2025-12-03,Calgary,mental_health
+HV0000261,Jake,Davis,1941-10-06,M,T4A 0X0,Airdrie,2024-07-20,Edmonton,mental_health
+HV0000262,Raymond,Ellis,1987-11-23,M,T6E 1J4,Edmonton,2024-02-29,South,emergency
+HV0000263,Mark,Diaz,1992-07-20,M,T6H 0E4,Edmonton,2025-03-05,North,emergency
+HV0000264,Katherine,Salas,1977-07-27,F,T6W 2T8,Edmonton,2025-09-27,Edmonton,primary_care
+HV0000265,Steven,Chapman,1963-11-05,M,T5A 7E5,Edmonton,2022-08-01,South,emergency
+HV0000266,Allison,Smith,1916-02-02,F,T6H 6G5,Edmonton,2025-09-04,Central,emergency
+HV0000267,Paricia,Wilson,1970-05-25,F,T9A 4B4,WETASKIWIN,2022-04-19,South,specialist
+HV0000268,Matthew,Rivera,1992-05-08,M,T2P 4G2,Calgary,2023-03-06,North,emergency
+HV0000269,Timothy,Shaffer,1954-01-01,M,T1K 3M6,Lethbridge,2025-04-15,Central,specialist
+HV0000270,Nicholas,Haynes,1986-09-04,M,T6L 5P3,Edmonton,2025-05-12,Calgary,specialist
+HV0000271,Deborah,Wright,2002-07-15,F,T5A 9M7,Edmonton,2025-08-20,Central,mental_health
+HV0000272,William,Patton,1968-12-11,M,T2J 8Z4,Calgary,2023-10-07,Calgary,specialist
+HV0000273,Raymond,Jefferson,1967-10-25,M,T2A 0W2,Calgary,2023-06-12,South,specialist
+HV0000274,Gloria,Atkinson,1945-12-10,F,T4P 7K0,Red Deer,2025-12-22,Central,primary_care
+HV0000275,Rebecca,Flynn,1943-01-04,F,T2W 7W5,Calgary,2025-05-08,North,primary_care
+HV0000276,Brian,Waller,1997-11-16,M,T5H 9E8,Edmonton,2024-02-28,North,emergency
+HV0000277,Patrick,Roos,1976-09-09,M,T6H 0V5,Edmonton,2023-02-20,South,specialist
+HV0000278,Jay,Cowan,1939-01-29,M,T1B 3Y6,Medicine Hat,2025-06-28,Calgary,primary_care
+HV0000279,Dan,Jones,1940-11-29,M,T6L 4L9,Edmonton,2022-01-04,Central,emergency
+HV0000280,Patricia,Wilson,1970-05-25,F,T9A 4B4,Wetaskiwin,2023-03-16,South,mental_health
+HV0000281,Monica,Martin,1988-06-02,F,T1J 9W6,Lethbridge,2025-02-01,North,mental_health
+HV0000282,Joshua,Moran,1985-12-09,M,T3H 6S8,Calgary,2023-04-09,Calgary,specialist
+HV0000283,Nicholas,Haynes,1986-09-04,M,T6L 5P3,Edmonton,2025-07-24,Calgary,mental_health
+HV0000284,Josh,Baker,2003-11-07,M,T9K 8A9,Fort McMurray,2024-06-30,South,specialist
+HV0000285,Gerald,Robinson,1943-02-03,M,T4R 2E1,Red Deer,2024-06-19,South,primary_care
+HV0000286,Gerald,Beard,1970-10-02,M,T1A 2V8,Medicine Hat,2024-10-22,Calgary,primary_care
+HV0000287,Scout,Graham,1942-03-05,M,T6H 8S5,Edmonton,2024-01-31,Central,mental_health
+HV0000288,Dorothy,Graham,1948-11-27,F,T9K 5T0,Fort McMurray,2025-09-06,North,primary_care
+HV0000289,Matthew,Washington,1950-05-01,M,T5K 2G2,Edmonton,2022-08-19,Edmonton,emergency
+HV0000290,Troy,Bares,1964-09-06,M,T6W 7N9,Edmonton,2023-11-25,Calgary,primary_care
+HV0000291,Lauren,Daniels,1954-04-20,F,T2P 7Z7,Calgary,2024-04-16,Calgary,emergency
+HV0000292,Lindsey,Walker,1967-03-09,F,T5H 2Z1,Edmonton,2024-01-23,Calgary,primary_care
+HV0000293,Kevin,Kennedy,1969-05-14,M,T4B 8G6,AIRDRIE,2023-06-21,Calgary,specialist
+HV0000294,Edward,Rodriguez,1935-11-16,M,T6H 7M4,Edmonton,2023-06-01,Edmonton,primary_care
+HV0000295,Andrea,Hodges,2000-06-15,F,T2W 5L5,Calgary,2024-05-07,South,specialist
+HV0000296,Timothy,Cobb,1989-07-05,M,T1R 4J8,Brooks,2025-03-31,South,mental_health
+HV0000297,Ray,Hoffman,1940-11-11,M,T2A 2G9,Calgary,2024-04-24,North,specialist
+HV0000298,Matthew,Green,2000-01-11,M,T8A 9W2,Sherwood Park,2023-08-09,North,primary_care
+HV0000299,Kimberly,Cooke,1947-05-22,F,T5T 7H1,Edmonton,2023-12-09,Central,emergency
+HV0000300,Andrew,Hernandez,1961-07-03,M,T9M 2P4,Cold Lake,2025-12-20,North,primary_care
+HV0000301,Ronald,Cortez,1984-03-27,M,T1H 0R9,Lethbridge,2023-05-15,Edmonton,specialist
+HV0000302,Lopez,Joseph,1972-01-18,M,,Edmonton,2025-09-12,South,primary_care
+HV0000303,Matthew,Smith,2003-05-03,M,T5T 7J5,edmonton ab,2022-10-21,Edmonton,mental_health
+HV0000304,John,Lewis,1945-11-20,M,T8V 7A5,Grande Prairie,2024-12-19,Central,primary_care
+HV0000305,Devin,Morton,1992-07-01,M,T2B 0G2,Calgary,2023-01-06,North,primary_care
+HV0000306,Joshua,Sanders,1963-06-06,M,T4R 6L7,Red Deer,2024-06-07,North,specialist
+HV0000307,Thomas,Zvaala,2004-04-24,M,T1C 8K2,Medicine Hat,2023-08-18,South,specialist
+HV0000308,Robbie,Blair,1951-09-03,M,T5T 6E9,Edmonton,2022-12-29,Calgary,specialist
+HV0000309,William,Farrell,1970-04-03,M,T1J 9N8,Lethbridge,2025-08-22,Calgary,primary_care
+HV0000310,Jane,Ferrell,1984-04-09,F,T3A 1A9,Calgary,2025-04-19,Central,emergency
+HV0000311,Ann,Williams,1942-03-20,F,T8N 4Y0,St. Albert,2023-10-01,Calgary,mental_health
+HV0000312,Marge,Bowman,1983-06-17,F,T2W 2J1,Calgary,2022-03-09,Central,mental_health
+HV0000313,Brittany,Martinez,1971-07-11,F,T6E 5E8,Edmonton,2023-05-10,Edmonton,primary_care
+HV0000314,Bethany,Fisher,1993-08-22,F,T8A 0E5,SHERWOOD PARK,2025-03-02,North,mental_health
+HV0000315,Raymond,Hoffman,1940-11-11,M,,Calgary,2024-01-05,North,emergency
+HV0000316,Olivia,Brown,1998-06-28,F,T6H 3J5,Edmonton,2024-12-31,Edmonton,specialist
+HV0000317,Sherri,Edwards,2004-06-30,F,T6L 9L5,Edmonton,2025-11-19,North,primary_care
+HV0000318,Jessica,Chavez,1942-03-16,F,T4B 5V8,Airdrie,2025-06-14,South,specialist
+HV0000319,Allison,Hunter,2002-05-03,F,T9A 4R1,Wetaskiwin,2023-08-16,Edmonton,primary_care
+HV0000320,Ellie,Ray,1975-01-05,F,T3H 9K4,Calgary,2023-08-23,Calgary,primary_care
+HV0000321,Allison,Herrera,1975-07-08,F,,Spruce Grove,2024-10-28,Central,emergency
+HV0000322,Nicholas,Hensley,1938-12-15,M,T6E 2T8,Edmonton,2025-05-15,Central,primary_care
+HV0000323,Anthony,Kidd,1968-04-12,M,T1C 2W5,Medicine Hat,2025-06-28,Edmonton,emergency
+HV0000324,Patrick,Lopez,1979-12-01,M,T1C 8G6,Medicine Hat,2024-10-09,South,mental_health
+HV0000325,Alexis,Ferguson,1938-03-20,F,T2T 6C6,Calgary,2022-08-25,Calgary,mental_health
+HV0000326,Jennifer,Robinson,1955-08-18,F,T6H 8X0,Edmonton,2024-02-09,South,specialist
+HV0000327,Johnnny,Sanchez,2005-06-11,M,T1A 2Z6,Medicine Hat,2022-02-27,Edmonton,specialist
+HV0000328,Susan,Mathis,1985-08-05,F,T8N 8N6,saint albert,2022-07-16,North,specialist
+HV0000329,Jason,Silva,1986-07-05,M,T1H 2S2,Lethbridge,2024-02-20,Calgary,primary_care
+HV0000330,Anna,Walker,1937-08-23,F,T9V 2N6,Lloydminster,2024-07-05,Calgary,mental_health
+HV0000331,Judith,Brennan,1962-09-20,F,,Strathmore,2023-05-31,Central,mental_health
+HV0000332,Tyler,Rogers,1943-10-30,M,,Fort McMurray,2025-09-13,South,mental_health
+HV0000333,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2022-06-05,North,primary_care
+HV0000334,Penny,Oconnell,1951-02-20,F,T7V 1L3,Hinton,2025-09-20,South,emergency
+HV0000335,Gregory,Weiss,1944-01-15,M,,Edmonton,2025-08-05,Calgary,emergency
+HV0000336,Lee,Jackson,1970-11-08,M,T5A 1S3,Edmonton,2023-11-15,North,emergency
+HV0000337,Susan,Mathis,1985-08-05,F,T8N 8N6,St. Albert,2022-06-04,North,specialist
+HV0000338,Jennifer,Robinson,1955-08-18,F,T6H 8X0,Edmonton,2024-03-28,Calgary,specialist
+HV0000339,Brian,Waller,1997-11-16,M,T3H 0S2,Calgary,2025-11-15,South,primary_care
+HV0000340,Nathaniel,Hancock,1959-11-18,M,T2E 3G5,Calgary,2023-12-11,Calgary,mental_health
+HV0000341,Valerie,Figueroa,1950-01-01,F,T6W 1P4,Edmonton,2022-01-24,Calgary,mental_health
+HV0000342,Devin,Morton,1992-07-01,M,T2B 0G2,Calgary,2025-01-27,South,specialist
+HV0000343,Pamela,Perry,1980-08-22,F,T2J 5W1,Calgary,2022-08-12,Calgary,specialist
+HV0000344,Ann,Williams,1942-03-20,F,T8H 9L0,Sherwood Park,2023-09-29,Central,mental_health
+HV0000345,Jonathan,Rivas,1990-07-16,M,T8A 7N5,Sherwood Park,2025-09-14,Calgary,specialist
+HV0000346,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2024-10-14,South,specialist
+HV0000347,John,Graham,1942-03-05,M,T6H 8S5,Edmonton,2022-08-28,Edmonton,mental_health
+HV0000348,Daniel,Fisher,1991-06-23,M,T4B 1J8,AIRDRIE,2022-04-27,Calgary,specialist
+HV0000349,Valerie,Figueroa,1950-01-01,F,T6W 1P4,Edmonton,2023-12-31,Edmonton,primary_care
+HV0000350,Joseph,Henderson,1985-12-20,M,T8A 2Z0,Sherwood Park,2025-04-29,South,primary_care
+HV0000351,Freddie,Kejth,1980-04-11,M,T3H 7P5,Calgary,2023-02-16,Central,specialist
+HV0000352,Jeffrey,Fowler,1947-07-09,M,T5A 8J8,Edmonton,2023-06-10,Central,mental_health
+HV0000353,Jessica,Oliger,1937-11-22,F,T4R 9S2,Red Deer,2024-08-26,South,specialist
+HV0000354,Pamela,Perry,1980-08-22,F,T2J 5W1,Calgary,2024-12-12,Edmonton,mental_health
+HV0000355,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2023-09-10,Edmonton,specialist
+HV0000356,Stephen,Walsh,1971-08-10,M,T3E 1Z9,Calgary,2024-10-06,North,mental_health
+HV0000357,Allison,Douglas,2000-07-20,F,T2A 5W3,Calgary,2022-05-05,Edmonton,primary_care
+HV0000358,Matthew,Green,2000-01-11,M,T8A 9W2,SHERWOOD PARK,2025-08-16,North,primary_care
+HV0000359,Connor,Davis,2005-12-30,M,T2A 4V2,CALGARY,2023-05-26,Central,mental_health
+HV0000360,Dustin,Jordwn,1972-12-25,M,T2E 9L5,Calgary,2025-08-17,Central,primary_care
+HV0000361,Danielle,Walsh,1980-08-09,F,T1S 2E6,Okotoks,2024-11-13,South,emergency
+HV0000362,Steven,Castaneda,2002-05-19,M,T9E 8C4,Leduc,2025-08-27,Central,mental_health
+HV0000363,Jonathan,Rivas,1990-07-16,M,T8A 7N5,SHERWOOD PARK,2024-04-08,South,specialist
+HV0000364,Nathaniel,Hancock,1959-11-18,M,T2E 3G5,Calgary,2023-08-14,North,specialist
+HV0000365,Monica,Martin,1988-06-02,F,T1J 9W6,Lethbridge,2023-05-07,Edmonton,primary_care
+HV0000366,Juan,Terry,2000-06-01,M,T6W 2Z3,Edmonton,2024-08-31,Central,emergency
+HV0000367,Alyssa,Rogers,1938-04-16,F,T1J 2T8,Lethbridge,2025-01-21,South,emergency
+HV0000368,Andrew,Hernandez,1961-07-03,M,T9M 2P4,Cold Lake,2025-10-10,South,primary_care
+HV0000369,Jack,Lewis,1945-11-20,M,T8V 7A5,Grande Prairie,2025-03-25,Calgary,emergency
+HV0000370,Nicholas,Edwards,1950-08-07,M,T4A 1T1,AIRDRIE,2024-01-29,Edmonton,emergency
+HV0000371,Gerald,Robinson,1943-02-03,M,T4R 2E1,Red Deer,2025-09-17,North,emergency
+HV0000372,Patrick,Hall,1982-01-06,M,T2T 4R6,Calgary,2024-04-20,Calgary,primary_care
+HV0000373,Brandon,Henderson,2000-05-31,M,T2A 3B5,Calgary,2022-02-25,Central,primary_care
+HV0000374,Allison,Blair,1976-03-31,F,,Airdrie,2024-08-17,Edmonton,primary_care
+HV0000375,Nicky,Sheppard,1967-08-31,M,T2B 8R3,Calgary,2022-04-17,Edmonton,specialist
+HV0000376,Stephen,Russell,2004-04-22,M,T8N 8B7,St. Albert,2022-12-31,Central,mental_health
+HV0000377,Joseph,Evans,1942-12-17,M,T6H 7A4,Edmonton,2024-09-07,North,mental_health
+HV0000378,Brandon,Henderson,2000-05-31,M,T2A 3B5,Calgary,2024-11-29,Central,specialist
+HV0000379,Brian,Waller,1997-11-16,M,T3H 0S2,Calgary,2025-12-01,Calgary,specialist
+HV0000380,Samantha,Cohen,1969-11-20,F,T6L 2T2,Edmonton,2023-03-23,Edmonton,emergency
+HV0000381,Daniel,Hicks,1941-05-28,M,T6E 7E7,edm,2022-12-20,Central,primary_care
+HV0000382,Madeline,Fernandez,1939-10-29,F,T3A 3P9,Calgary,2025-03-06,Edmonton,emergency
+HV0000383,Rick,Moore,1946-11-14,M,T8H 5S6,Sherwood Park,2022-05-21,Edmonton,emergency
+HV0000384,Brandon,Henderson,1939-10-26,M,T2B 5Z9,Calgary,2023-11-06,Calgary,emergency
+HV0000385,Jzke,Clark,1951-06-04,M,T2W 6Z2,calgary ab,2022-06-02,North,primary_care
+HV0000386,Mandy,Rodriguez,2006-03-19,F,T9A 6E3,Wetaskiwin,2025-03-27,South,primary_care
+HV0000387,Jessica,Smith,1942-01-24,F,T5H 8G2,Edmonton,2024-09-11,Calgary,mental_health
+HV0000388,Jonathan,Rivas,1990-07-16,M,T8A 7N5,SHERWOOD PARK,2024-12-29,South,primary_care
+HV0000389,Pamela,Bentley-Byrd,1942-11-11,F,T6W 3E0,edmonton ab,2025-09-17,Central,mental_health
+HV0000390,Bethany,Fisher,1993-08-22,F,,Sherwood Park,2022-06-06,North,mental_health
+HV0000391,Jessica,Chavez,1942-03-16,F,T4B 5V8,AIRDRIE,2023-11-21,Calgary,mental_health
+HV0000392,Timotyy,Ryan,1953-05-04,M,T2E 4M5,Calgary,2022-09-16,Edmonton,mental_health
+HV0000393,Kenneth,Vaughn,1964-03-05,M,T6E 8T2,Edmonton,2024-12-14,Central,primary_care
+HV0000394,Linda,Dodson,1990-06-19,F,T5T 7P6,Edmonton,2023-04-11,Central,primary_care
+HV0000395,Victoria,Fletcher,1959-04-06,F,T2J 0L0,cgy,2025-11-04,Edmonton,emergency
+HV0000396,Olivia,Vaughn,1993-04-05,F,T7S 5V9,WHITECOURT,2022-02-14,Edmonton,specialist
+HV0000397,Allison,Smith,1961-02-02,F,T6H 6G5,Edmonton,2022-03-13,Edmonton,emergency
+HV0000398,Daniel,Rubio,1959-03-22,M,T4N 7J9,Red Deer,2023-05-19,South,specialist
+HV0000399,Christine,Green,1975-06-02,F,,Edmonton,2025-05-21,South,primary_care
+HV0000400,Powell,Annette,1941-01-22,F,T1K 1Y5,Lethbridge,2022-03-29,North,specialist
+HV0000401,Alexander,Sanchez,1988-10-30,M,T2E 0V4,Calgary,2023-04-01,Central,emergency
+HV0000402,Victoria,Smith,1935-03-26,F,T3H 9V2,Calgary,2023-07-11,North,specialist
+HV0000403,Allison,Smith,1961-02-20,F,T6H 6G5,Edmonton,2023-08-06,Edmonton,mental_health
+HV0000404,Nicholas,Hensley,1938-12-15,M,T6E 2T8,Edmonton,2023-11-01,Central,emergency
+HV0000405,Kelly,Garcia,1979-04-09,F,T3E 4Z8,calgary ab,2022-08-15,South,mental_health
+HV0000406,Andrea,Hodges,2000-06-15,F,T2W 5L5,cgy,2023-01-15,Edmonton,primary_care
+HV0000407,Pat,Hall,1982-01-06,M,T2T 4R6,Calgary,2024-04-05,South,emergency
+HV0000408,Eric,Nolan,1981-04-17,M,T3E 6T3,Calgary,2023-10-03,Central,emergency
+HV0000409,Gerald,Beard,1970-10-02,M,T1A 2V8,med hat,2024-05-29,Calgary,specialist
+HV0000410,Andrew,Decker,1967-02-20,M,T2T 0H4,CALGARY,2024-11-25,North,emergency
+HV0000411,Judith,Cherry,1968-08-28,F,T5H 6W4,Edmonton,2025-05-16,Edmonton,emergency
+HV0000412,Barbara,Freeman,1960-02-26,F,T5A 2N0,Edmonton,2022-10-07,Edmonton,primary_care
+HV0000413,Gerald,Beard,1970-10-02,M,T1A 2V8,Medicine Hat,2022-09-22,Central,specialist
+HV0000414,Samuel,Fowler,1967-10-28,M,T4C 4V4,Cochrane,2022-09-29,Edmonton,emergency
+HV0000415,Eleanor,Espinoza,1946-03-21,F,T5H 3H6,Edmonton,2022-05-03,Central,specialist
+HV0000416,Steve,Castaneda,2002-05-19,M,T9E 8C4,LEDUC,2024-08-04,South,specialist
+HV0000417,Alexander,Sanchez,1988-10-30,M,T2E 0V4,calgary ab,2025-09-14,North,specialist
+HV0000418,Michael,Potter-Carrillo,1955-02-15,M,T2A 9W2,Calgary,2023-08-18,North,mental_health
+HV0000419,Angel,Perez,1957-05-21,M,T3E 6Z2,cgy,2024-08-20,South,emergency
+HV0000420,Mark,Diaz,1992-07-20,M,T2B 9S5,Calgary,2024-11-27,South,primary_care
+HV0000421,Jennifer,Brown,1935-02-07,F,T6L 0J8,Edmonton,2023-01-10,Edmonton,specialist
+HV0000422,Miller,Tyler,1950-04-19,M,T4P 2K0,reddeer,2024-02-13,Edmonton,mental_health
+HV0000423,Ken,Vaughn,,M,T6E 8T2,Edmonton,2025-11-19,North,primary_care
+HV0000424,Margaret,Perry,1987-07-14,F,T4B 0Y9,Airdrie,2024-06-24,Edmonton,mental_health
+HV0000425,Theresa,Valencia,1956-11-12,F,T2J 9W2,Calgary,2022-08-11,South,emergency
+HV0000426,Charles,Suarez,1938-01-05,M,T5A 3B6,Edmonton,2022-12-27,Calgary,primary_care
+HV0000427,Joseph,Evans,1942-12-17,M,T6H 7A4,Edmonton,2023-12-18,North,emergency
+HV0000428,Matthew,Rivera,1992-05-08,M,T2P 4G2,Calgary,2024-09-17,North,emergency
+HV0000429,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2023-01-30,North,emergency
+HV0000430,Lauren,Shaw,1980-09-03,F,T2A 2N7,Calgary,2023-12-15,North,mental_health
+HV0000431,Johnyn,Wood,2000-08-17,M,T6H 3M2,Edmonton,2023-02-01,Calgary,specialist
+HV0000432,Garrison,Shane,1946-11-03,M,T8N 5X2,St. Albert,2024-11-01,Calgary,mental_health
+HV0000433,Gerald,Robinson,1943-02-03,M,T4R 2E1,Red Deer,2022-01-15,Edmonton,mental_health
+HV0000434,Travis,Miller,1936-03-26,M,T9J 7V0,FORT MCMURRAY,2025-10-28,South,emergency
+HV0000435,Angela,Ware,1964-03-27,F,T3E 0T3,Calgary,2025-06-03,Calgary,mental_health
+HV0000436,Linda,Dodson,1990-06-19,F,T5T 7P6,Edmonton,2023-12-24,Calgary,specialist
+HV0000437,Pamela,Miller,1959-07-31,F,T6L 1A3,edmonton ab,2025-10-31,Edmonton,specialist
+HV0000438,Mitchell,Billy,1987-04-15,M,T6L 8M6,Edmonton,2023-03-23,Central,emergency
+HV0000439,Chad,Muray,1960-06-06,M,T3H 7V2,Calgary,2024-11-18,Central,mental_health
+HV0000440,Angel,Perez,1957-05-21,M,T3E 6Z2,Calgary,2024-04-29,North,primary_care
+HV0000441,Joshua,Sanders,1963-06-06,M,T4R 6L7,Red Deer,2022-09-03,Central,emergency
+HV0000442,Donald,Allen,1957-04-30,M,T2P 5M9,Calgary,2022-04-25,North,emergency
+HV0000443,Stephen,Walsh,1971-08-10,M,T3E 1Z9,Calgary,2023-11-18,Calgary,emergency
+HV0000444,Richard,Moore,1946-11-14,M,T8H 3V6,Sherwood Park,2023-06-21,Central,primary_care
+HV0000445,Pamela,James-Smith,1984-10-18,F,T3H 9R8,Calgary,2024-07-01,South,mental_health
+HV0000446,Paul,Herring,1967-04-10,M,T2E 1L6,Calgary,2023-04-10,North,specialist
+HV0000447,Taz,Allen,1957-04-03,M,T2P 5M9,Calgary,2024-09-19,Edmonton,emergency
+HV0000448,Allison,Medina,1969-11-11,F,T6E 0P3,Edmonton,2023-10-22,Edmonton,primary_care
+HV0000449,Zachary,Cook,1976-03-25,M,T5A 6J2,Edmonton,2024-12-08,Edmonton,mental_health
+HV0000450,Linda,Leonard,1999-09-05,F,T9J 9V3,Fort McMurray,2023-01-24,Calgary,primary_care
+HV0000451,Penelope,Dominguez,1936-07-07,F,T3E 1M4,Calgary,2023-12-11,Central,primary_care
+HV0000452,Charles,Lynch,1955-03-29,M,T4P 8P1,Red Deer,2025-08-06,North,specialist
+HV0000453,Peter,Morgan-Hensley,1953-01-31,M,T8H 4W6,Sherwood Park,2023-04-15,Calgary,specialist
+HV0000454,Timothy,Shaffer,1954-01-01,M,T1K 3M6,Lethbridge,2022-11-06,South,emergency
+HV0000455,Thomas,Zavala,2004-04-24,M,T1A 8P0,Medicine Hat,2023-08-21,North,primary_care
+HV0000456,Peter,Martinez,1945-07-31,M,T3H 6S0,cgy,2025-08-18,Edmonton,specialist
+HV0000457,Danny,Fisher,1991-06-23,M,T4B 1J8,Airdrie,2024-01-21,Central,primary_care
+HV0000458,Valerie,Deleon,1974-10-27,F,T2A 3M0,Calgary,2022-06-15,Central,primary_care
+HV0000459,Kerry,Smith,1960-02-05,F,T3A 3P1,Calgary,2023-01-04,Central,primary_care
+HV0000460,Shane,Garrison,1946-11-03,M,T8N 5X2,St. Albert,2023-08-16,North,primary_care
+HV0000461,Daniel,Jones,1983-06-05,M,T8A 5Z2,Sherwood Park,2024-06-07,Calgary,primary_care
+HV0000462,Daniel,Bright,1941-05-28,M,T6E 7E7,Edmonton,2023-07-12,Edmonton,specialist
+HV0000463,Emily,Carney,2004-11-24,F,T2E 3E2,Calgary,2024-06-11,Calgary,emergency
+HV0000464,Allison,Marshall,1988-06-12,F,T0J 0M3,Drumheller,2023-04-05,South,specialist
+HV0000465,Brandon,Henderson,1939-10-26,M,T2B 5Z9,Calgary,2024-12-22,Calgary,primary_care
+HV0000466,James,Walton,1955-11-10,M,T3H 8S4,Calgary,2023-04-04,Calgary,mental_health
+HV0000467,Beth,Lee,2005-01-19,F,,Calgary,2022-02-04,North,primary_care
+HV0000468,Judith,Gonzalez,1959-11-03,F,T4R 4J2,Red Deer,2025-07-13,Central,mental_health
+HV0000469,Christopher,Mcdonald,1967-03-11,M,T2P 5K0,Calgary,2024-10-19,Edmonton,mental_health
+HV0000470,Joey,Powell,1944-05-24,M,T8A 1X1,Sherwood Park,2023-09-07,Edmonton,primary_care
+HV0000471,Jose,Schultz,1984-06-18,M,T2P 1M0,CALGARY,2023-03-03,Central,primary_care
+HV0000472,Patricia,Perez,1972-10-26,F,T2A 8B5,Calgary,2022-01-13,North,mental_health
+HV0000473,Raymond,Hoffman,1940-11-11,M,T2A 2G9,Calgary,2024-05-29,Central,specialist
+HV0000474,Brittney,Phillips,1970-10-09,F,T3E 1N3,Calgary,2025-09-05,Central,primary_care
+HV0000475,Chritopher,Mcdonald,1967-03-11,M,,Calgary,2024-12-01,South,primary_care
+HV0000476,Jennifer,Robinson,1955-08-18,F,T6H 8X0,Edmonton,2025-04-24,South,mental_health
+HV0000477,Charles,Walker-Velasquez,1954-05-10,M,T9V 8M8,LLOYDMINSTER,2025-03-02,Calgary,specialist
+HV0000478,Jason,Silva,1986-07-05,M,T1H 2S2,Lethbridge,2022-03-18,North,primary_care
+HV0000479,Gloria,Atkinson,1945-12-10,F,T4P 7K0,Red Deer,2025-11-15,South,specialist
+HV0000480,Dustin,Jordan,1972-12-25,M,T2E 9L5,Calgary,2024-07-31,North,primary_care
+HV0000481,Kelly,Donovan,2002-03-13,F,T9M 0A4,Cold Lake,2025-03-03,Calgary,primary_care
+HV0000482,Jessie,Osborne,1947-03-04,F,T3E 6Y2,Calgary,2024-02-11,South,mental_health
+HV0000483,Tyler,Rogers,1943-10-30,M,T9H 3J3,ft mcmurray,2025-07-17,South,emergency
+HV0000484,Annette,Powell,1941-01-22,F,T1K 1Y5,Lethbridge,2025-11-05,Edmonton,emergency
+HV0000485,Edward,Rodriguez,1935-11-16,M,T6H 7M4,edmonton ab,2025-11-03,North,mental_health
+HV0000486,Patrick,Cruz,1943-04-02,M,T6L 7A6,Edmonton,2023-03-21,South,specialist
+HV0000487,Samuel,Fowler,1967-10-28,M,T4C 4V4,Cochrane,2025-04-20,Edmonton,primary_care
+HV0000488,Whitney,Jonss,1936-12-14,F,T9K 3Y1,Fort McMurray,2025-05-25,Central,primary_care
+HV0000489,Richard,Abbott,1970-12-24,M,T2A 6L7,Calgary,2022-12-24,North,emergency
+HV0000490,Dustin,Jordan,1972-12-25,M,T2E 9L5,Calgary,2024-08-01,Calgary,emergency
+HV0000491,Olivia,Vaughn-Brewer,1993-04-05,F,T7S 5V9,Whitecourt,2025-05-30,Central,mental_health
+HV0000492,Allen,Rosales,2000-07-24,M,T9J 1B5,Fort McMurray,2023-07-02,Calgary,mental_health
+HV0000493,Jessica,Lewis,1950-06-13,F,T3H 6B6,Calgary,2022-12-07,Central,primary_care
+HV0000494,Jay,Cowwan,1939-01-29,,T1B 3Y6,Medicine Hat,2024-09-15,Edmonton,mental_health
+HV0000495,Valerie,Deleon,1974-10-27,F,T2A 3M0,Calgary,2022-10-23,Edmonton,primary_care
+HV0000496,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2024-08-22,North,primary_care
+HV0000497,Margaret,Perry,1987-07-14,F,T4B 0Y9,Airdrie,2023-01-25,Calgary,primary_care
+HV0000498,James,Brown,1962-09-30,F,T4P 8S6,Red Deer,2024-11-18,Calgary,mental_health
+HV0000499,Katherine,Doyle,1990-06-28,F,T2J 1B3,Calgary,2025-03-19,Calgary,specialist
+HV0000500,Richard,Conner,1970-12-05,M,T6W 1N4,edmonton ab,2025-01-24,South,primary_care
+HV0000501,Sherri,Edwards,2004-06-30,F,T6L 9L5,Edmonton,2025-04-07,Central,emergency
+HV0000502,Katherine,Munoz,1940-03-31,F,T6H 0B9,Edmonton,2024-10-21,Central,primary_care
+HV0000503,Paul,Payne,1963-05-19,M,T2T 3K6,Calgary,2024-11-23,Calgary,primary_care
+HV0000504,Seven,Wood,1938-12-25,M,T3E 3P6,Calgary,2025-07-26,South,mental_health
+HV0000505,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2022-08-01,Central,primary_care
+HV0000506,Jessica,Harris,1955-04-06,F,T8N 0C6,St. Albert,2024-09-02,Calgary,specialist
+HV0000507,Olivia,Vaughn,1993-04-05,F,T7S 5V9,Whitecourt,2022-05-31,North,mental_health
+HV0000508,Rita,Keith,1935-03-23,F,T4A 7P1,Airdrie,2025-11-04,South,primary_care
+HV0000509,George,Cardenas,1995-10-19,M,T5A 0V2,Edmonton,2024-09-01,South,emergency
+HV0000510,Ronald,Cortez,1984-03-27,M,T1H 0R9,Lethbridge,2024-10-01,South,primary_care
+HV0000511,Robert,Valencia,1937-08-14,M,T8H 9S6,Sherwood Park,2022-03-03,Central,mental_health
+HV0000512,Eric,Nolan,1981-04-17,M,T3E 6T3,calgary ab,2023-04-25,South,specialist
+HV0000513,Jessica,Lewis,1950-06-13,F,T3H 6B6,Calgary,2025-05-10,Edmonton,mental_health
+HV0000514,Lauren,Hurst,2001-05-25,F,T2J 3L1,Calgary,2023-11-16,North,emergency
+HV0000515,Allison,Douglas,2000-07-20,F,T2J 3P4,Calgary,2022-02-21,South,emergency
+HV0000516,Patrick,Cruz,1943-04-02,M,T8N 1B7,St. Albert,2024-06-19,Central,specialist
+HV0000517,Stephanie,Manning,1944-07-15,F,T6L 1L9,Edmonton,2023-07-21,North,specialist
+HV0000518,Jason,Daniels,1977-08-08,M,T8N 1P7,St. Albert,2025-02-11,North,mental_health
+HV0000519,Bill,Patton,1968-12-11,M,T2J 8Z4,Calgary,2022-07-24,Central,specialist
+HV0000520,Cheryl,Wilson,1964-02-24,F,T8H 6B9,Sherwood Park,2022-05-21,Calgary,mental_health
+HV0000521,Matthew,Washington,1950-05-01,M,T5K 2G2,Edmonton,2025-11-14,Calgary,emergency
+HV0000522,Jim,Mayo,1958-04-03,M,T8N 8V3,St. Albert,2023-04-04,North,mental_health
+HV0000523,Mark,Baker,1942-06-02,M,T6H 9E8,Edmonton,2023-05-23,Calgary,primary_care
+HV0000524,Dankel,Fisher,1991-06-23,M,T4B 1J8,Airdrie,2025-03-07,Central,specialist
+HV0000525,Paul,Herring,1967-10-04,M,T2E 1L6,Calgary,2023-10-08,Edmonton,primary_care
+HV0000526,Travis,Miller,1936-03-26,M,T9J 7V0,Fort McMurray,2022-09-30,North,emergency
+HV0000527,Allison,Herrera,1975-07-08,F,T7X 8X6,Spruce Grove,2022-11-08,Central,mental_health
+HV0000528,Patrick,Hall,1982-01-06,M,T2T 4R6,Calgary,2022-07-25,Edmonton,primary_care
+HV0000529,Curtis,Smith,1941-02-26,M,T6H 5L3,Edmonton,2025-05-06,South,primary_care
+HV0000530,Nichole,Rivera,2001-11-22,F,T4V 2J1,Camrose,2024-04-17,Central,specialist
+HV0000531,Cheryl,Murphy,1999-08-31,F,T2P 1A5,Calgary,2025-09-23,South,emergency
+HV0000532,Patricia,Travis,1989-11-05,F,T6H 0W9,Edmonton,2023-07-23,Edmonton,mental_health
+HV0000533,Gregory,Acams,1948-07-31,M,T6W 3C1,Edmonton,2024-04-04,South,mental_health
+HV0000534,Jessica,Smith,1942-01-24,F,T5H 8G2,Edmonton,2024-02-19,Central,specialist
+HV0000535,Raymond,Jones,1958-03-16,M,T5K 5C3,Edmonton,2025-11-20,Edmonton,primary_care
+HV0000536,Anna,Walker,1937-08-23,F,T9V 2N6,Lloydminster,2023-02-28,Edmonton,specialist
+HV0000537,Victoria,Wilson,1954-12-04,F,T3E 6V8,Calgary,2025-07-14,North,emergency
+HV0000538,Kenneth,Kennedy,1946-09-03,M,T1B 7W2,MEDICINE HAT,2022-09-13,Central,emergency
+HV0000539,Raymond,Rasmussen,1984-06-18,M,T1W 8S3,Canmore,2023-02-04,South,specialist
+HV0000540,Richard,Conner,1970-12-05,M,T6W 1N4,Edmonton,2025-11-20,Calgary,emergency
+HV0000541,Jane,Ferrell,1984-04-09,F,T3A 1A9,Calgary,2025-07-05,Edmonton,primary_care
+HV0000542,Henry,King-Martinez,2003-08-04,M,T1V 6K3,HIGH RIVER,2024-01-19,North,mental_health
+HV0000543,Thomas,Ramos,1990-02-28,M,T2A 1R5,Calgary,2025-06-06,Central,mental_health
+HV0000544,Tyler,Davis,1943-10-30,M,T9H 3J3,ft. mcmurray,2023-04-04,Calgary,emergency
+HV0000545,Johnny,Sanchez,2005-06-11,M,T1A 2Z6,med hat,2025-03-05,Central,emergency
+HV0000546,John,Graham,1942-03-05,M,T6H 8S5,Edmonton,2025-09-14,Calgary,primary_care
+HV0000547,Rita,Keith,1935-03-23,F,T4A 7P1,AIRDRIE,2023-06-11,North,emergency
+HV0000548,Katherine,Freeman,1997-06-27,F,T2A 1R4,CALGARY,2025-06-03,Edmonton,primary_care
+HV0000549,Steven,Castaneda,2002-05-19,M,T9E 8C4,Leduc,2022-06-28,North,mental_health
+HV0000550,Robert,Roman,1951-09-03,M,T5T 6E9,edmonton ab,2023-12-29,South,emergency
+HV0000551,Judith,Smith,1945-12-16,F,T8N 3Z0,St. Albert,2022-04-27,Central,specialist
+HV0000552,Judith,Smith,1945-12-16,F,T8N 3Z0,St. Albert,2022-08-07,North,mental_health
+HV0000553,Stephanie,Manning,1944-07-15,F,,Edmonton,2025-03-17,South,primary_care
+HV0000554,Allison,Medina,1969-11-11,F,T6E 0P3,edmonton ab,2022-12-17,South,primary_care
+HV0000555,Frederick,Keith,1980-04-11,M,T3H 7P5,Calgary,2025-08-29,Edmonton,mental_health
+HV0000556,Robet,Roman,1951-09-03,M,T5T 6E9,Edmonton,2024-11-16,Edmonton,mental_health
+HV0000557,Kevin,Kennedy,1996-05-14,M,T4B 8G6,Airdrie,2025-01-30,North,specialist
+HV0000558,Nicholas,Sheppard,1967-08-31,M,T2B 8R3,Calgary,2024-11-13,Edmonton,mental_health
+HV0000559,Judiyh,Gonzalez,1959-11-03,F,T4R 4J2,Red Deer,2023-09-10,Calgary,primary_care
+HV0000560,Alyssa,Rogers,1938-04-16,F,T6W 2P6,Edmonton,2025-08-06,South,specialist
+HV0000561,Josh,Baker,2003-11-07,M,T9K 8A9,Fort McMurray,2025-06-03,Calgary,mental_health
+HV0000562,Nichlas,Obrien,1950-08-07,M,T4A 1T1,Airdrie,2024-05-15,North,emergency
+HV0000563,Dylan,Miller,1971-12-28,F,,Grande Prairie,2023-07-23,Central,primary_care
+HV0000564,Patricia,Perez,1972-10-26,F,T2A 0K3,Calgary,2022-05-21,North,emergency
+HV0000565,Jason,Daniels,1977-08-08,M,T8N 1P7,st albert,2025-05-13,North,emergency
+HV0000566,Patrick,Cruz,1943-04-02,M,T6L 7A6,Edmonton,2023-09-05,North,emergency
+HV0000567,William,Jonws,1993-09-30,M,T5T 3M7,Edmonton,2022-01-22,South,mental_health
+HV0000568,Kelly,Donovan,2002-03-13,F,T9M 0A4,Cold Lake,2023-02-15,Edmonton,mental_health
+HV0000569,Allen,Rosales,2000-07-24,M,T9J 1B5,Fort McMurray,2024-04-13,Edmonton,specialist
+HV0000570,Richard,Reid,1990-07-02,M,T1V 0P2,High River,2022-07-11,Edmonton,specialist
+HV0000571,Robert,Valencia,1937-08-14,M,T8H 9S6,Sherwood Park,2023-12-08,Edmonton,primary_care
+HV0000572,Katherine,Clark,1952-03-18,F,T1R 9Y4,Brooks,2023-07-27,North,specialist
+HV0000573,Matthew,Green,2000-01-11,M,T8A 9W2,Sherwood Park,2024-11-11,South,mental_health
+HV0000574,Jon,Mckay,1939-02-16,M,T2T 5S2,Calgary,2025-03-09,South,primary_care
+HV0000575,Kristopher,Harvey,1992-03-26,M,T2T 7E2,Calgary,2024-11-10,North,primary_care
+HV0000576,Timothy,Cobb,1989-07-05,M,T1R 4J8,Brooks,2023-02-12,Calgary,emergency
+HV0000577,Alexis,Feerguson,1938-03-20,F,T2T 6C6,Calgary,2024-06-27,Edmonton,specialist
+HV0000578,Daniel,Jones,1940-11-29,M,T6L 4L9,Edmonton,2023-08-15,Calgary,primary_care
+HV0000579,Summer,Silva,2002-01-03,F,T5A 7N0,Edmonton,2025-07-01,Central,primary_care
+HV0000580,Valerie,Deleon,1974-10-27,F,T2A 3M0,Calgary,2024-09-18,Edmonton,emergency
+HV0000581,Olivia,Brown,1998-06-28,F,,Calgary,2023-08-01,Central,specialist
+HV0000582,Matthew,Washington,1950-05-01,M,T5K 2G2,Edmonton,2022-06-18,Edmonton,specialist
+HV0000583,Peter,Stewart,1989-05-05,M,T4P 8J3,Red Deer,2024-11-14,Edmonton,specialist
+HV0000584,Stephanie,Manning,1944-07-15,F,T6L 1L9,Edmonton,2022-12-30,Central,specialist
+HV0000585,Lauren,Shaw,1980-09-03,F,T2A 2N7,cgy,2024-01-03,Edmonton,emergency
+HV0000586,Jessca,Oliver,1973-11-22,F,T2B 7E3,Calgary,2022-02-08,Central,emergency
+HV0000587,Nathaniel,Hancock,1959-11-18,M,T2E 3G5,Calgary,2024-08-20,Calgary,primary_care
+HV0000588,Patty,Orr,1969-03-22,F,T5A 2E1,Edmonton,2025-10-05,South,emergency
+HV0000589,Katherine,Mcguire,1938-07-26,F,T6H 7R2,Edmonton,2024-05-22,Edmonton,emergency
+HV0000590,Victoria,Smith,1935-03-26,F,T3H 9V2,Calgary,2023-05-25,South,primary_care
+HV0000591,Linda,Leonard,1999-09-05,F,T9J 9V3,Fort McMurray,2025-11-22,Calgary,mental_health
+HV0000592,Kaherine,Mcguire,1938-07-26,F,T2P 3W4,Calgary,2024-08-05,Central,primary_care
+HV0000593,Judith,Gonzalez,1959-11-03,F,T4R 4J2,Red Deer,2022-12-10,Edmonton,emergency
+HV0000594,Gerald,Oneill,1957-10-28,M,T2W 9Z0,Calgary,2024-10-03,North,emergency
+HV0000595,Phillip,Ryan,1976-08-26,M,T2W 1G0,Calgary,2022-04-09,Central,emergency
+HV0000596,Judith,Jacobs,1960-09-20,F,T9H 1E8,Fort McMurray,2024-09-14,Edmonton,primary_care
+HV0000597,Kathy,Munoz,1940-03-31,F,T6H 0B9,Edmonton,2025-07-03,North,mental_health
+HV0000598,Anthony,Wright,1957-12-16,M,T6E 4T0,EDMONTON,2023-12-23,Central,emergency
+HV0000599,Elizabeth,Lee,2005-01-19,F,T2T 4E5,Calgary,2025-11-13,Central,specialist
+HV0000600,Olivia,Alvarado,1967-04-07,F,T5H 7N3,Edmonton,2024-12-25,North,mental_health
+HV0000601,Pamela,Perry,1980-08-22,F,T2J 5W1,Calgary,2023-04-15,South,specialist
+HV0000602,Andrew,Decker,1967-02-20,M,T2T 0H4,Calgary,2024-10-05,South,mental_health
+HV0000603,Ronald,Cortez,1984-03-27,M,T1H 0R9,Lethbridge,2023-09-27,North,emergency
+HV0000604,Deivn,Morton,1992-07-01,M,T2B 0G2,Calgary,2022-07-01,North,specialist
+HV0000605,Eric,Nolan,1981-04-17,M,T3E 6T3,Calgary,2022-08-06,Edmonton,primary_care
+HV0000606,Charles,Lynch,1955-03-29,M,T4P 8P1,Red Deer,2022-03-12,South,mental_health
+HV0000607,Kerry,Smith,1960-02-05,F,T3A 3P1,Calgary,2022-02-27,Edmonton,specialist
+HV0000608,Angel,Perez,1957-05-21,M,T3E 6Z2,Calgary,2023-04-18,Edmonton,specialist
+HV0000609,Susan,Mathis,1985-08-05,F,T8N 8N6,St. Albert,2024-02-05,South,emergency
+HV0000610,Eric,Ortiz,1968-12-22,M,T3A 9K2,Calgary,2022-06-30,Calgary,specialist
+HV0000611,Jeffrey,Owens,1954-05-07,M,T6L 1M3,Edmonton,2022-05-31,Central,emergency
+HV0000612,Gabrielle,Hawkins,1969-12-10,F,T5A 9R7,edmonton ab,2022-12-31,South,mental_health
+HV0000613,Patricia,Contreras,1989-11-05,F,T6W 1S7,edmonton ab,2025-10-10,Central,emergency
+HV0000614,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2024-04-15,Edmonton,emergency
+HV0000615,Stephanie,Manning,1944-07-15,F,T6L 1L9,Edmonton,2022-07-30,North,primary_care
+HV0000616,Patrick,Cruz,1943-04-02,M,T8N 1B7,St. Albert,2023-08-27,Calgary,emergency
+HV0000617,Steven,Chapman,1963-11-05,M,T5A 7E5,EDMONTON,2023-12-06,Central,specialist
+HV0000618,Russell,Novak-House,1951-09-10,M,T4P 3E2,reddeer,2023-07-31,South,emergency
+HV0000619,Paatrick,Flores,1995-08-09,,T4B 3W4,Airdrie,2024-11-07,South,specialist
+HV0000620,Misty,Bray,1960-11-27,F,T2E 3A9,Calgary,2025-02-28,North,emergency
+HV0000621,Michael,Nelson,1996-09-26,M,T3H 7P2,CALGARY,2024-12-17,North,emergency
+HV0000622,Allen,Rosales,2000-07-24,M,T9J 1B5,Fort McMurray,2024-04-19,South,specialist
+HV0000623,Penelope,Dominguez,1936-07-07,F,T3E 1M4,Calgary,2023-10-14,Edmonton,specialist
+HV0000624,Gregory,Weiss,1944-01-15,M,T6E 2X4,Edmonton,2024-07-01,Central,primary_care
+HV0000625,Fred,Keith,1980-04-11,M,T3H 7P5,Calgary,2025-02-27,North,primary_care
+HV0000626,Jonny,White,1960-09-04,M,T2T 3J9,cgy,2025-02-02,Calgary,specialist
+HV0000627,Taz,Allen,1957-04-03,M,T2P 5M9,Calgary,2022-08-29,North,primary_care
+HV0000628,Ken,Kennedy,1946-03-09,M,T1B 7W2,Medicine Hat,2025-10-07,Calgary,primary_care
+HV0000629,Matthew,Smith,2003-05-03,M,T5T 7J5,edm,2023-10-07,Calgary,specialist
+HV0000630,Mark,Garcia,2002-03-10,M,T6L 8X4,Edmonton,2024-10-14,North,emergency
+HV0000631,Lindsey,Walker,1967-03-09,F,T5H 2Z1,Edmonton,2022-06-03,Calgary,specialist
+HV0000632,Thomas,Ramos,1990-02-28,M,T2A 1R5,Calgary,2025-07-19,Edmonton,specialist
+HV0000633,James,Walton,1955-11-10,M,T3H 8S4,Calgary,2024-01-31,North,mental_health
+HV0000634,Richard,Abbott,1970-12-24,M,T2A 6L7,Calgary,2024-08-14,Edmonton,emergency
+HV0000635,Joshua,Baker,2003-11-07,M,T9K 8A9,Fort McMurray,2023-09-26,South,primary_care
+HV0000636,Curtis,Smith,1941-02-26,M,T6H 5L3,Edmonton,2025-12-29,South,emergency
+HV0000637,Judith,Smith,1945-12-16,F,T8N 3Z0,St. Albert,2023-03-11,Central,specialist
+HV0000638,Daniel,Jones,1983-06-05,M,T8A 5Z2,Sherwood Park,2022-02-20,Edmonton,mental_health
+HV0000639,Stefanie,Sanchez,1954-03-13,F,T6E 2E9,Edmonton,2024-12-08,North,primary_care
+HV0000640,Kenneth,Kennedy,1946-03-09,M,T1B 7W2,Medicine Hat,2023-07-30,Edmonton,emergency
+HV0000641,Marfin,Rodriguez,1982-03-09,M,T2E 6G1,Calgary,2022-12-04,Central,mental_health
+HV0000642,Paddy,Lopez,1979-12-01,M,T1C 8G6,Medicine Hat,2023-11-20,North,emergency
+HV0000643,Devin,Morton,1992-07-01,M,T2B 0G2,Calgary,2023-11-22,North,specialist
+HV0000644,Stephen,Russell,2004-04-22,M,T1C 8E9,med hat,2023-01-02,Calgary,mental_health
+HV0000645,Paul,Herring,1967-04-10,M,T2E 1L6,Calgary,2025-08-21,North,primary_care
+HV0000646,Joseph,Poole,2005-09-29,M,,edm,2023-07-18,North,specialist
+HV0000647,Rebecca,Collins,1995-12-20,F,T3H 8H4,Calgary,2022-06-04,North,specialist
+HV0000648,Nichollas,Haynes,1986-09-04,M,T6L 5P3,Edmonton,2024-12-01,North,primary_care
+HV0000649,Allison,Bishop,1988-06-12,F,T0J 8W8,Drumheller,2023-07-25,Calgary,primary_care
+HV0000650,Mark,Baker,1942-06-02,M,T6H 9E8,Edmonton,2024-04-25,Calgary,specialist
+HV0000651,Dorothy,Graham,1948-11-27,F,T9K 5T0,Fort McMurray,2025-11-01,Central,mental_health
+HV0000652,Joshua,Dudley,1958-10-30,M,T5H 1X3,Edmonton,2024-09-28,South,specialist
+HV0000653,Linda,Dodson,1990-06-19,F,T5T 7P6,Edmonton,2023-07-12,Central,primary_care
+HV0000654,Kerry,Smith,1906-02-05,F,T3A 3P1,Calgary,2022-04-05,Edmonton,mental_health
+HV0000655,Paul,Jones,1967-06-16,M,T3E 8J9,Calgary,2023-09-11,Calgary,primary_care
+HV0000656,Joseph,Powell,1944-05-24,M,T8A 1X1,Sherwood Park,2023-03-05,North,specialist
+HV0000657,Gerald,Oneill,1957-10-28,M,T3E 8N0,Calgary,2022-10-22,Central,mental_health
+HV0000658,Raymond,Hoffman,1940-11-11,M,T2A 2G9,Calgary,2022-07-09,Edmonton,primary_care
+HV0000659,Juan,Terry,2000-06-01,M,,edm,2025-08-10,Calgary,specialist
+HV0000660,Joseph,Henderson,1985-12-02,M,T8A 2Z0,Sherwood Park,2025-07-04,North,mental_health
+HV0000661,Daniel,Murphy,2002-07-02,M,T3A 2Z8,Calgary,2023-12-08,North,specialist
+HV0000662,George,Cardenas,1995-10-19,M,T5A 0V2,Edmonton,2022-05-23,Central,specialist
+HV0000663,Samantha,Ibarra,1955-08-09,F,T2P 3E0,Calgary,2024-10-26,Central,mental_health
+HV0000664,Victoria,Smith,1935-03-26,F,T3H 9V2,Calgary,2022-11-26,Edmonton,specialist
+HV0000665,Jeffrey,Owens,1954-05-07,M,T6L 1M3,Edmonton,2024-09-23,Central,primary_care
+HV0000666,Jay,Bernard-Cowan,1939-01-29,M,T1B 3Y6,Medicine Hat,2024-09-20,Calgary,specialist
+HV0000667,Linda,Dodson,1990-06-19,F,T8A 0H8,Sherwood Park,2024-07-16,South,specialist
+HV0000668,Pamela,Bentley-Byrd,1942-11-11,F,T7V 1M6,HINTON,2022-02-03,Calgary,specialist
+HV0000669,Lindsey,Walker,1967-03-09,F,T5H 2Z1,EDMONTON,2022-03-20,Calgary,mental_health
+HV0000670,Freeman,Katherine,1997-06-27,F,T2A 1R4,Calgary,2025-05-07,Edmonton,primary_care
+HV0000671,Mark,Garcia,2002-03-10,M,T6L 8X4,Edmonton,2023-06-03,Central,primary_care
+HV0000672,Raymond,Jones,1985-03-16,M,T5K 5C3,Edmonton,2023-01-14,Central,mental_health
+HV0000673,Cynthia,Mahoney,1966-03-14,F,T0J 8G3,Drumheller,2022-07-15,Calgary,primary_care
+HV0000674,Timothy,Ryan,1953-05-04,M,T2W 2G6,Calgary,2025-05-07,Edmonton,mental_health
+HV0000675,Christina,Sanos,1936-01-12,F,T3E 4N1,Calgary,2024-05-27,North,mental_health
+HV0000676,Judith,Smith,1945-12-16,F,T8N 3Z0,St. Albert,2022-11-15,Central,specialist
+HV0000677,Jacob,Clark,1951-06-04,M,T2W 6Z2,Calgary,2022-04-17,Edmonton,emergency
+HV0000678,Gregory,Santos,1977-04-25,M,T5H 4K5,edmonton ab,2025-07-13,Central,primary_care
+HV0000679,Kimberly,Cooke,1947-05-22,F,T5T 7H1,Edmonton,2025-04-03,Calgary,mental_health
+HV0000680,Katherine,Doyle,1990-06-28,F,T2J 1B3,calgary ab,2024-05-10,North,primary_care
+HV0000681,Ryan,Bryant,1935-11-13,M,T5K 5P7,Edmonton,2022-11-18,Edmonton,emergency
+HV0000682,Donald,Smith,1966-05-17,M,T0A 9G7,Lac La Biche,2024-06-29,Edmonton,primary_care
+HV0000683,Jess,Chavez,1942-03-16,F,T4B 5V8,Airdrie,2022-12-02,Central,primary_care
+HV0000684,Moore,Richard,1946-11-14,M,T8H 3V6,Sherwood Park,2025-06-17,Calgary,mental_health
+HV0000685,Laura,Harrison,1981-09-30,F,T4P 8X0,Red Deer,2025-09-13,Edmonton,mental_health
+HV0000686,Daniel,Fisher,1991-06-23,M,T4B 1J8,AIRDRIE,2022-12-28,North,mental_health
+HV0000687,Tyler,Rogers,1943-10-30,M,T9H 3J3,Fort McMurray,2023-05-26,South,mental_health
+HV0000688,Victoria,Fletcher,1959-04-06,F,T2J 0L0,Calgary,2025-04-17,Central,specialist
+HV0000689,Mark,Garcia,2002-03-10,M,,Edmonton,2022-08-18,Edmonton,mental_health
+HV0000690,Devin,Morton,1992-07-01,M,T2B 0G2,Calgary,2025-05-10,North,primary_care
+HV0000691,Angel,Perez,1957-05-21,M,T3E 6Z2,Calgary,2025-10-30,Edmonton,mental_health
+HV0000692,Brandon,Henderson,2000-05-31,M,T3A 6L8,Calgary,2024-07-14,North,mental_health
+HV0000693,Linda,Leonard,1999-09-05,F,,Fort McMurray,2022-01-05,Calgary,specialist
+HV0000694,Logan,Archer,1958-06-15,M,T4C 1X3,COCHRANE,2023-03-07,Edmonton,specialist
+HV0000695,Pauul,Herring,1967-04-10,M,T2E 1L6,Calgary,2025-08-26,Calgary,mental_health
+HV0000696,Todd,Taylor-Wilson,1984-08-21,M,T6L 4G3,Edmonton,2022-08-13,Edmonton,mental_health
+HV0000697,Monique,Adams,1962-04-07,F,T9M 1K8,Cold Lake,2022-07-21,Central,mental_health
+HV0000698,Joshua,Duley,1958-10-30,M,T6E 7N1,Edmonton,2024-04-19,Edmonton,emergency
+HV0000699,Paul,Jonse,1967-06-16,M,T3E 8J9,Calgary,2023-01-25,Calgary,emergency
+HV0000700,Katherine,Freeman,1997-06-27,F,T2A 1R4,Calgary,2025-05-25,South,specialist
+HV0000701,Steven,Chapman,1963-11-05,M,T5A 7E5,Edmonton,2022-09-29,Edmonton,primary_care
+HV0000702,Bethany,Fisher,1993-08-22,F,T8A 0E5,Sherwood Park,2022-06-20,Central,emergency
+HV0000703,Ronald,Miller,1985-02-05,M,T5H 9P7,edmonton ab,2024-10-23,North,mental_health
+HV0000704,Jeffrey,Fowler,1947-07-09,M,T5H 9S0,Edmonton,2025-09-07,North,mental_health
+HV0000705,Amanda,Rodriguez,2006-03-19,F,T9A 6E3,Wetaskiwin,2022-02-10,North,mental_health
+HV0000706,Joshua,Solis,1970-12-15,M,T2E 1S9,Calgary,2022-07-24,Calgary,emergency
+HV0000707,Ball,Lisa,1979-09-20,F,T3A 0E6,Calgary,2022-01-24,Edmonton,emergency
+HV0000708,Viccky,Wilson,1954-12-04,F,T3E 6V8,Calgary,2023-07-11,Calgary,emergency
+HV0000709,Sarah,Parsons,,F,T3A 2B4,Calgary,2025-05-12,North,emergency
+HV0000710,Emily,Cortez,1985-11-29,F,T3H 3Y1,Calgary,2025-05-09,Edmonton,emergency
+HV0000711,Donald,Smith,1966-05-17,M,T2T 2C1,Calgary,2023-01-05,Central,specialist
+HV0000712,Cheryl,Murphy,1999-08-31,F,T2P 1A5,Calgary,2024-07-03,Edmonton,primary_care
+HV0000713,Mark,Baker,1942-02-06,M,T6H 9E8,Edmonton,2023-05-18,Edmonton,primary_care
+HV0000714,Kimberly,Crosby,1944-04-29,F,T7S 7B2,Whitecourt,2022-01-25,South,specialist
+HV0000715,Elizabeth,Brown,1938-11-21,F,T1S 7A0,OKOTOKS,2022-09-28,Central,mental_health
+HV0000716,Amanda,Walker,1960-10-02,F,T6L 7Y8,Edmonton,2023-02-17,North,specialist
+HV0000717,Tyler,Miller,1950-04-19,M,T4P 2K0,Red Deer,2022-03-23,Calgary,mental_health
+HV0000718,Jackson,Jones,1941-07-04,M,T1R 9E5,Brooks,2022-07-16,Edmonton,primary_care
+HV0000719,Donald,Smith,1966-05-17,M,,Lac La Biche,2025-02-26,South,primary_care
+HV0000720,Timothy,Shaffer,1954-01-01,M,T1K 3M6,Lethbridge,2023-10-16,South,primary_care
+HV0000721,Samuel,Fowler,1967-10-28,M,T4C 4V4,Cochrane,2024-03-28,Calgary,specialist
+HV0000722,Brittany,Martinez,1971-07-11,F,T6E 5E8,Edmonton,2022-06-26,South,primary_care
+HV0000723,Sarah,Parsons,1942-07-13,F,T3A 2B4,Calgary,2025-03-04,South,specialist
+HV0000724,Regecca,Flynn,1943-01-04,F,T2W 7W5,Calgary,2022-04-09,Central,mental_health
+HV0000725,Mandy,Walker,1960-10-02,F,T6L 7Y8,Edmonton,2024-01-10,North,specialist
+HV0000726,Tsz,Allen,1975-04-03,M,T2P 5M9,Calgary,2023-11-28,Central,specialist
+HV0000727,Samantha,Ibarra,1955-08-09,F,T2P 3E0,Calgary,2025-04-23,South,emergency
+HV0000728,Pham,Pam,1968-05-11,F,T5A 6M3,Edmonton,2023-07-17,Edmonton,emergency
+HV0000729,Lee,Jackson,1970-11-08,M,T5A 1S3,Edmonton,2024-03-08,Calgary,specialist
+HV0000730,Anthony,Smith,1981-05-14,M,T5K 1T2,Edmonton,2024-07-11,Calgary,emergency
+HV0000731,Jonathan,Rivas,1990-07-16,M,T8A 7N5,Sherwood Park,2022-06-19,Central,mental_health
+HV0000732,Lauren,Daniels,1954-04-20,F,T2P 7Z7,Calgary,2023-12-04,South,emergency
+HV0000733,Pamela,Miller,1959-07-31,F,T6L 1A3,Edmonton,2024-02-22,Central,primary_care
+HV0000734,Pamdla,James,1984-10-18,F,T3H 9R8,cgy,2022-12-11,South,emergency
+HV0000735,Taylor,Heath,2001-04-12,M,T1G 6W5,Taber,2024-08-13,Central,primary_care
+HV0000736,Mark,Baker,1942-06-02,M,T6H 9E8,Edmonton,2022-03-09,Edmonton,specialist
+HV0000737,Gabrielle,Hawkins,1969-12-10,F,T5A 9R7,Edmonton,2025-02-03,North,emergency
+HV0000738,Ally,Smith,1961-02-02,F,T6H 6G5,Edmonton,2025-05-01,Calgary,specialist
+HV0000739,Allison,Marshall,1988-06-12,F,T0J 8W8,Drumheller,2025-11-12,Calgary,specialist
+HV0000740,Timothy,Shaffer,1954-01-01,M,T1K 3M6,LETHBRIDGE,2025-09-08,Central,specialist
+HV0000741,Kelly,Campbell,1979-04-09,F,T6W 7S7,Edmonton,2024-10-20,South,primary_care
+HV0000742,Joe,Henderson,1985-12-02,M,T8A 2Z0,Sherwood Park,2024-03-21,Edmonton,primary_care
+HV0000743,Anna,Walker,1937-08-23,F,T9V 2N6,Lloydminster,2023-04-14,South,primary_care
+HV0000744,Allen,Rosales,2000-07-24,M,T9J 1B5,Fort McMurray,2023-12-13,Edmonton,mental_health
+HV0000745,Richard,Moore,1946-11-14,M,T8H 3V6,Sherwood Park,2024-09-26,Calgary,emergency
+HV0000746,Jonathan,Mckay,1939-02-16,M,T2T 5S2,CALGARY,2022-02-18,Calgary,primary_care
+HV0000747,Donald,Allen,1957-04-03,M,T2P 5M9,Calgary,2022-04-05,Calgary,mental_health
+HV0000748,Steve,Pena,1964-04-04,M,T5A 9Y8,Edmonton,2024-01-15,South,specialist
+HV0000749,Ronald,Miller,1985-02-05,M,T5H 9P7,Edmonton,2025-08-09,North,mental_health
+HV0000750,Guy,Molina,1965-11-06,M,T1S 2H3,Okotoks,2023-09-16,North,specialist
+HV0000751,Nicholas,Obrien,1950-08-07,M,T4A 1T1,AIRDRIE,2023-10-25,North,specialist
+HV0000752,Brandon,Henderson,1939-10-26,M,T2B 5Z9,Calgary,2024-12-01,North,primary_care
+HV0000753,Olivia,Brown,1998-06-28,F,T2E 8C8,CALGARY,2022-06-17,Central,specialist
+HV0000754,Katherine,Salas,1977-07-27,F,T6W 2T8,Edmonton,2024-02-01,Calgary,primary_care
+HV0000755,Zachary,Galvan,1976-03-25,M,T5A 6J2,Edmonton,2025-01-11,North,emergency
+HV0000756,Shaffer,Timotyh,1954-01-01,M,T1K 3M6,Lethbridge,2025-11-14,Central,specialist
+HV0000757,Madeline,Fernandez,1939-10-29,F,T3A 3P9,Calgary,2023-11-21,Central,emergency
+HV0000758,Lindsey,Walker,1967-03-09,F,T5H 2Z1,Edmonton,2022-04-25,Calgary,emergency
+HV0000759,Donald,Allen,1957-04-03,M,T2P 5M9,Calgary,2025-10-28,Edmonton,primary_care
+HV0000760,Ryan,Bryant,1935-11-13,M,T5K 5P7,Edmonton,2022-05-06,South,mental_health
+HV0000761,Raymond,Jefferson,1967-10-25,M,T2A 0W2,Calgary,2023-05-16,Edmonton,emergency
+HV0000762,King,Henry,2003-08-04,M,T1V 6K3,High River,2024-08-02,Central,emergency
+HV0000763,Becky,Collins,1995-12-20,F,T3H 8H4,Calgary,2022-08-19,Calgary,emergency
+HV0000764,Rebecca,Flynn,1943-01-04,F,T2W 7W5,Calgary,2022-04-13,Edmonton,primary_care
+HV0000765,Kyle,Martinez,2002-10-11,M,T6H 3S8,Edmonton,2022-07-16,Central,mental_health
+HV0000766,Patrick,Lopez,,M,T1C 8G6,Medicine Hat,2023-03-04,North,emergency
+HV0000767,Dan,Murphy,2002-07-02,M,T3A 2Z8,Calgary,2024-08-27,South,specialist
+HV0000768,Patricia,Perez,1972-10-26,F,T2A 8B5,Calgary,2024-09-10,Central,specialist
+HV0000769,Peter,Stewart,1998-05-05,M,T4P 8J3,Red Deer,2024-06-28,Calgary,primary_care
+HV0000770,William,Farrell,1970-04-03,M,T1J 9N8,Lethbridge,2024-05-01,Calgary,primary_care
+HV0000771,Brian,Coleman,1936-10-08,M,T6L 1X4,Edmonton,2025-01-11,South,emergency
+HV0000772,Brittany,Martinez,1971-07-11,F,T6E 5E8,Edmonton,2023-05-21,Edmonton,primary_care
+HV0000773,Judith,Hill,1972-02-14,F,T4R 0E9,Red Deer,2023-08-15,Central,mental_health
+HV0000774,Daniel,Jones,1940-11-29,M,T6L 4L9,Edmonton,2024-07-17,Calgary,emergency
+HV0000775,Brandon,Henderson,2000-05-31,M,T2A 3B5,calgary ab,2024-04-04,Calgary,emergency
+HV0000776,Judith,Scott,1972-08-11,F,T8A 8A6,Sherwood Park,2023-04-04,Edmonton,emergency
+HV0000777,Peter,Stewart,1989-05-05,M,T4P 8J3,Red Deer,2023-12-06,Central,emergency
+HV0000778,Charles,Lynch,1955-03-29,M,T4P 8P1,Red Deer,2024-02-25,Central,emergency
+HV0000779,Lauren,Shaw,1980-09-03,F,T2A 2N7,CALGARY,2024-07-29,Central,primary_care
+HV0000780,Allison,Douglas,2000-07-20,F,T2A 5W3,calgary ab,2023-10-31,Calgary,mental_health
+HV0000781,John,Graham,1942-03-05,M,,Edmonton,2022-06-04,South,primary_care
+HV0000782,Linda,Leonard,1999-09-05,F,T9J 9V3,Fort McMurray,2025-05-17,South,emergency
+HV0000783,Lindsey,Walker,1967-03-09,F,T5H 2Z1,Edmonton,2024-12-26,Edmonton,primary_care
+HV0000784,Gregory,Weiss,1944-01-15,M,T6H 5H7,Edmonton,2022-06-27,Central,primary_care
+HV0000785,Jonathan,White,1960-09-04,M,,Calgary,2025-08-17,Edmonton,specialist
+HV0000786,Andrea,Hodges,2000-06-15,F,T2W 5L5,Calgary,2024-10-14,Calgary,mental_health
+HV0000787,Kristopher,Harvey,1992-03-26,M,T2T 7E2,calgary ab,2024-10-08,Edmonton,specialist
+HV0000788,Pamela,Pham,1968-05-11,F,,Edmonton,2025-09-25,North,specialist
+HV0000789,James,Mayo,1958-04-03,M,,ST. ALBERT,2025-04-09,Edmonton,primary_care
+HV0000790,Judith,Robbins,1960-09-20,F,T9H 1E8,Fort McMurray,2024-05-06,Central,primary_care
+HV0000791,Dylan,Hall,1971-12-28,M,T8W 3L2,Grande Prairie,2025-01-24,Calgary,mental_health
+HV0000792,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2025-09-06,Calgary,emergency
+HV0000793,Connor,Davis,2005-12-30,M,T2A 4V2,Calgary,2022-12-01,Central,primary_care
+HV0000794,Marge,Perry,1987-07-14,F,T4B 0Y9,Airdrie,2023-10-31,Central,mental_health
+HV0000795,Kit,Spears,,M,T3E 2N4,cgy,2023-12-03,South,emergency
+HV0000796,Allison,Douglas,2000-07-20,F,T2J 3P4,Calgary,2025-10-11,North,specialist
+HV0000797,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2022-12-21,North,specialist
+HV0000798,Judith,Hill,1975-06-03,F,T2W 6H9,Calgary,2023-10-05,South,specialist
+HV0000799,Todd,Wilson,1984-08-21,M,T6L 4G3,Edmonton,2023-06-11,Edmonton,primary_care
+HV0000800,Troy,Barnes,1964-09-06,M,T5T 1M9,edm,2025-07-09,Central,primary_care
+HV0000801,Michael,Nelson,1996-09-26,M,T3H 7P2,Calgary,2023-12-06,North,mental_health
+HV0000802,William,Jones,1993-09-30,M,T5T 3M7,edm,2023-09-12,Edmonton,emergency
+HV0000803,Michael,Nelson,1996-09-26,M,T3H 7P2,Calgary,2023-10-09,North,emergency
+HV0000804,Lauren,Shaw,1980-09-03,F,T2A 2N7,Calgary,2025-02-07,North,primary_care
+HV0000805,Lisa,Adkins,1983-07-31,F,T4B 9N7,AIRDRIE,2022-05-28,Edmonton,specialist
+HV0000806,Summer,Silva,2002-01-03,F,T5A 7N0,Edmonton,2023-05-01,Central,specialist
+HV0000807,Samantha,Sanchez,1964-01-07,F,T5T 6X4,Edmonton,2023-10-25,South,emergency
+HV0000808,Greg,Weiss,1944-01-15,M,T6E 2X4,Edmonton,2023-05-01,Central,primary_care
+HV0000809,Laura,Harrison,1981-09-30,F,T4P 8X0,Red Deer,2024-10-30,North,mental_health
+HV0000810,Raymond,Rasmussen,1948-06-18,M,T1W 8S3,Canmore,2023-01-31,North,emergency
+HV0000811,Pamela,Pham,1968-05-11,F,T5A 6M3,Edmonton,2023-08-05,Calgary,specialist
+HV0000812,Katie,Salas,1977-07-27,F,T6W 2T8,EDMONTON,2022-08-26,Edmonton,specialist
+HV0000813,Kenneth,Kennedy,1946-03-09,M,T1B 7W2,med hat,2024-12-02,Edmonton,mental_health
+HV0000814,Thomas,Zavala,2004-04-24,M,T1A 8P0,Medicine Hat,2025-12-04,South,primary_care
+HV0000815,Ann,Williams,1942-03-20,F,T8H 9L0,Sherwood Park,2024-01-07,Calgary,specialist
+HV0000816,Matthew,Green,2000-01-11,M,T8A 9W2,Sherwood Park,2022-04-15,Central,emergency
+HV0000817,Charles,Lynch,1955-03-29,M,T4P 8P1,Red Deer,2022-05-22,North,mental_health
+HV0000818,James,Elliott,1949-11-09,M,T6E 3G2,Edmonton,2025-07-16,Edmonton,specialist
+HV0000819,Joseph,Poole,2005-09-29,M,T6H 7J0,Edmonton,2022-05-13,Central,specialist
+HV0000820,William,Paton,,M,T2J 8Z4,Calgary,2022-05-25,North,emergency
+HV0000821,Kimberly,Young,1998-03-29,F,T4P 7P8,Red Deer,2023-11-02,Calgary,emergency
+HV0000822,Patrick,Hall,1982-01-06,M,T2T 4R6,Calgary,2022-05-31,Calgary,mental_health
+HV0000823,Chad,Murray,1960-06-06,M,T3H 7V2,CALGARY,2025-03-02,Central,primary_care
+HV0000824,Brandi,Walls,1949-07-16,F,T9H 4B7,ft. mcmurray,2025-02-21,Edmonton,mental_health
+HV0000825,Judith,Gonzalez,1995-11-03,F,T4R 4J2,Red Deer,2023-08-02,North,mental_health
+HV0000826,Joshua,Solis,1970-12-15,M,,Edmonton,2025-06-15,Central,emergency
+HV0000827,Katherine,Clark,1952-03-18,F,T1R 9Y4,Brooks,2022-07-22,Edmonton,specialist
+HV0000828,Kimberly,Young,1998-03-29,F,T4P 7P8,Red Deer,2024-05-14,Calgary,emergency
+HV0000829,Brittany,Mrtinez,1971-07-11,F,T6E 5E8,EDMONTON,2022-04-04,North,specialist
+HV0000830,Robert,Blair,1951-09-03,M,T5T 6E9,Edmonton,2024-06-30,Calgary,primary_care
+HV0000831,Charles,Stevens,1954-05-10,M,T9V 8M8,Lloydminster,2024-05-22,Calgary,mental_health
+HV0000832,Jessica,Lewis,2005-05-15,F,T5T 5Y7,Edmonton,2024-05-22,Calgary,primary_care
+HV0000833,Patricia,Contreras,1989-11-05,F,T6H 0W9,Edmonton,2023-05-28,South,specialist
+HV0000834,Susan,Harris,1967-06-19,F,T4A 6Y6,Airdrie,2024-11-06,South,primary_care
+HV0000835,Allison,Blair,1976-03-31,F,,Airdrie,2022-07-09,Calgary,mental_health
+HV0000836,Jessica,Smith,1942-01-24,F,T5H 8G2,Edmonton,2023-10-01,North,mental_health
+HV0000837,Brian,Waller,1997-11-16,,T5H 9E8,Edmonton,2023-07-04,Calgary,primary_care
+HV0000838,Alexis,Ferguson,1938-03-20,F,T2T 6C6,Calgary,2025-09-19,Calgary,specialist
+HV0000839,Jonathan,White,1960-09-04,M,T2T 3J9,Calgary,2024-10-30,Edmonton,emergency
+HV0000840,Jacob,Davis,1941-10-06,M,T4A 0X0,Airdrie,2025-03-11,Central,primary_care
+HV0000841,Sarah,Parsons,1942-07-13,F,,Calgary,2023-10-20,Calgary,specialist
+HV0000842,Robert,Roman,1951-09-03,M,T5T 6E9,Edmonton,2025-09-10,Edmonton,specialist
+HV0000843,Jennifer,Brown,1935-02-07,F,T6L 0J8,Edmonton,2025-11-23,South,mental_health
+HV0000844,Allison,Smiht,1961-02-02,F,T6H 6G5,Edmonton,2025-01-25,North,primary_care
+HV0000845,Barbara,Freeman,1960-02-26,F,T5A 2N0,Edmonton,2022-03-21,North,mental_health
+HV0000846,Todd,Taylor-Wilson,1984-08-21,M,T6L 4G3,Edmonton,2023-03-23,Edmonton,specialist
+HV0000847,Andrew,Hernandez,1961-07-03,M,T9M 2P4,Cold Lake,2024-07-21,Edmonton,primary_care
+HV0000848,Allison,Hunter,2002-05-03,F,T9A 4R1,Wetaskiwin,2023-05-01,Central,mental_health
+HV0000849,Mtthew,Rivera,1992-05-08,M,T5K 8Z5,Edmonton,2023-07-01,North,mental_health
+HV0000850,Joseph,Lopez,1972-01-18,M,T6W 0G8,Edmonton,2022-06-10,South,specialist
+HV0000851,Rebecca,Flynn,1943-01-04,F,T2W 7W5,CALGARY,2024-06-16,North,primary_care
+HV0000852,Dorothy,Graham,1948-11-27,F,T9K 5T0,Fort McMurray,2024-02-28,Central,mental_health
+HV0000853,Katherine,Clark,1952-03-18,F,T1R 9Y4,Brooks,2022-11-27,Central,emergency
+HV0000854,Samantha,Sanchez,1964-01-07,F,T5T 6X4,Edmonton,2022-08-29,Central,mental_health
+HV0000855,Margaret,Pery,1987-07-14,,T4B 0Y9,Airdrie,2024-10-17,South,emergency
+HV0000856,Gerald,Beard,1970-10-02,M,T1A 2V8,Medicine Hat,2024-01-20,Central,primary_care
+HV0000857,Amanda,Morgan,1960-10-02,F,T6L 7Y8,Edmonton,2022-12-15,Calgary,primary_care
+HV0000858,William,Lambert,1946-09-15,M,T2T 0A2,Calgary,2025-08-09,North,mental_health
+HV0000859,Anthony,Smith,1981-05-14,M,T5K 1T2,EDMONTON,2022-06-18,Calgary,emergency
+HV0000860,Eleanor,Ray,1975-01-05,F,T3H 9K4,Calgary,2023-06-28,South,primary_care
+HV0000861,Amada,Rodriguez,2006-03-19,F,T9A 6E3,Wetaskiwin,2025-08-06,Central,mental_health
+HV0000862,Jessica,Chavez,1942-03-16,F,T4B 5V8,Airdrie,2024-05-14,Edmonton,mental_health
+HV0000863,Summer,Silva,2002-01-03,F,T6E 8C9,Edmonton,2023-07-25,Central,specialist
+HV0000864,Francis,Baker,1963-03-05,M,T5T 7M7,edmonton ab,2022-06-28,Central,emergency
+HV0000865,John,Lewis,1945-11-20,M,T8V 7A5,Grande Prairie,2025-03-30,Edmonton,emergency
+HV0000866,Nathan,Harmon,1979-02-28,M,T2A 1B3,cgy,2023-03-09,Central,specialist
+HV0000867,Matthew,Washington,1950-05-01,M,T5K 2G2,Edmonton,2024-06-10,South,mental_health
+HV0000868,Raymond,Hoffman,1940-11-11,M,T2A 2G9,Calgary,2022-12-18,North,specialist
+HV0000869,Kenneth,Vauhn,1964-03-05,M,T6E 8T2,Edmonton,2025-06-07,Edmonton,emergency
+HV0000870,James,Elliott,1949-11-09,M,,edmonton ab,2023-10-29,Calgary,emergency
+HV0000871,Jonathan,Mckay,1939-02-16,M,T2T 5S2,Calgary,2025-08-05,Calgary,mental_health
+HV0000872,Margaret,Rocha,1975-09-16,F,T2B 3N1,Calgary,2024-05-21,Edmonton,mental_health
+HV0000873,Valerie,Hatris,1947-01-15,F,T5T 1N2,edm,2025-04-07,North,emergency
+HV0000874,Connor,Davis,2005-12-30,M,T2A 4V2,Calgary,2025-06-25,South,primary_care
+HV0000875,Johnny,Sanchez,2005-06-11,M,T1A 2Z6,Medicine Hat,2024-08-23,North,primary_care
+HV0000876,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2024-08-11,Edmonton,primary_care
+HV0000877,Logan,Archer,1985-06-15,M,T5K 6K4,Edmonton,2024-11-14,Central,mental_health
+HV0000878,Christopher,Mcdonald,1967-03-11,M,T2P 5K0,calgary ab,2024-09-25,Central,specialist
+HV0000879,Mark,Perez,1993-11-09,M,T5H 4X6,Edmonton,2024-05-14,South,mental_health
+HV0000880,Jess,Harris,1955-04-06,F,T8N 0C6,St. Albert,2022-02-10,Calgary,primary_care
+HV0000881,William,Jones,1993-09-30,M,T5T 3M7,EDMONTON,2024-08-04,Calgary,primary_care
+HV0000882,Nichole,Rivera,2001-11-22,F,T4V 2J1,Camrose,2025-12-14,South,mental_health
+HV0000883,Jonathan,White,1960-09-04,M,T2T 3J9,Calgary,2024-10-18,Central,specialist
+HV0000884,Nicholas,Haynes,1986-09-04,M,T6L 5P3,Edmonton,2025-07-12,Edmonton,emergency
+HV0000885,Phillip,Ryan,1976-08-26,M,T2W 1G0,Calgary,2024-12-13,Calgary,mental_health
+HV0000886,Annette,Powell,1941-01-22,F,T1K 1Y5,LETHBRIDGE,2023-02-20,Edmonton,primary_care
+HV0000887,Henry,Dixon,1907-12-09,M,T5H 9Y4,Edmonton,2022-02-14,Edmonton,emergency
+HV0000888,Margaret,Lynos,1951-01-05,F,T3H 4H3,CALGARY,2022-10-08,North,emergency
+HV0000889,Bethany,Fisher,1993-08-22,F,T8A 0E5,Sherwood Park,2023-03-01,Edmonton,emergency
+HV0000890,Judy,Brennan,1962-09-20,F,T1P 8J6,STRATHMORE,2024-12-27,Central,mental_health
+HV0000891,Chad,Murray,1960-06-06,M,T2E 9H9,Calgary,2025-03-30,South,emergency
+HV0000892,Taylor,Heath,2001-04-12,M,T1G 6W5,Taber,2023-04-25,Calgary,emergency
+HV0000893,Patrick,Flores,1995-08-09,M,,Airdrie,2025-12-02,Edmonton,specialist
+HV0000894,Alexanda,Gates,1982-11-10,F,T1K 4G4,LETHBRIDGE,2023-06-12,Calgary,primary_care
+HV0000895,Elizabeth,Lee,2005-01-19,F,T2T 4E5,Calgary,2023-06-30,North,emergency
+HV0000896,Gregory,Adams,1948-07-31,M,T6W 3C1,Edmonton,2022-01-10,Central,emergency
+HV0000897,Whitney,Jomes,1936-12-14,F,T9K 3Y1,Fort McMurray,2022-10-09,South,emergency
+HV0000898,Katherine,Freeman,1997-06-27,F,T2A 1R4,Calgary,2025-09-13,South,emergency
+HV0000899,Gerald,Oneill,1957-10-28,M,T3E 8N0,Calgary,2022-08-11,Edmonton,emergency
+HV0000900,Dylan,Hall,1971-12-28,M,T8W 3L2,Grande Prairie,2024-05-29,Central,emergency
+HV0000901,Gregory,Weiss,1944-01-15,M,T6E 2X4,Edmonton,2024-10-18,Edmonton,specialist
+HV0000902,Logan,Aecher,1985-06-15,M,,Cochrane,2023-09-15,South,primary_care
+HV0000903,Susie,Harris,1967-06-19,M,,AIRDRIE,2022-04-19,Central,mental_health
+HV0000904,Linda,Leonard,1999-09-05,F,T9J 9V3,fort mcmurry,2022-08-09,Calgary,mental_health
+HV0000905,Emily,Carney,2004-11-24,F,,Calgary,2025-02-25,South,specialist
+HV0000906,Christine,Nolan,1978-11-30,F,T6W 9H4,Edmonton,2024-09-10,Central,mental_health
+HV0000907,William,Patton,1968-12-11,M,,Calgary,2022-02-17,Edmonton,mental_health
+HV0000908,Amanda,Rodriguez,2006-03-19,F,T9A 6E3,WETASKIWIN,2022-05-23,Central,emergency
+HV0000909,Gregory,Adams,1984-07-31,M,T6W 3C1,Edmonton,2025-03-05,Calgary,emergency
+HV0000910,Samantha,Cohen,1969-11-02,F,T6L 2T2,Edmonton,2024-04-04,South,emergency
+HV0000911,William,Farrell,1970-04-03,M,T1J 9N8,Lethbridge,2022-12-01,Calgary,specialist
+HV0000912,Lisa,Ball,1979-09-20,F,T3A 0E6,Calgary,2023-08-08,North,mental_health
+HV0000913,Susan,Mathis,1985-08-05,F,T8N 8N6,ST. ALBERT,2023-10-15,North,mental_health
+HV0000914,Jacob,Clark,1951-06-04,M,T2W 6Z2,Calgary,2023-12-06,North,mental_health
+HV0000915,Katherine,Tucker,1989-04-25,F,T8V 8J6,Grande Prairie,2023-06-14,South,specialist
+HV0000916,Richard,Moore,1964-11-14,M,T8H 3V6,SHERWOOD PARK,2022-09-02,Edmonton,mental_health
+HV0000917,Jenny,Ross,1960-05-13,F,T5T 4Y3,Edmonton,2023-07-29,Calgary,specialist
+HV0000918,Pat,Rios,1976-09-09,M,T6H 0V5,Edmonton,2023-04-30,Edmonton,emergency
+HV0000919,Jimmy,Walton,1955-11-10,M,T3H 8S4,Calgary,2025-01-25,Calgary,mental_health
+HV0000920,Valerie,Daniel,1936-06-22,F,T5K 4S0,Edmonton,2023-05-19,Edmonton,mental_health
+HV0000921,Lee,Jackson,1970-11-08,M,,Edmonton,2025-04-21,Central,mental_health
+HV0000922,Valerie,Daniel,1936-06-22,F,T5K 4S0,Edmonton,2024-05-31,Calgary,primary_care
+HV0000923,Connor,Davis,2005-12-30,M,T2A 4V2,Calgary,2024-07-15,South,primary_care
+HV0000924,Francis,Baker,1963-03-05,M,T5T 7M7,Edmonton,2022-05-12,South,specialist
+HV0000925,Lisa,Adkins,1983-07-31,F,T4B 9N7,Airdrie,2025-10-04,North,primary_care
+HV0000926,Gerald,Beard,1970-10-02,M,T1A 2V8,Medicine Hat,2022-03-23,South,mental_health
+HV0000927,Christina,Santos,1936-01-12,F,T3E 4N1,Calgary,2022-08-30,Edmonton,specialist
+HV0000928,Randall,Jackson,1953-03-11,M,T8N 2E1,St. Albert,2022-09-02,Central,emergency
+HV0000929,Daniel,Jones,1983-06-05,M,T8A 5Z2,Sherwood Park,2025-03-17,Calgary,primary_care
+HV0000930,Troy,Barnes,1964-09-06,M,T6W 7N9,Edmonton,2024-08-17,Edmonton,mental_health
+HV0000931,Valerie,Hsrris,1947-01-15,F,T5T 1N2,Edmonton,2022-03-19,Edmonton,specialist
+HV0000932,Allison,Herrera,1975-07-08,F,T7X 8X6,Spruce Grove,2024-11-12,North,emergency
+HV0000933,Matthew,Rivera,1992-05-08,M,T2P 4G2,cgy,2022-05-07,Central,specialist
+HV0000934,Alyssa,Rogers,1938-04-16,F,T6W 2P6,Edmonton,2023-02-27,Central,emergency
+HV0000935,Joseph,Lopez,1972-01-18,M,T6W 0G8,Edmonton,2023-11-20,Central,emergency
+HV0000936,Gregory,Adams,1948-07-31,M,T6W 3C1,Edmonton,2024-10-25,South,emergency
+HV0000937,Thomas,Zavala,2004-04-24,M,T1C 8K2,Medicine Hat,2023-10-21,Edmonton,mental_health
+HV0000938,Judith,Hill,1972-02-14,F,T4R 0E9,Red Deer,2024-01-25,South,specialist
+HV0000939,Timothy,Koch,2004-06-21,M,T3H 0L2,Calgary,2024-08-01,North,specialist
+HV0000940,Margaret,Rocha,1975-09-16,F,T2B 3N1,Calgary,2023-11-18,Edmonton,mental_health
+HV0000941,Gerald,Robinson,1943-02-03,M,T4R 2E1,reddeer,2023-10-06,Calgary,emergency
+HV0000942,Tink,Daniels,1954-04-20,F,T2P 7Z7,calgary ab,2023-03-01,North,specialist
+HV0000943,Danielle,Walsh,1980-08-09,F,T1S 2E6,Okotoks,2022-12-01,Central,primary_care
+HV0000944,Eriic,Ortiz,1968-12-22,M,T3A 9K2,Calgary,2025-03-18,Central,specialist
+HV0000945,Jose,Schultz,1984-06-18,M,T2P 1M0,Calgary,2024-03-06,Central,mental_health
+HV0000946,Henry,King-Martinez,2003-08-04,M,T1V 6K3,High River,2022-06-26,South,specialist
+HV0000947,Jennifer,Robinson,1955-08-18,F,T6H 8X0,Edmonton,2023-06-21,North,mental_health
+HV0000948,Henry,Dixon,1970-12-09,M,T5H 9Y4,edm,2023-10-30,Edmonton,specialist
+HV0000949,Monique,Adams,1962-04-07,F,T9M 1K8,Cold Lake,2022-06-22,North,emergency
+HV0000950,Ellie,Espinoza,1946-03-21,F,T5H 3H6,edmonton ab,2023-03-17,North,emergency
+HV0000951,Gregory,Weiss,1944-01-15,M,T6E 2X4,EDMONTON,2024-11-19,Calgary,primary_care
+HV0000952,Steve,Chapman,1963-11-05,M,T5A 7E5,Edmonton,2024-11-19,South,emergency
+HV0000953,James,Walton,1955-11-10,M,T3H 8S4,Calgary,2024-07-10,Edmonton,specialist
+HV0000954,Angela,Ware,1964-03-27,F,T3E 0T3,Calgary,2024-01-26,Central,specialist
+HV0000955,Devin,Morton,1992-07-01,M,T2B 0G2,Calgary,2024-03-29,Edmonton,mental_health
+HV0000956,Phillip,Ryan,1976-08-26,M,T2W 1G0,Calgary,2024-11-02,Calgary,mental_health
+HV0000957,Robert,Evans,1945-07-11,M,T1H 9J6,Lethbridge,2023-04-25,Calgary,primary_care
+HV0000958,Allison,Smith,1961-02-02,F,T6H 6G5,Edmonton,2022-03-12,Calgary,emergency
+HV0000959,Kimberly,Young,1998-03-29,F,T4P 7P8,Red Deer,2022-12-09,Edmonton,specialist
+HV0000960,Danielle,Walsh,1980-08-09,F,T1S 2E6,Okotoks,2023-09-07,Calgary,emergency
+HV0000961,Gerald,Robinson,1943-02-03,M,T4R 2E1,Red Deer,2024-07-20,Calgary,mental_health
+HV0000962,Lee,Jackson,1970-11-08,M,T5A 1S3,Edmonton,2022-03-27,Edmonton,specialist
+HV0000963,Valerie,Figueroa,1950-01-01,F,T6W 1P4,Edmonton,2022-01-12,Central,primary_care
+HV0000964,Brian,Waller,1997-11-16,M,T5H 9E8,Edmonton,2022-11-14,South,mental_health
+HV0000965,Kevin,Kennedy,1996-05-14,M,T4B 8G6,Airdrie,2023-04-14,Central,mental_health
+HV0000966,Paul,Payne,1963-05-19,M,T2T 3K6,Calgary,2022-11-25,Calgary,emergency
+HV0000967,Gabrielle,Hawkins,1969-12-10,F,T6L 6X8,Edmonton,2025-04-07,Edmonton,mental_health
+HV0000968,Juan,Terry,2000-06-01,M,T6W 2Z3,Edmonton,2022-08-02,North,emergency
+HV0000969,Michael,Nelson,1996-09-26,M,T3H 7P2,cgy,2025-04-02,Edmonton,primary_care
+HV0000970,Hill,Lori,1980-12-16,F,,Red Deer,2023-02-01,North,mental_health
+HV0000971,Val,Daniel,1936-06-22,F,T5K 4S0,Edmonton,2023-03-26,Calgary,emergency
+HV0000972,Lauren,Daniels,1954-04-20,F,T2P 7Z7,Calgary,2023-05-25,Central,primary_care
+HV0000973,Cheryl,Murphy,1999-08-31,F,T2P 1A5,Calgary,2022-07-06,South,primary_care
+HV0000974,Katherine,Salas,1977-07-27,F,T6W 2T8,Edmonton,2022-01-13,Calgary,mental_health
+HV0000975,Steven,Wood,1938-12-25,M,T3E 3P6,Calgary,2024-02-12,Calgary,specialist
+HV0000976,Jnae,Ferrell,1984-04-09,F,T3A 1A9,Calgary,2025-03-06,North,specialist
+HV0000977,Nathaniel,Hancock,1959-11-18,M,T2E 3G5,Calgary,2023-10-31,South,specialist
+HV0000978,Ted,Bush,1986-02-15,M,T2E 0M5,Calgary,2022-09-30,Edmonton,mental_health
+HV0000979,Anthony,Wright,1957-12-16,M,T6E 4T0,Edmonton,2022-07-20,South,emergency
+HV0000980,Taylor,Heath,2001-04-12,M,T1G 6W5,Taber,2023-08-14,Edmonton,specialist
+HV0000981,Jonathan,White,1960-09-04,M,T2T 3J9,calgary ab,2024-04-07,Central,mental_health
+HV0000982,James,Elliott,1949-11-09,M,T9K 3S5,fort mcmurry,2024-12-29,Central,primary_care
+HV0000983,Sherri,Edwards,2004-06-30,F,T6L 9L5,Edmonton,2022-12-24,Central,emergency
+HV0000984,Alexandra,Gates,1982-11-10,F,T1K 4G4,Lethbridge,2024-02-17,South,primary_care
+HV0000985,Elizabeth,Brown,1938-11-21,F,T1S 7A0,Okotoks,2024-05-17,Central,emergency
+HV0000986,Kimberly,Cooke,1947-05-22,F,T5T 7H1,Edmonton,2025-07-18,Central,specialist
+HV0000987,Megan,Rubio,1942-01-13,,T2E 2N6,Calgary,2024-11-03,Edmonton,specialist
+HV0000988,Brandon,Hendeeson,2000-05-31,M,T3A 6L8,Calgary,2025-06-06,North,primary_care
+HV0000989,Joshua,Rodriguez,1978-11-02,M,T6W 7H5,Edmonton,2023-07-05,Calgary,emergency
+HV0000990,Mark,Garcia,2002-03-10,M,T6L 8X4,Edmonton,2022-04-22,Edmonton,emergency
+HV0000991,Peter,Morgan-Hensley,1953-01-31,M,T8H 4W6,Sherwood Park,2023-09-09,South,emergency
+HV0000992,Katie,Calrk,1952-03-18,F,T1R 9Y4,Brooks,2025-08-31,Calgary,emergency
+HV0000993,Richard,Moore,1946-11-14,M,T8H 3V6,SHERWOOD PARK,2025-02-26,North,specialist
+HV0000994,Moniqque,Adams,1962-04-07,F,T9M 1K8,Cold Lake,2022-03-07,Central,specialist
+HV0000995,Alyssa,Rogers,1938-04-16,F,T6W 2P6,Edmonton,2023-11-09,Central,primary_care
+HV0000996,Robert,Blair,1951-09-03,M,T5T 6E9,Edmonton,2022-01-30,Edmonton,specialist
+HV0000997,Madeline,Taylor,1939-10-29,F,,Calgary,2023-12-16,South,mental_health
+HV0000998,Kimberly,Crosby,1944-04-29,F,T7S 7B2,Whitecourt,2025-12-01,South,primary_care
+HV0000999,Kevin,Kennedy,1996-05-14,M,T4B 8G6,Airdrie,2022-05-01,North,mental_health
+HV0001000,Megan,Rubio,1942-01-13,F,T2E 2N6,Calgary,2025-09-01,South,specialist
