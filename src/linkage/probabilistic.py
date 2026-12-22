@@ -39,7 +39,13 @@ from splink.blocking_analysis import (
 
 from linkage.config import ProbabilisticConfig
 
-logging.getLogger("splink").setLevel(logging.WARNING)
+
+def _quiet_splink() -> None:
+    """Keep Splink's training chatter out of the CLI output; warnings still show."""
+    for name in list(logging.root.manager.loggerDict):
+        if name == "splink" or name.startswith("splink."):
+            logging.getLogger(name).setLevel(logging.WARNING)
+
 
 ALIAS_COLUMNS = ("first_name_alias", "last_name_alias", "prev_community")
 
@@ -247,7 +253,7 @@ def run_probabilistic(
     con = duckdb.connect()
     con.execute("SET enable_progress_bar = false")
     db_api = DuckDBAPI(connection=con)
-    logging.getLogger("splink").setLevel(logging.WARNING)
+    _quiet_splink()
     counts = cumulative_comparisons_to_be_scored_from_blocking_rules_data(
         table_or_tables=records,
         blocking_rules=blocking,
@@ -261,6 +267,7 @@ def run_probabilistic(
     ]
 
     linker = Linker(records, settings, db_api)
+    _quiet_splink()  # Splink resets its log level when a Linker is created
     linker.training.estimate_probability_two_random_records_match(
         _prior_rules(hashed), recall=cfg.prior_recall
     )

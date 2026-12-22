@@ -1,0 +1,62 @@
+# alberta-record-linkage config template.
+# Copy, edit the paths and column names, then: linkage run --config this-file.yaml
+# Relative paths are resolved against the folder this file is in.
+
+run_name: my_linkage
+output_dir: outputs/my_linkage
+seed: 42
+
+# One entry per table. Map YOUR column names (right) onto linkage fields (left).
+# Required: first_name, last_name, dob. Optional: sex, postal_code, community, notes.
+sources:
+  - name: program_a            # letters, digits and underscores only
+    path: data/program_a.csv   # .csv or .parquet
+    id_column: client_id       # unique within this file
+    columns:
+      first_name: given_name
+      last_name: family_name
+      dob: birth_date
+      sex: gender
+      postal_code: postal_code
+      community: city
+    dob_format: "%Y-%m-%d"     # strftime format; leave out to auto-detect (day first)
+    sex_values: {}             # e.g. {"1": M, "2": F} if sex is coded
+
+  - name: program_b
+    path: data/program_b.csv
+    id_column: case_no
+    columns:
+      first_name: first
+      last_name: last
+      dob: dob
+      postal_code: postcode
+      notes: case_notes        # free text; only used by probabilistic_extraction
+    dob_format: "%d/%m/%Y"
+
+# Only if you have known true matches (for example a labelled sample).
+# truth:
+#   path: data/truth.csv
+#   source_column: source      # holds the source name used above
+#   id_column: record_id
+#   entity_column: person_id
+
+# deterministic, probabilistic, probabilistic_extraction (needs a notes column),
+# probabilistic_hmac (needs a key in LINKAGE_HMAC_KEY).
+methods: [deterministic, probabilistic]
+primary_method: probabilistic
+
+standardize:
+  postal_format: canada        # or "free" for non-Canadian postal codes
+  # nickname_file: my_nicknames.csv   # columns canonical,nickname,sex
+
+probabilistic:
+  threshold: 0.9               # match probability needed to link a pair
+  blocking_rules:              # pairs must agree on all fields of at least one rule
+    - [dob]
+    - [first_name_canon, last_name]
+    - [soundex_last, birth_year]
+    - [postal_code, first_initial]
+
+extraction:
+  backend: rules               # "anthropic" sends notes to an external API: opt in only
+                               # after a privacy review. Needs pip install ".[anthropic]".
