@@ -10,7 +10,7 @@ seed: 42
 # Required: first_name, last_name, dob. Optional: sex, postal_code, community, notes.
 sources:
   - name: program_a            # letters, digits and underscores only
-    path: data/program_a.csv   # .csv or .parquet
+    path: data/program_a.csv   # .csv, .parquet, or a database file (see below)
     id_column: client_id       # unique within this file
     columns:
       first_name: given_name
@@ -32,6 +32,13 @@ sources:
       postal_code: postcode
       notes: case_notes        # free text; only used by probabilistic_extraction
     dob_format: "%d/%m/%Y"
+
+  # A table in a DuckDB or SQLite database file works the same way:
+  # - name: program_c
+  #   path: data/clients.sqlite      # .duckdb, .db, .sqlite or .sqlite3
+  #   table: clients                 # table or view name
+  #   id_column: client_id
+  #   columns: {first_name: first, last_name: last, dob: dob}
 
 # Only if you have known true matches (for example a labelled sample).
 # truth:

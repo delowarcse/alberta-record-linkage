@@ -60,6 +60,8 @@ class SourceConfig(_Strict):
     sex_values: dict[str, str] = Field(default_factory=dict)
     delimiter: str = ","
     encoding: str = "utf-8"
+    # Only for database files (.duckdb, .db, .sqlite, .sqlite3): the table or view to read.
+    table: str | None = Field(None, pattern=r"^[A-Za-z_][A-Za-z0-9_]*(\.[A-Za-z_][A-Za-z0-9_]*)?$")
 
     @field_validator("columns")
     @classmethod
@@ -102,6 +104,7 @@ class DeterministicRule(_Strict):
     fields: list[str]
     description: str = ""
     swap_names: bool = False
+    confidence: Literal["high", "medium", "low"] = "high"
 
     @field_validator("fields")
     @classmethod
@@ -126,16 +129,19 @@ def _default_rules() -> list[DeterministicRule]:
         ),
         DeterministicRule(
             name="D3_phonetic",
+            confidence="medium",
             fields=["dmeta_first", "dmeta_last", "dob"],
             description="Double Metaphone of both names and date of birth (catches spelling).",
         ),
         DeterministicRule(
             name="D4_no_dob",
+            confidence="medium",
             fields=["first_name_canon", "last_name", "birth_year", "postal_code"],
             description="Names, birth year and postal code (catches date of birth errors).",
         ),
         DeterministicRule(
             name="D5_swapped",
+            confidence="medium",
             fields=["first_name", "last_name", "dob"],
             swap_names=True,
             description="First and last name entered in each other's fields, same date of birth.",

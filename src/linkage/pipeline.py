@@ -208,6 +208,8 @@ def run(cfg: Config, log=print) -> RunResult:
                     cfg.seed,
                 )
                 _write_csv(sample, out / "clerical_review_sample.csv")
+        links = add_confidence(links, cfg)
+        info["links_by_confidence"] = links["confidence"].value_counts().sort_index().to_dict()
         clusters = cluster.connected_components(ids, links)
         _write_csv(links, out / f"links_{method}.csv")
         _write_csv(clusters, out / f"clusters_{method}.csv")
@@ -232,6 +234,26 @@ def run(cfg: Config, log=print) -> RunResult:
     write_run_log(out, run_log)
     log(f"Done in {run_log['total_seconds']} s. Outputs in {out}")
     return result
+
+
+def confidence_level(probability: float) -> str:
+    """Confidence band of a probabilistic link (see docs/linkage-methods.md)."""
+    if probability >= 0.99:
+        return "high"
+    if probability >= 0.9:
+        return "medium"
+    return "low"
+
+
+def add_confidence(links: pd.DataFrame, cfg: Config) -> pd.DataFrame:
+    """Label every link high, medium or low so users can act on the weaker ones."""
+    out = links.copy()
+    if "rule" in out.columns:
+        by_rule = {r.name: r.confidence for r in cfg.deterministic.rules}
+        out["confidence"] = out["rule"].map(by_rule)
+    else:
+        out["confidence"] = out["match_probability"].map(confidence_level)
+    return out
 
 
 def _save_charts(res: prob.ProbabilisticResult, method: str, out: Path, hashed: bool) -> None:
