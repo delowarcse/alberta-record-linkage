@@ -1,0 +1,67 @@
+# Scale test at twice the full size (160,000 records) from
+# `linkage synth --out data/synthetic/scale --population 60000 --scale 2.0`.
+# Relative paths are resolved against this file's folder.
+run_name: scale_x2
+output_dir: ../outputs/scale
+seed: 42
+
+sources:
+  - name: health_visits
+    path: ../data/synthetic/scale/health_visits.csv
+    id_column: record_id
+    columns:
+      first_name: given_name
+      last_name: surname
+      dob: birth_date
+      sex: gender
+      postal_code: postal_code
+      community: community
+    dob_format: "%Y-%m-%d"
+
+  - name: social_services
+    path: ../data/synthetic/scale/social_services.csv
+    id_column: record_id
+    columns:
+      first_name: first_name
+      last_name: last_name
+      dob: dob
+      sex: sex
+      postal_code: postal
+      community: city
+      notes: notes
+    dob_format: "%d/%m/%Y"
+
+  - name: housing_supports
+    path: ../data/synthetic/scale/housing_supports.csv
+    id_column: record_id
+    columns:
+      first_name: fname
+      last_name: lname
+      dob: date_of_birth
+      sex: sex_code
+      postal_code: postcode
+      community: municipality
+    dob_format: "%Y%m%d"
+    sex_values: {"1": M, "2": F}
+
+# Only for synthetic data, where the true person is known.
+truth:
+  path: ../data/synthetic/scale/ground_truth.csv
+  source_column: source
+  id_column: record_id
+  entity_column: person_id
+  flags_column: error_flags
+
+methods: [deterministic, probabilistic, probabilistic_extraction]
+primary_method: probabilistic_extraction
+
+probabilistic:
+  threshold: 0.9
+
+extraction:
+  backend: rules
+
+privacy:
+  hmac_key_env: LINKAGE_HMAC_KEY
+  # Synthetic data only. Never set this for real data.
+  allow_demo_key: true

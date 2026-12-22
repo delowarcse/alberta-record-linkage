@@ -3,7 +3,7 @@ PYTHON ?= python
 DEMO_CONFIG = configs/demo.yaml
 FULL_CONFIG = configs/default.yaml
 
-.PHONY: install install-all test lint format demo full synth-full app docs clean
+.PHONY: install install-all test lint format demo full synth-full scale sample app docs clean
 
 install:  ## install the package with dev tools
 	$(PYTHON) -m pip install -e ".[dev]"
@@ -35,6 +35,11 @@ full: synth-full  ## full-size run that produces the README results
 	$(PYTHON) -m linkage run --config $(FULL_CONFIG)
 	$(PYTHON) -m linkage evaluate --config $(FULL_CONFIG)
 	$(PYTHON) -m linkage report --config $(FULL_CONFIG)
+
+scale:  ## scale test at twice the full size (160,000 records), see docs/performance.md
+	$(PYTHON) -m linkage synth --out data/synthetic/scale --population 60000 --scale 2.0
+	$(PYTHON) -m linkage run --config configs/scale.yaml
+	$(PYTHON) -m linkage evaluate --config configs/scale.yaml
 
 sample:  ## regenerate the small committed sample in data/sample
 	$(PYTHON) scripts/make_sample.py
