@@ -24,3 +24,6 @@ reports/
 site/
 *.duckdb
 .env
+
+# Local release notes, not published
+RELEASE_CHECKLIST.md

@@ -14,8 +14,11 @@ RUN pip install .
 COPY configs ./configs
 COPY data/sample ./data/sample
 
-# Run as an unprivileged user; the demo writes under /app.
-RUN useradd --create-home --uid 1000 linkage && chown -R linkage /app
+# Run as an unprivileged user. The demo writes synthetic data and outputs
+# under /app; both folders are writable by any user id, so `--user` works too.
+RUN useradd --create-home --uid 1000 linkage \
+    && mkdir -p data/synthetic outputs \
+    && chmod 1777 data/synthetic outputs
 USER linkage
 
 CMD ["sh", "-c", "linkage synth --out data/synthetic/demo --population 3000 --scale 0.1 && linkage run --config configs/demo.yaml && linkage evaluate --config configs/demo.yaml && linkage report --config configs/demo.yaml"]

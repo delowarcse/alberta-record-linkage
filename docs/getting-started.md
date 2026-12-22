@@ -36,9 +36,12 @@ pip install -e ".[dev]"
 
 ```bash
 docker build -t alberta-record-linkage .
-docker run --rm -v "$PWD/outputs:/app/outputs" alberta-record-linkage            # runs the demo
+mkdir -p outputs
+docker run --rm -v "$PWD/outputs:/app/outputs" alberta-record-linkage    # runs the demo
 docker run --rm -v "$PWD:/work" -w /work alberta-record-linkage linkage run --config my_config.yaml
 ```
+
+The first `docker run` writes the demo outputs, including `outputs/demo/report.html`, to the `outputs` folder. The second links your own data: it mounts the current folder at `/work`, so paths in the config work as they do on your machine. The container runs as an unprivileged user (uid 1000). On Linux, add `--user "$(id -u):$(id -g)"` after `--rm` so the files it writes belong to you.
 
 ## Run the demo
 
