@@ -36,7 +36,7 @@ Pairwise scores over every pair of records placed in the same person, including 
 | Probabilistic with extraction | 0.9987 | 0.9923 | 0.9955 | 107,175 | 107,037 | 105,429 | 27,783 | 20.98 |
 | Probabilistic on keyed hashes | 0.9983 | 0.9790 | 0.9886 | 105,776 | 105,599 | 103,069 | 28,338 | 25.12 |
 
-"Probabilistic with extraction" uses the offline `rules` extraction backend. The Claude backend was not used for these results; see [Limits of these results](#limits-of-these-results).
+"Probabilistic with extraction" uses the offline `rules` extraction backend. The Claude backend was measured on the smaller demo set; see [Claude backend on the demo notes](#claude-backend-on-the-demo-notes).
 
 ### Persons
 
@@ -102,6 +102,22 @@ The 26 extra first-name aliases come from surname notes such as "Formerly Angela
 
 Effect on linkage (probabilistic with extraction minus probabilistic, in recall points): +0.16 overall, +3.15 for surname changes, +1.41 for preferred names, +0.76 for missing postal codes and +0.44 for old addresses, with no change in precision (0.9987 for both).
 
+### Claude backend on the demo notes
+
+The same scoring on the 1,053 case notes of the `make demo` set (630 distinct texts), once with the offline `rules` backend and once with Claude Opus 5.5 (`claude-opus-5-5`, structured output, run on 2026-12-23):
+
+| Field | Stated in notes | Rules: extracted / correct | Rules P / R | Claude: extracted / correct | Claude P / R |
+|---|---|---|---|---|---|
+| First-name alias | 75 | 78 / 75 | 0.9615 / 1.0000 | 71 / 68 | 0.9577 / 0.9067 |
+| Previous surname | 96 | 96 / 96 | 1.0000 / 1.0000 | 96 / 96 | 1.0000 / 1.0000 |
+| Previous community | 49 | 49 / 49 | 1.0000 / 1.0000 | 49 / 49 | 1.0000 / 1.0000 |
+
+Claude matched the rules on surnames and communities and missed 7 first-name aliases. Six of the seven are legal names written as "Name on health card: Kenneth Rivera." or "Legal first name is Gina.", which Claude did not return as another name the client uses, even though the prompt asks for names they are "legally known by". The seventh note names two first names ("Formerly Red Reyes. Legal first name is Paula.") and Claude listed them in the other order, so the first one kept was not the one ground truth expects. Two of its three extras are the correct spelling of a name that is misspelled on the record ("Previously known as Christopher Anderson." on a record keyed "Chrisotpher"), which ground truth does not count as an alias.
+
+The linkage scores did not change: probabilistic with extraction gave precision 0.9994, recall 0.9944 and F1 0.9969 with either backend, because the missed aliases belonged to records that other fields already linked.
+
+Extraction made 630 API calls in all, one of them an earlier single-note test, took 700 seconds in the main run and cost US$2.28 including that test by the token prices in `extraction.PRICES`, under the configured cap of US$5 (`extraction.max_cost_usd`); no note reached the cap. To reproduce it, set `ANTHROPIC_API_KEY` and run `make demo-claude`, which is `python -m linkage run --config configs/demo-claude.yaml` followed by `evaluate`. The results are cached in `outputs/demo-claude/extraction_cache.jsonl`, so a second run makes no calls. On these synthetic notes the rules backend is as good or better, as expected, since it was written for the generator's phrasings; the Claude backend is for real notes, whose wording no rule list anticipates.
+
 ## Cost of keyed hashing
 
 Linking on HMAC-SHA256 hashes instead of the identifiers themselves costs 1.17 recall points (0.9907 to 0.9790) and 0.04 precision points (0.9987 to 0.9983). Hashes can only be compared for equality, so the hashed model loses the Jaro-Winkler name similarity levels, the one-digit birth date edit level, the one-year birth year tolerance and the term frequency adjustment for last names. A day and month swap can still be detected, because the year, month and day are hashed separately. The largest drops are for transposed birth dates (12.46 points), one part of a hyphenated surname (5.50), last name typos (5.45), missing postal codes (4.39) and old addresses (3.52). See [Privacy by design](privacy.md) for what hashing does and does not protect.
@@ -146,5 +162,5 @@ The sample run is `python -m linkage run --config configs/sample.yaml` followed 
 
 - **The data is synthetic.** The errors follow the generator's rules at the rates in the data dictionary. Real administrative data has errors these rules do not produce, such as placeholder names, default birth dates and records entered by a different person, so expect lower scores on real data and measure them with clerical review.
 - **Extraction is optimistic.** The `rules` extractor was written knowing the phrasings the generator uses for notes. Real case notes are more varied; this is what the optional Claude backend is for.
-- **The Claude backend is not measured here.** It is implemented and tested with a mocked client. Running it on the synthetic notes (`extraction.backend: anthropic`) sends the notes to the Anthropic API and is billed per note; the result is cached so later runs are free.
+- **The Claude backend was measured on the demo set only.** Running it on all 9,988 full-size notes would cost more than the US$5 set aside for it, so it was scored on the 1,053 demo notes. One run, one model, one prompt.
 - **One seed.** The scores come from one synthetic population. Different seeds give slightly different numbers.
