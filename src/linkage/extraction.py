@@ -137,12 +137,40 @@ _SYSTEM = (
 )
 
 
+# US dollars per million input and output tokens, for the spending cap.
+PRICES = {
+    "claude-opus-5-5": (4.00, 20.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-haiku-5-5": (0.10, 0.50),
+}
+MAX_TOKENS = 2000
+# Models whose refusals the API can retry on another model.
+_SERVER_FALLBACK = ("claude-opus-", "claude-sonnet-", "claude-fable-")
+
+
 class ClaudeExtractor:
-    """Structured extraction with Claude, cached on disk by note hash."""
+    """Structured extraction with Claude, cached on disk by note hash.
+
+    With ``max_cost_usd``, every call's cost is written to the cache beside its
+    result, so the cap counts everything spent for that cache, across runs. A
+    call is made only if the most it could cost still fits under the cap; the
+    notes left over are read by the offline rules instead, and counted.
+    """
 
     name = "anthropic"
 
-    def __init__(self, model: str, cache_path: Path | None = None, client=None):
+    def __init__(
+        self,
+        model: str,
+        cache_path: Path | None = None,
+        client=None,
+        max_cost_usd: float | None = None,
+    ):
+        if max_cost_usd is not None and model not in PRICES:
+            raise ValueError(
+                f"no prices known for {model!r}, so its spending cannot be capped; "
+                f"use one of {sorted(PRICES)}"
+            )
         try:
             import anthropic
         except ImportError as exc:  # pragma: no cover - depends on the environment
@@ -154,11 +182,36 @@ class ClaudeExtractor:
         # The client reads ANTHROPIC_API_KEY or an `ant auth login` profile.
         self.client = client or anthropic.Anthropic()
         self.cache_path = cache_path
+        self.max_cost_usd = max_cost_usd
+        self.spent_usd = 0.0
+        self.notes_over_budget = 0
         self._cache: dict[str, dict] = {}
         if cache_path and cache_path.exists():
             for line in cache_path.read_text(encoding="utf-8").splitlines():
                 row = json.loads(line)
                 self._cache[row["key"]] = row["extraction"]
+                self.spent_usd += row.get("cost_usd", 0.0)
+
+    def _cost(self, input_tokens: float, output_tokens: float) -> float:
+        price_in, price_out = PRICES.get(self.model, (0.0, 0.0))
+        return (input_tokens * price_in + output_tokens * price_out) / 1e6
+
+    def _most_it_could_cost(self, text: str) -> float:
+        # A token is rarely shorter than two characters, so this overestimates.
+        input_tokens = (len(_SYSTEM) + len(text)) / 2 + 50
+        return self._cost(input_tokens, MAX_TOKENS)
+
+    def _cost_of(self, response) -> float:
+        usage = getattr(response, "usage", None)
+        if usage is None:
+            return 0.0
+        # Cache writes cost 1.25 times the input price and reads a tenth of it.
+        input_tokens = (
+            (getattr(usage, "input_tokens", 0) or 0)
+            + 1.25 * (getattr(usage, "cache_creation_input_tokens", 0) or 0)
+            + 0.1 * (getattr(usage, "cache_read_input_tokens", 0) or 0)
+        )
+        return self._cost(input_tokens, getattr(usage, "output_tokens", 0) or 0)
 
     def _key(self, text: str) -> str:
         return hashlib.sha256(f"{self.model}\n{text}".encode()).hexdigest()
@@ -169,16 +222,27 @@ class ClaudeExtractor:
         key = self._key(text)
         if key in self._cache:
             return Extraction.model_validate(self._cache[key])
+        if (
+            self.max_cost_usd is not None
+            and self.spent_usd + self._most_it_could_cost(text) > self.max_cost_usd
+        ):
+            # Not cached, so a later run with a higher cap can still send it.
+            self.notes_over_budget += 1
+            return RuleBasedExtractor().extract(text)
+        kwargs = {}
+        if self.model.startswith(_SERVER_FALLBACK):
+            # If a safety classifier declines, the API retries on a fallback model.
+            kwargs = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
         response = self.client.beta.messages.parse(
             model=self.model,
-            max_tokens=2000,
+            max_tokens=MAX_TOKENS,
             system=_SYSTEM,
             messages=[{"role": "user", "content": f"Case note:\n{text}"}],
             output_format=Extraction,
-            # If a safety classifier declines, the API retries on a fallback model.
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
+            **kwargs,
         )
+        cost = self._cost_of(response)
+        self.spent_usd += cost
         if response.stop_reason == "refusal" or response.parsed_output is None:
             # Fall back to the offline rules rather than losing the note.
             result = RuleBasedExtractor().extract(text)
@@ -186,8 +250,9 @@ class ClaudeExtractor:
             result = response.parsed_output
         self._cache[key] = result.model_dump()
         if self.cache_path:
+            row = {"key": key, "extraction": result.model_dump(), "cost_usd": round(cost, 6)}
             with self.cache_path.open("a", encoding="utf-8") as fh:
-                fh.write(json.dumps({"key": key, "extraction": result.model_dump()}) + "\n")
+                fh.write(json.dumps(row) + "\n")
         return result
 
 
@@ -195,7 +260,7 @@ def get_extractor(cfg: ExtractionConfig, cache_dir: Path | None = None) -> Extra
     if cfg.backend == "rules":
         return RuleBasedExtractor()
     cache = cache_dir / "extraction_cache.jsonl" if cache_dir else None
-    return ClaudeExtractor(cfg.model, cache_path=cache)
+    return ClaudeExtractor(cfg.model, cache_path=cache, max_cost_usd=cfg.max_cost_usd)
 
 
 # --------------------------------------------------------------------------

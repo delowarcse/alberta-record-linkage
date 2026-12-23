@@ -98,6 +98,7 @@ The run log records how many pairs each blocking rule generates. If a rule gener
 | `backend` | `rules` | `rules` (offline regular expressions) or `anthropic` (sends notes to the Claude API; opt in only after a privacy review) |
 | `model` | `claude-opus-5-5` | Model for the `anthropic` backend |
 | `max_notes` | none | Process at most this many notes (useful to cap API cost while testing) |
+| `max_cost_usd` | none | Stop calling the API once this many US dollars have been spent on this output folder's cache. Each call is made only if the most it could cost still fits, so the cap is never passed; notes past it are read by the offline rules and counted in the run log as `notes_over_budget`. Prices are known for `claude-opus-5-5`, `claude-sonnet-5-5` and `claude-haiku-5-5` |
 
 The `anthropic` backend needs `pip install "alberta-record-linkage[anthropic]"` and credentials: an `ANTHROPIC_API_KEY` environment variable or a profile from `ant auth login`. Responses are cached in `output_dir/extraction_cache.jsonl`, keyed by a hash of the model and note text, so reruns do not repeat calls.
 

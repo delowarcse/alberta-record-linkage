@@ -3,7 +3,7 @@ PYTHON ?= python
 DEMO_CONFIG = configs/demo.yaml
 FULL_CONFIG = configs/default.yaml
 
-.PHONY: install install-all test lint format demo full synth-full scale sample app docs clean
+.PHONY: install install-all test lint format demo demo-claude full synth-full scale sample app docs clean
 
 install:  ## install the package with dev tools
 	$(PYTHON) -m pip install -e ".[dev]"
@@ -27,6 +27,10 @@ demo:  ## small end-to-end run (about 8,000 records) with report
 	$(PYTHON) -m linkage run --config $(DEMO_CONFIG)
 	$(PYTHON) -m linkage evaluate --config $(DEMO_CONFIG)
 	$(PYTHON) -m linkage report --config $(DEMO_CONFIG)
+
+demo-claude:  ## the demo with the Claude extraction backend, capped at 5 US dollars (run make demo first)
+	$(PYTHON) -m linkage run --config configs/demo-claude.yaml
+	$(PYTHON) -m linkage evaluate --config configs/demo-claude.yaml
 
 synth-full:  ## generate the full synthetic data (80,000 records)
 	$(PYTHON) -m linkage synth --out data/synthetic/full --population 30000 --scale 1.0

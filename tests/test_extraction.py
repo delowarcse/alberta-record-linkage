@@ -145,3 +145,52 @@ def test_claude_extractor_falls_back_to_rules_on_refusal():
 
 def test_get_extractor_default_is_offline():
     assert isinstance(x.get_extractor(ExtractionConfig()), x.RuleBasedExtractor)
+
+
+class _BilledMessages(_FakeMessages):
+    """Answers every call and bills it 1,000 input and 500 output tokens."""
+
+    def parse(self, **kwargs):
+        self.calls += 1
+        self.kwargs = kwargs
+        usage = SimpleNamespace(input_tokens=1000, output_tokens=500)
+        return SimpleNamespace(parsed_output=self.result, stop_reason="end_turn", usage=usage)
+
+
+def _billed_client():
+    return SimpleNamespace(beta=SimpleNamespace(messages=_BilledMessages(x.Extraction())))
+
+
+def test_spending_cap_stops_calls_and_counts_across_runs(tmp_path):
+    pytest.importorskip("anthropic")
+    cache = tmp_path / "cache.jsonl"
+    # Each Opus call costs 1000 * 4 / 1e6 + 500 * 20 / 1e6 = $0.014, and the most
+    # one could cost is about $0.04, so a $0.05 cap allows the first call only.
+    client = _billed_client()
+    ex = x.ClaudeExtractor("claude-opus-5-5", cache_path=cache, client=client, max_cost_usd=0.05)
+    ex.extract("Note one.")
+    assert ex.extract("Nee Okafor.").alias_last_names == ["Okafor"]  # the offline rules
+    assert client.beta.messages.calls == 1
+    assert ex.notes_over_budget == 1
+    assert ex.spent_usd == pytest.approx(0.014)
+    # A later run with the same cache starts from what was already spent.
+    again = x.ClaudeExtractor("claude-opus-5-5", cache_path=cache, client=_billed_client(),
+                              max_cost_usd=0.05)  # fmt: skip
+    assert again.spent_usd == pytest.approx(0.014)
+    again.extract("Note two.")
+    assert again.notes_over_budget == 1
+
+
+def test_spending_cap_needs_known_prices():
+    pytest.importorskip("anthropic")
+    with pytest.raises(ValueError, match="no prices known"):
+        x.ClaudeExtractor("some-model", client=_billed_client(), max_cost_usd=1)
+
+
+def test_server_fallback_only_where_the_api_offers_it():
+    pytest.importorskip("anthropic")
+    opus, haiku = _billed_client(), _billed_client()
+    x.ClaudeExtractor("claude-opus-5-5", client=opus).extract("A note.")
+    x.ClaudeExtractor("claude-haiku-5-5", client=haiku).extract("A note.")
+    assert opus.beta.messages.kwargs["fallbacks"] == "default"
+    assert "fallbacks" not in haiku.beta.messages.kwargs

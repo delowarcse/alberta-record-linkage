@@ -1,0 +1,73 @@
+# The demo run with the Claude extraction backend, capped at 5 US dollars.
+# Run `make demo` first: it generates the synthetic data this reads.
+# Small demo run used by `make demo` (about 8,000 records).
+# Relative paths are resolved against this file's folder.
+run_name: demo
+output_dir: ../outputs/demo-claude
+seed: 42
+
+sources:
+  - name: health_visits
+    path: ../data/synthetic/demo/health_visits.csv
+    id_column: record_id
+    columns:
+      first_name: given_name
+      last_name: surname
+      dob: birth_date
+      sex: gender
+      postal_code: postal_code
+      community: community
+    dob_format: "%Y-%m-%d"
+
+  - name: social_services
+    path: ../data/synthetic/demo/social_services.csv
+    id_column: record_id
+    columns:
+      first_name: first_name
+      last_name: last_name
+      dob: dob
+      sex: sex
+      postal_code: postal
+      community: city
+      notes: notes
+    dob_format: "%d/%m/%Y"
+
+  - name: housing_supports
+    path: ../data/synthetic/demo/housing_supports.csv
+    id_column: record_id
+    columns:
+      first_name: fname
+      last_name: lname
+      dob: date_of_birth
+      sex: sex_code
+      postal_code: postcode
+      community: municipality
+    dob_format: "%Y%m%d"
+    sex_values: {"1": M, "2": F}
+
+# Only for synthetic data, where the true person is known.
+truth:
+  path: ../data/synthetic/demo/ground_truth.csv
+  source_column: source
+  id_column: record_id
+  entity_column: person_id
+  flags_column: error_flags
+
+methods: [deterministic, probabilistic, probabilistic_extraction, probabilistic_hmac]
+primary_method: probabilistic_extraction
+
+probabilistic:
+  threshold: 0.9
+
+extraction:
+  # Sends the 630 distinct synthetic case notes to the Claude API. The cap is
+  # checked before every call, so the run cannot spend more than this; notes
+  # past it are read by the offline rules and counted in the run log.
+  backend: anthropic
+  model: claude-opus-5-5
+  max_cost_usd: 5
+
+privacy:
+  hmac_key_env: LINKAGE_HMAC_KEY
+  # Synthetic data only. Never set this for real data.
+  allow_demo_key: true

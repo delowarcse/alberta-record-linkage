@@ -151,6 +151,13 @@ def run(cfg: Config, log=print) -> RunResult:
             "records_with_previous_community": int(with_alias["prev_community"].notna().sum()),
             "seconds": round(time.perf_counter() - t0, 2),
         }
+        if isinstance(extractor, extraction.ClaudeExtractor):
+            run_log["extraction"]["model"] = extractor.model
+            run_log["extraction"]["spent_usd_for_this_cache"] = round(extractor.spent_usd, 4)
+            run_log["extraction"]["notes_over_budget"] = extractor.notes_over_budget
+            if extractor.notes_over_budget:
+                log(f"{extractor.notes_over_budget:,} notes went over the spending cap "
+                    "and were read by the offline rules")  # fmt: skip
     else:
         with_alias = None
 

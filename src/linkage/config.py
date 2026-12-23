@@ -186,6 +186,9 @@ class ExtractionConfig(_Strict):
     backend: Literal["rules", "anthropic"] = "rules"
     model: str = "claude-opus-5-5"
     max_notes: int | None = None
+    # Stop calling the API once this much has been spent on this output folder's
+    # cache; the remaining notes use the offline rules.
+    max_cost_usd: float | None = Field(None, gt=0)
 
 
 class PrivacyConfig(_Strict):
