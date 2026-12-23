@@ -1,0 +1,1439 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Privacy-by-design record linkage for cross-sector administrative data">
+      
+      
+      
+        <link rel="canonical" href="https://delowarcse.github.io/alberta-record-linkage/linkage-methods/">
+      
+      
+        <link rel="prev" href="../configuration/">
+      
+      
+        <link rel="next" href="../results/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Linkage methods - alberta-record-linkage</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#linkage-methods" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="alberta-record-linkage" class="md-header__button md-logo" aria-label="alberta-record-linkage" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            alberta-record-linkage
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Linkage methods
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/delowarcse/alberta-record-linkage" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    delowarcse/alberta-record-linkage
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="alberta-record-linkage" class="md-nav__button md-logo" aria-label="alberta-record-linkage" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    alberta-record-linkage
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/delowarcse/alberta-record-linkage" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    delowarcse/alberta-record-linkage
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorial-own-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Link your own data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linkage methods
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linkage methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-separation-of-identifiers-and-content" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Separation of identifiers and content
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-standardization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Standardization
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-deterministic-linkage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Deterministic linkage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-probabilistic-linkage-fellegi-sunter-splink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Probabilistic linkage (Fellegi-Sunter, Splink)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Probabilistic linkage (Fellegi-Sunter, Splink)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comparisons-and-their-learned-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comparisons and their learned weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#training-without-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Training without labels
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#threshold" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threshold
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-keyed-hashing-variant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Keyed hashing variant
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-free-text-extraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Free-text extraction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-entity-resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Entity resolution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-confidence-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Confidence levels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-quality-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Quality assessment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy by design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-dictionary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data dictionary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../adoption/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adoption plan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-separation-of-identifiers-and-content" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Separation of identifiers and content
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-standardization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Standardization
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-deterministic-linkage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Deterministic linkage
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-probabilistic-linkage-fellegi-sunter-splink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Probabilistic linkage (Fellegi-Sunter, Splink)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Probabilistic linkage (Fellegi-Sunter, Splink)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comparisons-and-their-learned-weights" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comparisons and their learned weights
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#training-without-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Training without labels
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blocking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#threshold" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threshold
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-keyed-hashing-variant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Keyed hashing variant
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-free-text-extraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Free-text extraction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-entity-resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Entity resolution
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-confidence-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Confidence levels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-quality-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Quality assessment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="linkage-methods">Linkage methods<a class="headerlink" href="#linkage-methods" title="Permanent link">&para;</a></h1>
+<p>This page explains every step the pipeline takes, the scores it produces, and how to read them. The numbers quoted come from the full synthetic run (<code>make full</code>, seed 42, 80,000 records) and are reproduced in <a href="../results/">Results</a>.</p>
+<pre class="mermaid"><code>flowchart LR
+    A[Source files] --&gt; B[Split identifiers and content]
+    B --&gt; C[Standardize identifiers]
+    C --&gt; D[Extract aliases from notes]
+    C --&gt; E[Deterministic rules]
+    D --&gt; F[Probabilistic model]
+    C --&gt; F
+    C --&gt; H[Keyed hashing] --&gt; G[Probabilistic model on hashes]
+    E --&gt; I[Cluster into persons]
+    F --&gt; I
+    G --&gt; I
+    I --&gt; J[Master person index]
+    B --&gt; K[Content tables] --&gt; L[Content joined to person key]
+    J --&gt; L</code></pre>
+<h2 id="1-separation-of-identifiers-and-content">1. Separation of identifiers and content<a class="headerlink" href="#1-separation-of-identifiers-and-content" title="Permanent link">&para;</a></h2>
+<p>Each source is split as soon as it is read into an identifier table (record id, name, date of birth, sex, postal code, community, free-text notes) and a content table (record id plus everything else, such as visit dates or program codes). Linkage only ever sees identifiers. Content is joined back at the end through the master person index, which holds an opaque person key and record ids, and no identifiers. See <a href="../privacy/">Privacy by design</a>.</p>
+<h2 id="2-standardization">2. Standardization<a class="headerlink" href="#2-standardization" title="Permanent link">&para;</a></h2>
+<p>Custodians record the same facts differently. Standardization removes differences that say nothing about who the person is.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What happens</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Names</td>
+<td>Unicode accents removed, lower case, apostrophes dropped, other punctuation and hyphens become spaces, titles and suffixes removed</td>
+<td><code>O'Brien-Smith, Jr.</code> -&gt; <code>obrien smith</code></td>
+</tr>
+<tr>
+<td>First name key</td>
+<td>Nicknames resolved to a canonical name within sex (see below)</td>
+<td><code>Bill</code> (M) -&gt; <code>william</code></td>
+</tr>
+<tr>
+<td>Date of birth</td>
+<td>Parsed with the source's configured format, or a fixed list of formats (day first); impossible or implausible dates become missing</td>
+<td><code>05/03/1980</code> -&gt; <code>1980-03-05</code></td>
+</tr>
+<tr>
+<td>Sex</td>
+<td>Source codes mapped to M, F or X through the config</td>
+<td><code>2</code> -&gt; <code>F</code></td>
+</tr>
+<tr>
+<td>Postal code</td>
+<td>Upper case, spaces and dashes removed, Canadian format checked; the first three characters (forward sortation area, FSA) kept as a separate key</td>
+<td><code>t2p 1j9</code> -&gt; <code>T2P1J9</code>, FSA <code>T2P</code></td>
+</tr>
+<tr>
+<td>Community</td>
+<td>Lower case, punctuation removed, known spellings mapped to one name</td>
+<td><code>Ft. McMurray</code> -&gt; <code>fort mcmurray</code></td>
+</tr>
+<tr>
+<td>Phonetic keys</td>
+<td>Soundex, NYSIIS and Double Metaphone of both names</td>
+<td><code>Catherine</code>, <code>Kathryn</code> -&gt; <code>K0RN</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Nickname groups.</strong> The nickname table (<code>src/linkage/data/nicknames.csv</code>) lists canonical,nickname,sex rows. Names linked through any shared nickname form one group per sex, so Steven, Stephen and Steve share a key. A nickname used by both sexes (Chris, Alex, Sam, Pat) is resolved only when sex is known; otherwise it is left alone, because guessing would create false matches. Users can supply their own table with <code>standardize.nickname_file</code>.</p>
+<h2 id="3-deterministic-linkage">3. Deterministic linkage<a class="headerlink" href="#3-deterministic-linkage" title="Permanent link">&para;</a></h2>
+<p>An ordered list of exact-match rules. A pair links when every field of a rule is present and equal in both records; it is credited to the first rule that finds it. A missing value can never create a link, because <code>NULL = NULL</code> is not true in SQL.</p>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Rule</th>
+<th>Fields that must agree</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>D1_exact</td>
+<td>first name, last name, date of birth, sex</td>
+<td>high</td>
+</tr>
+<tr>
+<td>2</td>
+<td>D2_nickname</td>
+<td>nickname-resolved first name, last name, date of birth</td>
+<td>high</td>
+</tr>
+<tr>
+<td>3</td>
+<td>D3_phonetic</td>
+<td>Double Metaphone of first and last name, date of birth</td>
+<td>medium</td>
+</tr>
+<tr>
+<td>4</td>
+<td>D4_no_dob</td>
+<td>nickname-resolved first name, last name, birth year, postal code</td>
+<td>medium</td>
+</tr>
+<tr>
+<td>5</td>
+<td>D5_swapped</td>
+<td>first name equals the other record's last name and vice versa, date of birth</td>
+<td>medium</td>
+</tr>
+</tbody>
+</table>
+<p>The rules live in the config, so a linkage unit can add, remove or reorder them without changing code. In the full run the rules made 85,667 links (D1 61,458; D2 12,947; D3 6,821; D5 2,697; D4 1,744), which clustering turned into 87,030 linked pairs, with precision 0.9999 but recall 0.8067: exact rules cannot see through a typo combined with another error, a changed surname, or a missing date of birth.</p>
+<h2 id="4-probabilistic-linkage-fellegi-sunter-splink">4. Probabilistic linkage (Fellegi-Sunter, Splink)<a class="headerlink" href="#4-probabilistic-linkage-fellegi-sunter-splink" title="Permanent link">&para;</a></h2>
+<h3 id="the-model">The model<a class="headerlink" href="#the-model" title="Permanent link">&para;</a></h3>
+<p>For each pair of records, each comparison (first name, last name, date of birth, sex, location) falls into exactly one <em>level</em>, from "exact match" down to "all other comparisons". For every level the model has two probabilities:</p>
+<ul>
+<li><strong>m</strong>: how often this level is seen when the two records really are the same person;</li>
+<li><strong>u</strong>: how often it is seen when they are not.</li>
+</ul>
+<p>The <strong>match weight</strong> of a level is <code>log2(m / u)</code>. Agreement on a rare value is strong evidence (large positive weight); disagreement is evidence against (negative weight). A pair's total weight is the prior weight (from the probability that two random records match) plus the weight of each of its levels. The total converts to a <strong>match probability</strong>: <code>p = 2^w / (1 + 2^w)</code>.</p>
+<h3 id="comparisons-and-their-learned-weights">Comparisons and their learned weights<a class="headerlink" href="#comparisons-and-their-learned-weights" title="Permanent link">&para;</a></h3>
+<p>Levels are written as explicit SQL in <code>src/linkage/probabilistic.py</code>, so each one can be read and explained. Weights below are from the full run (method <code>probabilistic</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>Level</th>
+<th>m</th>
+<th>u</th>
+<th>Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First name</td>
+<td>Exact match</td>
+<td>0.735</td>
+<td>0.0048</td>
+<td>7.2</td>
+</tr>
+<tr>
+<td></td>
+<td>Nickname or alias match</td>
+<td>0.127</td>
+<td>0.0015</td>
+<td>6.4</td>
+</tr>
+<tr>
+<td></td>
+<td>Jaro-Winkler &gt;= 0.92</td>
+<td>0.053</td>
+<td>0.0013</td>
+<td>5.3</td>
+</tr>
+<tr>
+<td></td>
+<td>Equals the other record's last name</td>
+<td>0.033</td>
+<td>0.0004</td>
+<td>6.4</td>
+</tr>
+<tr>
+<td></td>
+<td>Double Metaphone match</td>
+<td>0.004</td>
+<td>0.0009</td>
+<td>2.1</td>
+</tr>
+<tr>
+<td></td>
+<td>Jaro-Winkler &gt;= 0.80</td>
+<td>0.010</td>
+<td>0.0037</td>
+<td>1.4</td>
+</tr>
+<tr>
+<td></td>
+<td>All other comparisons</td>
+<td>0.039</td>
+<td>0.987</td>
+<td>-4.7</td>
+</tr>
+<tr>
+<td>Last name</td>
+<td>Exact match (term frequency adjusted)</td>
+<td>0.838</td>
+<td>0.0025</td>
+<td>8.4</td>
+</tr>
+<tr>
+<td></td>
+<td>Shares a surname part (Smith vs Smith Jones)</td>
+<td>0.016</td>
+<td>0.0003</td>
+<td>5.7</td>
+</tr>
+<tr>
+<td></td>
+<td>Jaro-Winkler &gt;= 0.92</td>
+<td>0.056</td>
+<td>0.0006</td>
+<td>6.6</td>
+</tr>
+<tr>
+<td></td>
+<td>Equals the other record's first name</td>
+<td>0.033</td>
+<td>0.0004</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td></td>
+<td>All other comparisons</td>
+<td>0.043</td>
+<td>0.992</td>
+<td>-4.5</td>
+</tr>
+<tr>
+<td>Date of birth</td>
+<td>Exact match</td>
+<td>0.932</td>
+<td>0.00007</td>
+<td>13.6</td>
+</tr>
+<tr>
+<td></td>
+<td>Transposed digits or day/month swap</td>
+<td>0.067</td>
+<td>0.0012</td>
+<td>5.8</td>
+</tr>
+<tr>
+<td></td>
+<td>Birth year within 1</td>
+<td>0.0003</td>
+<td>0.040</td>
+<td>-7.1</td>
+</tr>
+<tr>
+<td></td>
+<td>All other comparisons</td>
+<td>0.0006</td>
+<td>0.959</td>
+<td>-10.7</td>
+</tr>
+<tr>
+<td>Sex</td>
+<td>Exact match</td>
+<td>0.990</td>
+<td>0.500</td>
+<td>1.0</td>
+</tr>
+<tr>
+<td></td>
+<td>Mismatch</td>
+<td>0.010</td>
+<td>0.500</td>
+<td>-5.6</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Same postal code</td>
+<td>0.756</td>
+<td>0.00004</td>
+<td>14.3</td>
+</tr>
+<tr>
+<td></td>
+<td>Same forward sortation area</td>
+<td>0.015</td>
+<td>0.025</td>
+<td>-0.7</td>
+</tr>
+<tr>
+<td></td>
+<td>Same community</td>
+<td>0.184</td>
+<td>0.219</td>
+<td>-0.2</td>
+</tr>
+<tr>
+<td></td>
+<td>All other comparisons</td>
+<td>0.044</td>
+<td>0.756</td>
+<td>-4.1</td>
+</tr>
+</tbody>
+</table>
+<p>Two things worth noticing: agreement on sex is weak evidence (half of all random pairs agree), and "same community" is slightly <em>negative</em> evidence once postal code has been checked, because most true matches that live in the same community also share a postal code.</p>
+<p>The full table for every run is written to <code>parameters_&lt;method&gt;.csv</code> and the run log.</p>
+<h3 id="training-without-labels">Training without labels<a class="headerlink" href="#training-without-labels" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Prior</strong>: the probability that two random records match is estimated from strict deterministic rules with an assumed recall of 0.7 (<code>probabilistic.prior_recall</code>).</li>
+<li><strong>u</strong> is estimated from up to two million random record pairs, nearly all of which are non-matches (<code>max_pairs_for_u</code>, seeded).</li>
+<li><strong>m</strong> is estimated with expectation maximisation (EM) on two training blocks: pairs that agree on first and last name (to learn the date of birth, sex and location levels) and pairs that agree on date of birth (to learn the name levels). A comparison cannot be trained on a block that fixes it, which is why two blocks are needed.</li>
+</ul>
+<p>No ground truth is used for training. Ground truth is only used afterwards, to measure quality.</p>
+<h3 id="blocking">Blocking<a class="headerlink" href="#blocking" title="Permanent link">&para;</a></h3>
+<p>Scoring all 3.2 billion pairs of 80,000 records is unnecessary. Only pairs that agree on at least one blocking rule are scored:</p>
+<table>
+<thead>
+<tr>
+<th>Blocking rule</th>
+<th>New pairs (full run)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Same date of birth</td>
+<td>215,178</td>
+</tr>
+<tr>
+<td>Same nickname-resolved first name and last name</td>
+<td>67,738</td>
+</tr>
+<tr>
+<td>Same Soundex of last name and birth year</td>
+<td>203,265</td>
+</tr>
+<tr>
+<td>Same postal code and first initial</td>
+<td>3,604</td>
+</tr>
+</tbody>
+</table>
+<p>About 490,000 pairs are scored instead of 3.2 billion. Rules are designed to overlap so that a record with an error in one field is still reached through another; recall lost to blocking is included in the measured recall.</p>
+<h3 id="threshold">Threshold<a class="headerlink" href="#threshold" title="Permanent link">&para;</a></h3>
+<p>Pairs with match probability at or above <code>probabilistic.threshold</code> (default 0.9) are links. The evaluation reports precision and recall across thresholds so the choice can be made for the use case: a research extract may accept a few more false links for fewer missed ones; a case-management merge should not.</p>
+<h2 id="5-keyed-hashing-variant">5. Keyed hashing variant<a class="headerlink" href="#5-keyed-hashing-variant" title="Permanent link">&para;</a></h2>
+<p><code>probabilistic_hmac</code> runs the same model on HMAC-SHA256 hashes of every identifier. Equality survives hashing, so exact, nickname, phonetic, swapped-name and partial date levels still work (the date is hashed as year, month and day separately, and month and day share a hash domain so a day/month swap is still visible). Fuzzy similarity does not survive: Jaro-Winkler and edit distance are impossible on hashes. The cost is measured: recall falls from 0.9907 to 0.9790 in the full run, most of all for date transpositions (0.9615 to 0.8369), double-barrelled surnames (0.9727 to 0.9177) and surname typos (0.9802 to 0.9257). See <a href="../privacy/">Privacy by design</a> for what hashing does and does not protect.</p>
+<h2 id="6-free-text-extraction">6. Free-text extraction<a class="headerlink" href="#6-free-text-extraction" title="Permanent link">&para;</a></h2>
+<p>Case notes often say what no structured field holds: "goes by Sunny", "nee Okafor", "moved from Red Deer in 2023". The extractor turns these into three extra fields: <code>first_name_alias</code>, <code>last_name_alias</code> and <code>prev_community</code>. The <code>probabilistic_extraction</code> model adds alias levels to the name and location comparisons, for example "this record's alias equals the other record's first name".</p>
+<ul>
+<li>The default <code>rules</code> backend uses regular expressions for common phrasings, runs offline and is deterministic. On the full run it recovered every alias the notes stated (precision 0.963, recall 1.000 for first names; 1.000 and 1.000 for surnames and previous communities). The 26 extra first-name aliases come from surname notes such as "Formerly Angela Brown" on a record keyed "Anglea": the extracted name is the person's own given name, which ground truth does not label as an alias (17 of these records carry a nickname, 5 a first-name typo and 4 swapped names). They help linkage rather than harm it.</li>
+<li>The <code>anthropic</code> backend sends each note to Claude and parses a structured response. It is off by default because it sends text to an external service; see <a href="../privacy/">Privacy by design</a>.</li>
+</ul>
+<p>Overall recall rose from 0.9907 to 0.9923, and recall for people who changed surname rose from 0.9272 to 0.9587.</p>
+<h2 id="7-entity-resolution">7. Entity resolution<a class="headerlink" href="#7-entity-resolution" title="Permanent link">&para;</a></h2>
+<p>Links become people by connected components (union-find): if A links to B and B links to C, A, B and C are one person. This recovers pairs no single comparison would find, and it deduplicates within a source at the same time as it links across sources. The cost is that one false link merges two people, so the evaluation reports both pairwise metrics and how many people were recovered exactly, split, or merged.</p>
+<h2 id="8-confidence-levels">8. Confidence levels<a class="headerlink" href="#8-confidence-levels" title="Permanent link">&para;</a></h2>
+<p>Every link carries a <code>confidence</code> value:</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>high</th>
+<th>medium</th>
+<th>low</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deterministic</td>
+<td>rules D1 and D2</td>
+<td>rules D3, D4 and D5</td>
+<td>set per rule in the config</td>
+</tr>
+<tr>
+<td>Probabilistic</td>
+<td>match probability &gt;= 0.99</td>
+<td>0.90 to 0.99</td>
+<td>below 0.90 (only when the threshold is set below 0.9)</td>
+</tr>
+</tbody>
+</table>
+<p>Pairs between 0.3 and 0.9 are not linked; a stratified sample of them is written to <code>clerical_review_sample.csv</code> for human review.</p>
+<h2 id="9-quality-assessment">9. Quality assessment<a class="headerlink" href="#9-quality-assessment" title="Permanent link">&para;</a></h2>
+<p>When ground truth is available (always for the synthetic data, sometimes for real projects through a labelled sample), <code>linkage evaluate</code> reports:</p>
+<ul>
+<li><strong>Precision</strong>: linked pairs that are true, over all linked pairs. <strong>False match rate</strong> = 1 - precision.</li>
+<li><strong>Recall</strong>: true pairs that were linked, over all true pairs. <strong>Missed match rate</strong> = 1 - recall.</li>
+<li><strong>F1</strong>: the harmonic mean of the two.</li>
+<li><strong>People recovered exactly</strong>: share of true people whose records form exactly one cluster that contains nobody else.</li>
+<li><strong>Subgroup metrics</strong>: the same measures restricted to pairs that involve a record with a given error (typo, nickname, surname change, missing postal code, and so on), plus within-source and cross-source pairs. Averages hide where a method fails; this table shows it.</li>
+<li><strong>Threshold curve</strong>: pairwise precision and recall of the raw scored pairs at each threshold.</li>
+<li><strong>Clerical review sample</strong>: uncertain pairs, side by side, for people to judge.</li>
+</ul>
+<p>Pairwise counts come from the cluster-by-person contingency table (sum of n-choose-2 over cells), so they measure the final person groups and scale to millions of records without listing pairs.</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Fellegi, I. P. and Sunter, A. B. (1969). A theory for record linkage. <em>Journal of the American Statistical Association</em>, 64(328), 1183-1210.</li>
+<li>Splink, Ministry of Justice (UK) Analytical Services. https://github.com/moj-analytical-services/splink</li>
+<li>Christen, P. (2012). <em>Data Matching</em>. Springer.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright 2026 Delowar Hossain. MIT licence.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

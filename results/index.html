@@ -1,0 +1,1541 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Privacy-by-design record linkage for cross-sector administrative data">
+      
+      
+      
+        <link rel="canonical" href="https://delowarcse.github.io/alberta-record-linkage/results/">
+      
+      
+        <link rel="prev" href="../linkage-methods/">
+      
+      
+        <link rel="next" href="../privacy/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Results - alberta-record-linkage</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#results" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="alberta-record-linkage" class="md-header__button md-logo" aria-label="alberta-record-linkage" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            alberta-record-linkage
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Results
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/delowarcse/alberta-record-linkage" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    delowarcse/alberta-record-linkage
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="alberta-record-linkage" class="md-nav__button md-logo" aria-label="alberta-record-linkage" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    alberta-record-linkage
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/delowarcse/alberta-record-linkage" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    delowarcse/alberta-record-linkage
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tutorial-own-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Link your own data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linkage-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linkage methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#reproduce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reproduce
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkage-quality" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linkage quality
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Linkage quality">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#persons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persons
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#threshold-trade-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threshold trade-off
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quality-by-subgroup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quality by subgroup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#free-text-extraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free-text extraction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Free-text extraction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#claude-backend-on-the-demo-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude backend on the demo notes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cost-of-keyed-hashing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cost of keyed hashing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deterministic-rule-tiers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deterministic rule tiers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#blocking-and-the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocking and the model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#smaller-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smaller runs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limits-of-these-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits of these results
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy by design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-dictionary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data dictionary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../adoption/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adoption plan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#reproduce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reproduce
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkage-quality" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Linkage quality
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Linkage quality">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#persons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persons
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#threshold-trade-off" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Threshold trade-off
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quality-by-subgroup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quality by subgroup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#free-text-extraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free-text extraction
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Free-text extraction">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#claude-backend-on-the-demo-notes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Claude backend on the demo notes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cost-of-keyed-hashing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cost of keyed hashing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deterministic-rule-tiers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deterministic rule tiers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#blocking-and-the-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Blocking and the model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#smaller-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Smaller runs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#limits-of-these-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limits of these results
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="results">Results<a class="headerlink" href="#results" title="Permanent link">&para;</a></h1>
+<p>Every number on this page comes from running the code on synthetic data with seed 42. Nothing was tuned on the evaluation data: the threshold is the default 0.9, and the model and rules are the defaults in <code>configs/default.yaml</code>.</p>
+<h2 id="reproduce">Reproduce<a class="headerlink" href="#reproduce" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>full
+</code></pre></div>
+<p>or, without <code>make</code>:</p>
+<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>linkage<span class="w"> </span>synth<span class="w"> </span>--out<span class="w"> </span>data/synthetic/full<span class="w"> </span>--population<span class="w"> </span><span class="m">30000</span><span class="w"> </span>--scale<span class="w"> </span><span class="m">1</span>.0
+python<span class="w"> </span>-m<span class="w"> </span>linkage<span class="w"> </span>run<span class="w"> </span>--config<span class="w"> </span>configs/default.yaml
+python<span class="w"> </span>-m<span class="w"> </span>linkage<span class="w"> </span>evaluate<span class="w"> </span>--config<span class="w"> </span>configs/default.yaml
+python<span class="w"> </span>-m<span class="w"> </span>linkage<span class="w"> </span>report<span class="w"> </span>--config<span class="w"> </span>configs/default.yaml
+</code></pre></div>
+<p>The figures below are in <code>outputs/full/metrics.json</code>, <code>run_log.json</code>, <code>subgroup_metrics.csv</code>, <code>extraction_scores.csv</code> and <code>threshold_curve_&lt;method&gt;.csv</code>, and in the HTML report <code>outputs/full/report.html</code>. They were recorded with alberta-record-linkage 0.1.0 at commit <code>7ec1426</code>, Python 3.12.7, Splink 4.0.17, DuckDB 2.0.1 and pandas 3.1.2. The generator is seeded, so the same command produces the same records and the same scores: the demo gives identical scores on Windows and in the Linux Docker image.</p>
+<h2 id="the-data">The data<a class="headerlink" href="#the-data" title="Permanent link">&para;</a></h2>
+<p>80,000 records of 27,420 synthetic people in three sources: <code>health_visits</code> (50,000 records), <code>social_services</code> (20,000, with free-text case notes) and <code>housing_supports</code> (10,000). Each source has its own column names, date format and sex codes, and the generator adds the errors listed in the <a href="../data-dictionary/">data dictionary</a>: typos, nicknames, surname changes, transposed birth dates, moves, missing values and swapped first and last names.</p>
+<p>There are 107,863 true pairs (two records of the same person): 56,532 across sources and 51,331 within one source.</p>
+<h2 id="linkage-quality">Linkage quality<a class="headerlink" href="#linkage-quality" title="Permanent link">&para;</a></h2>
+<p>Pairwise scores over every pair of records placed in the same person, including pairs joined only through a third record. A false match is a predicted pair of two different people; a missed match is a true pair that was not predicted.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1</th>
+<th>Predicted pairs</th>
+<th>Correct pairs</th>
+<th>Links</th>
+<th>Persons found</th>
+<th>Seconds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deterministic rules</td>
+<td>0.9999</td>
+<td>0.8067</td>
+<td>0.8930</td>
+<td>87,030</td>
+<td>87,017</td>
+<td>85,667</td>
+<td>34,791</td>
+<td>2.42</td>
+</tr>
+<tr>
+<td>Probabilistic</td>
+<td>0.9987</td>
+<td>0.9907</td>
+<td>0.9947</td>
+<td>107,001</td>
+<td>106,863</td>
+<td>105,112</td>
+<td>27,848</td>
+<td>22.44</td>
+</tr>
+<tr>
+<td>Probabilistic with extraction</td>
+<td>0.9987</td>
+<td>0.9923</td>
+<td>0.9955</td>
+<td>107,175</td>
+<td>107,037</td>
+<td>105,429</td>
+<td>27,783</td>
+<td>20.98</td>
+</tr>
+<tr>
+<td>Probabilistic on keyed hashes</td>
+<td>0.9983</td>
+<td>0.9790</td>
+<td>0.9886</td>
+<td>105,776</td>
+<td>105,599</td>
+<td>103,069</td>
+<td>28,338</td>
+<td>25.12</td>
+</tr>
+</tbody>
+</table>
+<p>"Probabilistic with extraction" uses the offline <code>rules</code> extraction backend. The Claude backend was measured on the smaller demo set; see <a href="#claude-backend-on-the-demo-notes">Claude backend on the demo notes</a>.</p>
+<h3 id="persons">Persons<a class="headerlink" href="#persons" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Persons found</th>
+<th>Persons recovered exactly</th>
+<th>Exact recovery rate</th>
+<th>Persons split across clusters</th>
+<th>Clusters that merge people</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deterministic rules</td>
+<td>34,791</td>
+<td>20,948</td>
+<td>0.7640</td>
+<td>6,469</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Probabilistic</td>
+<td>27,848</td>
+<td>26,947</td>
+<td>0.9827</td>
+<td>441</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Probabilistic with extraction</td>
+<td>27,783</td>
+<td>27,014</td>
+<td>0.9852</td>
+<td>375</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Probabilistic on keyed hashes</td>
+<td>28,338</td>
+<td>26,471</td>
+<td>0.9654</td>
+<td>916</td>
+<td>18</td>
+</tr>
+</tbody>
+</table>
+<p>A person is recovered exactly when one cluster holds all of their records and nothing else. The deterministic rules rarely merge two people but split nearly one person in four (6,469 of 27,420) across several clusters.</p>
+<h2 id="threshold-trade-off">Threshold trade-off<a class="headerlink" href="#threshold-trade-off" title="Permanent link">&para;</a></h2>
+<p>The threshold curve scores the scored pairs themselves at each threshold, before clustering joins pairs through third records. It is the curve to use when choosing a threshold.</p>
+<table>
+<thead>
+<tr>
+<th>Threshold</th>
+<th>Probabilistic P / R / F1</th>
+<th>With extraction P / R / F1</th>
+<th>Keyed hashes P / R / F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.5</td>
+<td>0.9949 / 0.9878 / 0.9913</td>
+<td>0.9948 / 0.9884 / 0.9916</td>
+<td>0.9917 / 0.9767 / 0.9842</td>
+</tr>
+<tr>
+<td>0.9 (default)</td>
+<td>0.9995 / 0.9740 / 0.9866</td>
+<td>0.9996 / 0.9770 / 0.9882</td>
+<td>0.9991 / 0.9547 / 0.9764</td>
+</tr>
+<tr>
+<td>0.99</td>
+<td>0.9999 / 0.9624 / 0.9808</td>
+<td>0.9999 / 0.9668 / 0.9831</td>
+<td>0.9999 / 0.9375 / 0.9677</td>
+</tr>
+<tr>
+<td>Best F1 at</td>
+<td>0.5</td>
+<td>0.6</td>
+<td>0.5</td>
+</tr>
+</tbody>
+</table>
+<p>At the default threshold the clustered result has higher recall than the scored pairs (0.9907 against 0.9740 for the probabilistic model), because clustering also joins two records that were not linked directly when both are linked to a third. Its precision is slightly lower (0.9987 against 0.9995), because one false link joins two whole clusters.</p>
+<h2 id="quality-by-subgroup">Quality by subgroup<a class="headerlink" href="#quality-by-subgroup" title="Permanent link">&para;</a></h2>
+<p>Recall for the true pairs that involve at least one record with each generated error. Precision within each subgroup is 0.993 or higher for the three probabilistic methods, so recall is where the methods differ.</p>
+<table>
+<thead>
+<tr>
+<th>Subgroup</th>
+<th>True pairs</th>
+<th>Deterministic</th>
+<th>Probabilistic</th>
+<th>With extraction</th>
+<th>Keyed hashes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All records</td>
+<td>107,863</td>
+<td>0.8067</td>
+<td>0.9907</td>
+<td>0.9923</td>
+<td>0.9790</td>
+</tr>
+<tr>
+<td>Cross-source pairs</td>
+<td>56,532</td>
+<td>0.8039</td>
+<td>0.9898</td>
+<td>0.9919</td>
+<td>0.9771</td>
+</tr>
+<tr>
+<td>Within-source pairs</td>
+<td>51,331</td>
+<td>0.8098</td>
+<td>0.9918</td>
+<td>0.9928</td>
+<td>0.9811</td>
+</tr>
+<tr>
+<td>Surname change</td>
+<td>4,435</td>
+<td>0.1590</td>
+<td>0.9272</td>
+<td>0.9587</td>
+<td>0.9078</td>
+</tr>
+<tr>
+<td>Preferred name</td>
+<td>3,265</td>
+<td>0.1455</td>
+<td>0.9504</td>
+<td>0.9645</td>
+<td>0.9562</td>
+</tr>
+<tr>
+<td>Birth date digits transposed</td>
+<td>5,771</td>
+<td>0.2022</td>
+<td>0.9615</td>
+<td>0.9631</td>
+<td>0.8369</td>
+</tr>
+<tr>
+<td>Birth date day and month swapped</td>
+<td>1,592</td>
+<td>0.6665</td>
+<td>0.9642</td>
+<td>0.9673</td>
+<td>0.9560</td>
+</tr>
+<tr>
+<td>Missing birth date</td>
+<td>2,080</td>
+<td>0.0000</td>
+<td>0.8692</td>
+<td>0.8712</td>
+<td>0.8399</td>
+</tr>
+<tr>
+<td>First name typo</td>
+<td>8,499</td>
+<td>0.4388</td>
+<td>0.9849</td>
+<td>0.9865</td>
+<td>0.9556</td>
+</tr>
+<tr>
+<td>Last name typo</td>
+<td>8,350</td>
+<td>0.4180</td>
+<td>0.9802</td>
+<td>0.9818</td>
+<td>0.9257</td>
+</tr>
+<tr>
+<td>One part of a hyphenated surname</td>
+<td>2,235</td>
+<td>0.3615</td>
+<td>0.9727</td>
+<td>0.9745</td>
+<td>0.9177</td>
+</tr>
+<tr>
+<td>Nickname</td>
+<td>16,434</td>
+<td>0.7732</td>
+<td>0.9875</td>
+<td>0.9883</td>
+<td>0.9748</td>
+</tr>
+<tr>
+<td>First and last name swapped</td>
+<td>4,452</td>
+<td>0.7024</td>
+<td>0.9331</td>
+<td>0.9344</td>
+<td>0.9272</td>
+</tr>
+<tr>
+<td>Old address</td>
+<td>14,327</td>
+<td>0.8052</td>
+<td>0.9758</td>
+<td>0.9802</td>
+<td>0.9406</td>
+</tr>
+<tr>
+<td>Missing postal code</td>
+<td>16,093</td>
+<td>0.8044</td>
+<td>0.9672</td>
+<td>0.9748</td>
+<td>0.9233</td>
+</tr>
+<tr>
+<td>Missing sex</td>
+<td>2,296</td>
+<td>0.7796</td>
+<td>0.9874</td>
+<td>0.9895</td>
+<td>0.9682</td>
+</tr>
+<tr>
+<td>Sex miscoded</td>
+<td>1,119</td>
+<td>0.8141</td>
+<td>0.9866</td>
+<td>0.9875</td>
+<td>0.9768</td>
+</tr>
+</tbody>
+</table>
+<p>The deterministic rules cannot link a record with no birth date, because every rule needs the birth date or at least the birth year, and they find few pairs after a surname change or under a preferred name. These are the people a rules-only linkage misses, and they are not a random sample: surname changes after marriage, preferred names and incomplete records are more common in some groups than others.</p>
+<h2 id="free-text-extraction">Free-text extraction<a class="headerlink" href="#free-text-extraction" title="Permanent link">&para;</a></h2>
+<p>Extraction scored on its own against the facts the generator wrote into 9,988 case notes:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Stated in notes</th>
+<th>Extracted</th>
+<th>Correct</th>
+<th>Precision</th>
+<th>Recall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First-name alias</td>
+<td>670</td>
+<td>696</td>
+<td>670</td>
+<td>0.9626</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>Previous surname</td>
+<td>795</td>
+<td>795</td>
+<td>795</td>
+<td>1.0000</td>
+<td>1.0000</td>
+</tr>
+<tr>
+<td>Previous community</td>
+<td>543</td>
+<td>543</td>
+<td>543</td>
+<td>1.0000</td>
+<td>1.0000</td>
+</tr>
+</tbody>
+</table>
+<p>The 26 extra first-name aliases come from surname notes such as "Formerly Angela Brown" on a record keyed "Anglea": the extracted name is the person's own given name, which ground truth does not label as an alias.</p>
+<p>Effect on linkage (probabilistic with extraction minus probabilistic, in recall points): +0.16 overall, +3.15 for surname changes, +1.41 for preferred names, +0.76 for missing postal codes and +0.44 for old addresses, with no change in precision (0.9987 for both).</p>
+<h3 id="claude-backend-on-the-demo-notes">Claude backend on the demo notes<a class="headerlink" href="#claude-backend-on-the-demo-notes" title="Permanent link">&para;</a></h3>
+<p>The same scoring on the 1,053 case notes of the <code>make demo</code> set (630 distinct texts), once with the offline <code>rules</code> backend and once with Claude Opus 5.5 (<code>claude-opus-5-5</code>, structured output, run on 2026-12-23):</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Stated in notes</th>
+<th>Rules: extracted / correct</th>
+<th>Rules P / R</th>
+<th>Claude: extracted / correct</th>
+<th>Claude P / R</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First-name alias</td>
+<td>75</td>
+<td>78 / 75</td>
+<td>0.9615 / 1.0000</td>
+<td>71 / 68</td>
+<td>0.9577 / 0.9067</td>
+</tr>
+<tr>
+<td>Previous surname</td>
+<td>96</td>
+<td>96 / 96</td>
+<td>1.0000 / 1.0000</td>
+<td>96 / 96</td>
+<td>1.0000 / 1.0000</td>
+</tr>
+<tr>
+<td>Previous community</td>
+<td>49</td>
+<td>49 / 49</td>
+<td>1.0000 / 1.0000</td>
+<td>49 / 49</td>
+<td>1.0000 / 1.0000</td>
+</tr>
+</tbody>
+</table>
+<p>Claude matched the rules on surnames and communities and missed 7 first-name aliases. Six of the seven are legal names written as "Name on health card: Kenneth Rivera." or "Legal first name is Gina.", which Claude did not return as another name the client uses, even though the prompt asks for names they are "legally known by". The seventh note names two first names ("Formerly Red Reyes. Legal first name is Paula.") and Claude listed them in the other order, so the first one kept was not the one ground truth expects. Two of its three extras are the correct spelling of a name that is misspelled on the record ("Previously known as Christopher Anderson." on a record keyed "Chrisotpher"), which ground truth does not count as an alias.</p>
+<p>The linkage scores did not change: probabilistic with extraction gave precision 0.9994, recall 0.9944 and F1 0.9969 with either backend, because the missed aliases belonged to records that other fields already linked.</p>
+<p>Extraction made 630 API calls in all, one of them an earlier single-note test, took 700 seconds in the main run and cost US$2.28 including that test by the token prices in <code>extraction.PRICES</code>, under the configured cap of US$5 (<code>extraction.max_cost_usd</code>); no note reached the cap. To reproduce it, set <code>ANTHROPIC_API_KEY</code> and run <code>make demo-claude</code>, which is <code>python -m linkage run --config configs/demo-claude.yaml</code> followed by <code>evaluate</code>. The results are cached in <code>outputs/demo-claude/extraction_cache.jsonl</code>, so a second run makes no calls. On these synthetic notes the rules backend is as good or better, as expected, since it was written for the generator's phrasings; the Claude backend is for real notes, whose wording no rule list anticipates.</p>
+<h2 id="cost-of-keyed-hashing">Cost of keyed hashing<a class="headerlink" href="#cost-of-keyed-hashing" title="Permanent link">&para;</a></h2>
+<p>Linking on HMAC-SHA256 hashes instead of the identifiers themselves costs 1.17 recall points (0.9907 to 0.9790) and 0.04 precision points (0.9987 to 0.9983). Hashes can only be compared for equality, so the hashed model loses the Jaro-Winkler name similarity levels, the one-digit birth date edit level, the one-year birth year tolerance and the term frequency adjustment for last names. A day and month swap can still be detected, because the year, month and day are hashed separately. The largest drops are for transposed birth dates (12.46 points), one part of a hyphenated surname (5.50), last name typos (5.45), missing postal codes (4.39) and old addresses (3.52). See <a href="../privacy/">Privacy by design</a> for what hashing does and does not protect.</p>
+<h2 id="deterministic-rule-tiers">Deterministic rule tiers<a class="headerlink" href="#deterministic-rule-tiers" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>What must agree exactly (after standardization)</th>
+<th>Links</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1_exact</td>
+<td>First name, last name, birth date and sex</td>
+<td>61,458</td>
+<td>high</td>
+</tr>
+<tr>
+<td>D2_nickname</td>
+<td>Nickname-resolved first name, last name and birth date</td>
+<td>12,947</td>
+<td>high</td>
+</tr>
+<tr>
+<td>D3_phonetic</td>
+<td>Double Metaphone codes of both names, and birth date</td>
+<td>6,821</td>
+<td>medium</td>
+</tr>
+<tr>
+<td>D4_no_dob</td>
+<td>Nickname-resolved first name, last name, birth year and postal code</td>
+<td>1,744</td>
+<td>medium</td>
+</tr>
+<tr>
+<td>D5_swapped</td>
+<td>First and last name entered in each other's fields, same birth date</td>
+<td>2,697</td>
+<td>medium</td>
+</tr>
+</tbody>
+</table>
+<p>Each link is credited to the first rule that finds it. In total 74,405 links are high confidence and 11,262 medium.</p>
+<h2 id="blocking-and-the-model">Blocking and the model<a class="headerlink" href="#blocking-and-the-model" title="Permanent link">&para;</a></h2>
+<p>The probabilistic model compares only pairs that agree on at least one blocking rule: 489,785 pairs out of the 3,199,960,000 possible.</p>
+<table>
+<thead>
+<tr>
+<th>Blocking rule</th>
+<th>New pairs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Same birth date</td>
+<td>215,178</td>
+</tr>
+<tr>
+<td>Same canonical first name and last name</td>
+<td>67,738</td>
+</tr>
+<tr>
+<td>Same Soundex of last name and birth year</td>
+<td>203,265</td>
+</tr>
+<tr>
+<td>Same postal code and first initial</td>
+<td>3,604</td>
+</tr>
+</tbody>
+</table>
+<p>The estimated probability that two random records match is 3.32e-05, close to the true share of matching pairs (107,863 / 3,199,960,000 = 3.37e-05). Of the probabilistic links at the 0.9 threshold, 103,821 have probability 0.99 or more (high confidence) and 1,291 fall between 0.9 and 0.99 (medium).</p>
+<h2 id="smaller-runs">Smaller runs<a class="headerlink" href="#smaller-runs" title="Permanent link">&para;</a></h2>
+<p>The same code on smaller synthetic sets (seed 42):</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Records</th>
+<th>Deterministic P / R / F1</th>
+<th>Probabilistic P / R / F1</th>
+<th>With extraction P / R / F1</th>
+<th>Keyed hashes P / R / F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>make demo</code></td>
+<td>8,000</td>
+<td>1.0000 / 0.8045 / 0.8917</td>
+<td>0.9994 / 0.9921 / 0.9958</td>
+<td>0.9994 / 0.9944 / 0.9969</td>
+<td>0.9983 / 0.9882 / 0.9932</td>
+</tr>
+<tr>
+<td><code>data/sample</code> (committed)</td>
+<td>1,600</td>
+<td>1.0000 / 0.7992 / 0.8884</td>
+<td>1.0000 / 0.9935 / 0.9967</td>
+<td>1.0000 / 0.9941 / 0.9970</td>
+<td>1.0000 / 0.9876 / 0.9937</td>
+</tr>
+</tbody>
+</table>
+<p>The sample run is <code>python -m linkage run --config configs/sample.yaml</code> followed by <code>evaluate</code>. Results at twice the full size are in <a href="../performance/">Performance</a>.</p>
+<h2 id="limits-of-these-results">Limits of these results<a class="headerlink" href="#limits-of-these-results" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>The data is synthetic.</strong> The errors follow the generator's rules at the rates in the data dictionary. Real administrative data has errors these rules do not produce, such as placeholder names, default birth dates and records entered by a different person, so expect lower scores on real data and measure them with clerical review.</li>
+<li><strong>Extraction is optimistic.</strong> The <code>rules</code> extractor was written knowing the phrasings the generator uses for notes. Real case notes are more varied; this is what the optional Claude backend is for.</li>
+<li><strong>The Claude backend was measured on the demo set only.</strong> Running it on all 9,988 full-size notes would cost more than the US$5 set aside for it, so it was scored on the 1,053 demo notes. One run, one model, one prompt.</li>
+<li><strong>One seed.</strong> The scores come from one synthetic population. Different seeds give slightly different numbers.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright 2026 Delowar Hossain. MIT licence.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
